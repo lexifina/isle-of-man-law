@@ -1,4 +1,4 @@
-# powers, the following Regulations are herebymade:-
+# powers, the following Regulations are herebymade
 
 Statutory Document No:21 /05
 The Nursing and Residential Homes Act 1988
