@@ -273,8 +273,8 @@ Page 10 AT 7 of 1961 c
 14A [Repealed]31 
 15 Fees and duties 
 There shall be paid on an application for a licence, occasional licence or special 
-permission such fees and duties as may be prescribed under the Fees and Duties 
-Act 1989.32 
+permission such fees and duties as may be prescribed under Part 5, Division 4 
+(general fee power) of the Interpretation Act 2015.32 
 16 Power of police to enter licensed places 
 (1) Any constable may, for the purpose of prev enting and detecting the 
 violation of any of the provisions of this Act, at all times enter any place 
@@ -401,7 +401,8 @@ Page 16 AT 7 of 1961 c
                                                                                                                                                             
 30 S 14 substituted by Statute Law Revision (Miscellaneous Provisions) Act 1979 Sch 1. 
 31 S 14A repealed by Licensing (Amendment) Act 1986 Sch 2. 
-32 S 15 substituted by Licensing Act 1995 Sch 3. 
+32 S 15 substituted by Licensing Act 1995 Sch 3 and amended by Interpretation Act 2015 
+s 106.. 
 33 Subs (2) amended by Music and Dancing (Amendment) Act 1976 s 4. 
 34 Subs (5) amended by Music and Dancing (Amendment) Act 1976 s 4. 
 35 S 18 amended by Music and Dancing (Amendment) Act 1976 s 4. 
