@@ -1,4 +1,4 @@
-# of the Treasury the following Order is herebymade:-
+# of the Treasury the following Order is herebymade
 
 Statutory Document No. 213105
 LIMITED LIABILITY COMPAI\IES ACT 1996
