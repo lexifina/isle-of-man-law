@@ -1,4 +1,4 @@
-# COMPANIES REGISTRY (MISCELLANEOUS FEES) ORDER 2005
+# Companies Registry (Miscellaneous Fees) Order 2005
 
 Statutory Document No. 214105
 FEES AI\D DUTIES ACT 1989
