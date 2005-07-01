@@ -1,4 +1,4 @@
-# INCOME TAX (RATE OF SURCHARGE INTEREST) ORDER 2005
+# Income Tax (Rate of Surcharge Interest) Order 2005
 
 Statutory Document No. 377105
 INCOME TAX ACT 1970
