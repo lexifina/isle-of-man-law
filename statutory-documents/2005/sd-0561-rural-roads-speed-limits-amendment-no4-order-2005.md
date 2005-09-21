@@ -1,4 +1,4 @@
-# RURAL ROADS (SPEED LIMITS) (AMENDMENT) (NO4) ORDER 2005
+# Rural Roads (Speed Limits) (Amendment) (No4) Order 2005
 
 Statutory Document No. 5 6 1/05
 ROAD TRAFFIC REGIILATION ACT 1985
