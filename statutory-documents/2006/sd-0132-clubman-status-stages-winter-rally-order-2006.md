@@ -1,4 +1,4 @@
-# CLUBMAN STATUS STAGES WINTER RALLY ORDER 2006
+# Clubman Status Stages Winter Rally Order 2006
 
 Statutory Document No. 132 106
 THE ROAD RACES ACT 1982
