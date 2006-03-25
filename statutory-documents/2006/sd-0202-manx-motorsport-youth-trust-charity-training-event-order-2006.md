@@ -1,4 +1,4 @@
-# MANX MOTORSPORT YOUTH TRUST CHARITY TRAINING EVENT ORDER 2006
+# Manx Motorsport Youth Trust Charity Training Event Order 2006
 
 Statutory Document No. 202106
 THE ROAD RACES ACT 1982
