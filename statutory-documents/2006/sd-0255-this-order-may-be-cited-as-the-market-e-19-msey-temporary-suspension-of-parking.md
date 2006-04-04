@@ -1,4 +1,4 @@
-# This order may be cited as the Market e]19-($msey) (Temporary suspension of parking places) order2006 and shall come into operation from 12.00 woon ón iuerduy 4'Apririooo.
+# This order may be cited as the Market e]19-($msey) (Temporary suspension of parking places) order2006 and shall come into operation from 12.00 woon ón iuerduy 4'Apririooo
 
 Statutory Document No. 255 /OO
 ROAD TRAFFIC REGULATION ACT 1985
