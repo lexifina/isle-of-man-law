@@ -1,4 +1,4 @@
-# INCOME TAX (REPAYMENT SUPPLEMENTS) REGULATIONS 2006
+# Income Tax (Repayment Supplements) Regulations 2006
 
 Statutory Document No, 48106
 INCOME TAX ACT 1970
