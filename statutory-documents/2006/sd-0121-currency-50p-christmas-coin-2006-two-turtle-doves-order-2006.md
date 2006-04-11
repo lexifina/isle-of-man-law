@@ -1,4 +1,4 @@
-# CURRENCY (50p Christmas Coin 2006 -Two Turtle Doves) ORDER 2006
+# Currency (50p Christmas Coin 2006 -Two Turtle Doves) Order 2006
 
 Statutory Document No. 121 /06
 CURRENCY ACT 1992
