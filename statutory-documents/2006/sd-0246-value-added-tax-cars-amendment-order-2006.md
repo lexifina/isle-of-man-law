@@ -1,4 +1,4 @@
-# VALUE ADDED TAX (CARS) (AMENDMENT) ORDER 2006
+# Value Added Tax (Cars) (Amendment) Order 2006
 
 I
 Stalutory Document No. 246/06
