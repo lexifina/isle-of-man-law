@@ -1,4 +1,4 @@
-# RAMSEY MARKET DAYS ORDER 2006
+# Ramsey Market Days Order 2006
 
 Statutory Document No. 205106
 Highways Act 1986
