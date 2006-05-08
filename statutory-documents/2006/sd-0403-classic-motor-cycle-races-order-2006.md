@@ -1,4 +1,4 @@
-# CLASSIC MOTOR CYCLE RACES ORDER 2006
+# Classic Motor Cycle Races Order 2006
 
 Statutory Document No. 403 106
 Road Races Act 1982
