@@ -1,4 +1,4 @@
-# RAMSEY SPRINT ORDER 2006
+# Ramsey Sprint Order 2006
 
 Statutory Document No. 353 /06
 Road Races Act 1982
