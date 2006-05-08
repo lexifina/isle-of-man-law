@@ -1,4 +1,4 @@
-# RAMSEY STREETFIGHTER CHALLENGE ORDER 2006
+# Ramsey Streetfighter Challenge Order 2006
 
 Statutory Document No. 354106
 Highways Act 1986
