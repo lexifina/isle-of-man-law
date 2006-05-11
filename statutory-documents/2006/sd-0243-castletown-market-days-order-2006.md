@@ -1,4 +1,4 @@
-# CASTLETOWN MARKET DAYS ORDER 2006
+# Castletown Market Days Order 2006
 
 Statutory Document No. 2ß106
 Highways Act 1986
