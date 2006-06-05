@@ -1,4 +1,4 @@
-# PORT ERIN FUN DAY ORDER 2006
+# Port Erin Fun Day Order 2006
 
 Statutory Document No. ß8106
 Highways Act 1986
