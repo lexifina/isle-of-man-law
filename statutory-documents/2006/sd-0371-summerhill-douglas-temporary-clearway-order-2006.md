@@ -1,4 +1,4 @@
-# SUMMERHILL, DOUGLAS (TEMPORARY CLEARWAY) ORDER 2006
+# Summerhill, Douglas (Temporary Clearway) Order 2006
 
 Statutory Document No. 37 1 106
 ROAD TRAFFIC REGULATON ACT 1985
