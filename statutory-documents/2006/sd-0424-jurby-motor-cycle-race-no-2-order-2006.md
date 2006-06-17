@@ -1,4 +1,4 @@
-# JURBY MOTOR CYCLE RACE (NO 2) ORDER 2006
+# Jurby Motor Cycle Race (No 2) Order 2006
 
 Statutory Document No, 424106
 Road Races Act 1982
