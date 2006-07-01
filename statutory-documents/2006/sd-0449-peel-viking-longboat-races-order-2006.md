@@ -1,4 +1,4 @@
-# PEEL VIKING LONGBOAT RACES ORDER 2006
+# Peel Viking Longboat Races Order 2006
 
 Statutory Document No. 449106
 Highways Act 1986
