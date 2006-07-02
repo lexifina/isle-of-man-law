@@ -1,4 +1,4 @@
-# This order may be cited as the Town of Ramsey (Market Place_) (Temporary suspension of parkingPlaces) order2006 and shall come into operation af tò,so a.m. on Sunday 2Ju1y2006,
+# This order may be cited as the Town of Ramsey (Market Place_) (Temporary suspension of parkingPlaces) order2006 and shall come into operation af tò,so a.m. on Sunday 2Ju1y2006
 
 ROAD TRAFFIC REGULATION ACT 1985
 TOWN OF RAMSEY (MARKET PrACE)
