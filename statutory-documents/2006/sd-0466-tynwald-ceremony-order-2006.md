@@ -1,4 +1,4 @@
-# TYNWALD CEREMONY ORDER 2006
+# Tynwald Ceremony Order 2006
 
 Statutory Document No, 466106
 HIGHWAYS ACT 1986
