@@ -1,4 +1,4 @@
-# TYNWALD FIREWORKS & RETREAT ORDER 2006
+# Tynwald Fireworks & Retreat Order 2006
 
 Statutory Document No. 469 106
 HIGHWAYS ACT 1986
