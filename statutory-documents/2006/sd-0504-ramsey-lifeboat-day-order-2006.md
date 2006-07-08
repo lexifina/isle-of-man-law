@@ -1,4 +1,4 @@
-# RAMSEY LIFEBOAT DAY ORDER 2006
+# Ramsey Lifeboat Day Order 2006
 
 Statutory Document No. 504106
 Highways Act 1986
