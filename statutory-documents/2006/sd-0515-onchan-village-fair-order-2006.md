@@ -1,4 +1,4 @@
-# ONCHAN VILLAGE FAIR ORDER 2006
+# Onchan Village Fair Order 2006
 
 Statutory Document No.51 5 106
 Highways Act 1986
