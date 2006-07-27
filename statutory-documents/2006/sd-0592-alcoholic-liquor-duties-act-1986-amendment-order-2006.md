@@ -1,4 +1,4 @@
-# ALCOHOLIC LIQUOR DUTIES ACT 1986 (AMENDMENT) ORDER 2006
+# Alcoholic Liquor Duties Act 1986 (Amendment) Order 2006
 
 Statutory Document No. 592/06
 ALCOHOLTC LTQUOR DUTTES ACT 1986
