@@ -1,4 +1,4 @@
-# VALUE ADDED TAX ACT 1996 (AMENDMENT) ORDER 2006
+# Value Added Tax Act 1996 (Amendment) Order 2006
 
 Statutory Document No. 591/06
 VALUE ADDED TAX ACT 1996
