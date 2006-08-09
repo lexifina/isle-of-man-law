@@ -1,4 +1,4 @@
-# RURAL ROADS (SPEED LIMITS) (AMENDMENT) (NO 3 ) ORDER 2006
+# Rural Roads (speed Limits) (Amendment) (No 3 ) order 2006
 
 Statutory Document No. 564/06
 ROAD TRAFFIC REGULATION ACT 1985
