@@ -1,4 +1,4 @@
-# DRUIDALE MOTOR CLUB DUKE STAGES RALLY ORDER 2006
+# Druidale Motor Club Duke Stages Rally Order 2006
 
 Statutory Document No. 546106A
 THE ROAD RACES ACT 1982
