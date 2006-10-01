@@ -1,4 +1,4 @@
-# EXPORT OF RADIOACTIVE SOURCES (CONTROL) ORDER 2006
+# Export of Radioactive Sources (Control) Order 2006
 
 Statutory Document No. 589/06 
 CUSTOMS AND EXCISE ACT 1993 
