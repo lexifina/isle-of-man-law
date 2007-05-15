@@ -1,4 +1,4 @@
-# cuRRENCy (CENTENARY oF THE SCOUTS CROWN) ORDER 2007
+# Currency (Centenary of the Scouts Crown) order 2007
 
 Statutory Document No. 287 I 07
 CURRENCY ACT T992
