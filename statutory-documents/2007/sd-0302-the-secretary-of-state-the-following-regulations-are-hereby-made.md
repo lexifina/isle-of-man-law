@@ -1,4 +1,4 @@
-# the Secretary of State the following Regulations are hereby made:-
+# the Secretary of State the following Regulations are hereby made
 
 ln exercise of the powers conferred on the Department of Trade and Úrdustry by section 45 artd 76(1) of
 the Merchant Shipping Registration Act 19911 and of all other enabling powers, after consultation with
