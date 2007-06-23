@@ -1,4 +1,4 @@
-# This order shall continue in force from 5.30pm on satur day 23June 2007 until 2,00am on sund ay 24June 2007.
+# This order shall continue in force from 5.30pm on satur day 23June 2007 until 2,00am on sund ay 24June 2007
 
 Statutory Document No, 531 107
 1 Citation and commencement
