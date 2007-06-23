@@ -1,4 +1,4 @@
-# This order shall continue in force from 9,15am until 12 Noon on Saturday 23 June zoo7.
+# This order shall continue in force from 9,15am until 12 Noon on Saturday 23 June zoo7
 
 Statutory Document No.52 g 107 1ç
 ROAD TMFFIC REGUI-AT]ON ACT 1985
