@@ -1,4 +1,4 @@
-# VETERANS' DAY (DOUGLAS) ORDER 2007
+# Veterans' Day (Douglas) Order 2007
 
 StatutoryDocument No. SSZ 107
 HIGHV/AYS ACT 1986
