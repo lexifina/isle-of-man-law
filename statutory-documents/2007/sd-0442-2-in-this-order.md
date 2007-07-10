@@ -1,4 +1,4 @@
-# 2. In this Order -
+# 2. In this Order
 
 Statutory Document No. 442107
 Laid before Tynwald
