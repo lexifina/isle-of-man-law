@@ -1,4 +1,4 @@
-# following Regulations are hereby made:
+# following Regulations are hereby made
 
 Statutory Document No. 1 04/07
 THE EMPLOYMENT ACT 2006
