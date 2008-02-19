@@ -1,4 +1,4 @@
-# CURRENCY (PADDINGTON BEAR CROWN) ORDER 2008
+# Currency (Paddington Bear Crown) Order 2008
 
 Statutory Document No106 /08
 CURRENCY ACT 1992
