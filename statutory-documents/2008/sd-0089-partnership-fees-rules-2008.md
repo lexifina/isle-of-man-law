@@ -1,4 +1,4 @@
-# PARTNERSHIP (FEES) RULES 2008
+# Partnership (Fees) Rules 2008
 
 Statutory Document No, 89/2008
 PARTNERSHIP ACT 1909
