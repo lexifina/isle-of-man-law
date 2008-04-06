@@ -1,4 +1,4 @@
-# and of all other enabling powers, the following Order is hereby made:-
+# and of all other enabling powers, the following Order is hereby made
 
 Statutory Document No. 513/08
 INCOME TAX ACT 1989
