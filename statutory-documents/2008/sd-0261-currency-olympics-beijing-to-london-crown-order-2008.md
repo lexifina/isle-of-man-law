@@ -1,4 +1,4 @@
-# CURRENCY (OLYMPICS-BEIJING TO LONDON CROWN) ORDER 2008
+# Currency (Olympics- Beijing to London Crown) Order 2008
 
 Statutory Document No 261108
 CURRENCY ACT 1992
