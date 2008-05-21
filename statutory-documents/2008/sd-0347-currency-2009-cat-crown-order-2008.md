@@ -1,4 +1,4 @@
-# CURRENCY ( 2009 CAT CROWN ) ORDER 2008
+# Currency (2009 Cat Crown) Order 2008
 
 Statutory Document No. 347108
 CURRENCY ACT 1992
