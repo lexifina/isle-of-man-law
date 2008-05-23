@@ -1,4 +1,4 @@
-# BOROUGH OF DOUGLAS (SPEED LIMITS) (VARIATION) (NO 1) ORDER 2008
+# Borough of Douglas (Speed Limits) (Variation) (No 1) Order 2008
 
 Statutory Document No. 47 0 ¡gg
 ROAD TRAFFIC REGULATION ACT 1985
