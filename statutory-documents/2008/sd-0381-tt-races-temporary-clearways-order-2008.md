@@ -1,4 +1,4 @@
-# TT RACES (TEMPORARY CLEARWAYS) ORDER 2008
+# TT Races (Temporary Clearways) Order 2008
 
 Statutory Document No, 3 81 /08
 ROAD RACES ACT 1982
