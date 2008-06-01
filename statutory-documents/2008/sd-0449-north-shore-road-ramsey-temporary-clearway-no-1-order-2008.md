@@ -1,4 +1,4 @@
-# NORTH SHORE ROAD (RAMSEY) (TEMPORARY CLEARWAY) (NO 1) ORDER 2008
+# North Shore Road (Ramsey) (Temporary Clearway) (No 1) Order 2008
 
 Statutory Document No. 4 4 9 /08
 ROAD TRAFFIC REGULATION ACT 1985
