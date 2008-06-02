@@ -1,4 +1,4 @@
-# In exercise of the powers conferred on the Department of Transport by Section 3g of the Highways Act1986', and of all other enabling powers, the foliowing order is hereby made:-
+# In exercise of the powers conferred on the Department of Transport by Section 3g of the Highways Act1986', and of all other enabling powers, the foliowing order is hereby made
 
 In exercise of the powers conferred on the Department of Transport by Section 3g of the Highways Act1986', and of all other enabling powers, the foliowing order is hereby made:-
 Statutory Document No, 421 /08
