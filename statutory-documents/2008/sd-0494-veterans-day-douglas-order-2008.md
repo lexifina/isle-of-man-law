@@ -1,4 +1,4 @@
-# VETERANS' DAy (DOUGLAS) ORDER 2008
+# Veterans' Day (Douglas) Order 2008
 
 Statutory Document No. 49 4 /08
 HIGHWAYS ACT 1986
