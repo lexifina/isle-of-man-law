@@ -1,4 +1,4 @@
-# PEEL VIKING LONGBOAT RACES (TEMPORARY CLEARWAY) ORDER 2008
+# Peel Viking Longboat Races (Temporary Clearway) Order 2008
 
 Statutory Document No. 522 108
 Road Traffic Regulation Act 1985
