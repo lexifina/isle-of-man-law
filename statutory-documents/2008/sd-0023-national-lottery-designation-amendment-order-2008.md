@@ -1,4 +1,4 @@
-# NATIONAL LOTTERY (DESIGNATION) (AMENDMENT) ORDER 2008
+# National Lottery (Designation) (Amendment) Order 2008
 
 Statutory Document No. 23108
 NATIONAL LOTTERY ACT 1999
