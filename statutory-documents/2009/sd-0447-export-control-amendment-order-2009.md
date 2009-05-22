@@ -1,4 +1,4 @@
-# EXPORT CONTROL (AMENDMENT) ORDER 2009
+# Export Control (Amendment) Order 2009
 
 Statutory Document No. 447/09 
 CUSTOMS AND EXCISE ACT 1993 
