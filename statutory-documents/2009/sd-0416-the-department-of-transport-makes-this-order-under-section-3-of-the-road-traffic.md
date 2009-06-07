@@ -1,4 +1,4 @@
-# The Department of Transport makes this Order under Section 3 of the Road TrafficRegulation Act 1985r.
+# The Department of Transport makes this Order under Section 3 of the Road TrafficRegulation Act 1985r
 
 Statutory Document No. 416 /09
 ROAD TRAFFIC REGULATION ACT 1985
