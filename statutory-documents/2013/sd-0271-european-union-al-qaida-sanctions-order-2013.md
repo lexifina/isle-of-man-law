@@ -1,0 +1,2103 @@
+# European Union (Al-Qaida Sanctions) Order 2013
+
+European Union (Al-Qaida Sanctions) Order 2013 Article 1 
+ 
+ 
+c SD No.0271/13 Page 1  
+ 
+Statutory Document No. 0271/13 
+c 
+European Communities (Isle of Man) Act 1973 
+EUROPEAN UNION (AL-QAIDA SANCTIONS) ORDER 
+2013 
+Approved by Tynwald: 15 October 2013 
+Coming into operation in accordance with article 2 
+The Council of Ministers makes the following Order under sections 2A and 2C of the 
+European Communities (Isle of Man) Act 1973. 
+1 Title 
+This Order is the European Union (Al-Qaida Sanctions) Order 2013. 
+2 Commencement 
+This Order comes into operation immediately after it is made. 
+3 Application of EU instrument 
+(1) Subject to paragraph (2), Council Regulation (EC) No 881/2002 of 27 May 
+2002 imposing certain specific restrictive measures directed against 
+certain persons and entities associated with the Al -Qaida network 1, as 
+amended by the EU instruments listed in paragraph (3)  and with the 
+further modifications to that instrument as amended set out in the 
+Schedule, applies as part of the law of the Island. 
+(2) This Order does not apply in respect of provisions that apply as part of 
+the law of the Island under section 2(1) of the European Communities 
+(Isle of Man) Act 1973. 
+(3) The EU instruments referred to in paragraph (1) are— 
+                                           
+1 OJ L 139, 29.5.2002, p.9. This is the current title of Council Regulation (EC) No 881/2002 as amended. The 
+original title was: Council Regulation (EC) No 881/2002 of 27 May 2002 imposing certain specific restrictive 
+measures directed against certain persons and entities associated with Usama bin Laden, the Al-Qaida 
+network and the Taliban, and repealing Council Regulation (EC) No 467/2001 prohibiting the export of 
+certain goods and services to Afghanistan, strengthening the flight ban and extending the freeze of funds 
+and other financial resources in respect of the Taliban of Afghanistan  
+
+Article 4 European Union (Al-Qaida Sanctions) Order 2013 
+ 
+ 
+Page 2 SD No.0271/13 c 
+ 
+(a) Council Regulation (EC) No 561/2003 2 of 27 March 2003 
+amending, as regards exceptions to the freezing of funds and 
+economic resources, Regulation (EC) No 881/2002 imposing 
+certain specific restrictive measures directed against certain 
+persons and entities associat ed with Usama bin Laden, the Al -
+Qaida network and the Taliban; 
+(b) Council Regulation (EU) No 1286/2009 3 of 22 December 2009 
+amending Regulation (EC) No 881/2002 imposing certain specific 
+restrictive measures directed against certain persons and entities 
+associated with Usama bin Laden, the Al -Qaida network and the 
+Taliban; 
+(c) Council Regulation (EU) No 754/20114 of 1 August 2011 amending 
+Regulation (EC) No 881/2002 imposing certain specific restrictive 
+measures directed against certain persons and entitie s associated 
+with Usama bin Laden, the Al -Qaida network and the Taliban; 
+and 
+(d) Council Regulation (EU) No 596/2013 5 of 24 June 2013 amending 
+Regulation (EC) No 881/2002 imposing certain specific restrictive 
+measures directed against certain persons and e ntities associated 
+with the Al-Qaida network. 
+4 Revocation 
+The following are revoked— 
+(a) European Communities (Al -Qaida and Taliban Sanctions) (Application) 
+Order 20026; 
+(b) European Union (Al -Qaida and Taliban Sanctions) (Application) 
+(Amendment) Order 20117; and 
+(c) European Union (Al -Qaida and Taliban Sanctions) (Application) 
+(Amendment) (No. 2) Order 20118. 
+                                           
+2 OJ L 82, 29.3.2003, p.1 
+3 OJ L 346, 23.12.2009, p.42 
+4 OJ L 199, 2.8.2011, p.23 
+5 OJ L 172, 25.6.2013, p.1 
+6 SD 444/02 
+7 SD 120/11 
+8 SD 0779/11 
+
+European Union (Al-Qaida Sanctions) Order 2013 Article 4 
+ 
+ 
+c SD No.0271/13 Page 3  
+ 
+MADE     08:00     19 JULY 2013 
+W GREENHOW 
+Chief Secretary 
+ 
+
+
+
+European Union (Al-Qaida Sanctions) Order 2013 SCHEDULE 
+ 
+ 
+c SD No.0271/13 Page 5  
+ 
+SCHEDULE 
+[Article 3(1)] 
+MODIFICATIONS TO THE APPLIED EU INSTRUMENT 
+1 Council Regulation (EC) No 881/2002 of 27 May 2002 imposing certain 
+specific restrictive measures directed against certain persons and 
+entities associated with the Al-Qaida network 
+(1) Except where otherwise provided below, references in the Regulation to 
+“Member State” and “Member States”, “the Community” and “the 
+Union” shall be read as if the Island were itself a Member State, its 
+territory were included within t he territory of the Union and for the 
+purposes of European Union law were a separate country from the 
+United Kingdom. 
+(2) Except where otherwise provided below, references in the Regulation to 
+any Annex to the Regulation are to be construed as references to th e 
+Annex as amended from time to time. 
+(3) In Article 5, omit paragraph 3. 
+(4) For Article 7 substitute— 
+«Article 7 
+The Treasury shall publish a notification of any amendment to Annex I 
+or Annex Ia as soon as reasonably practical after the amendment has 
+been made.». 
+(5) The references to Annex I and Annex Ia in the substituted Article 7 are 
+not to be construed as references to those Annexes as amended from time 
+to time. 
+(6) For Article 7a substitute— 
+«Article 7a 
+Where a person, entity, body or group has been listed in Annex  I such 
+person, entity, body or group may submit any views on the matter to the 
+Commission.». 
+(7) Omit Article 7b. 
+(8) In Article 7c, omit paragraphs 2, 3 and 4. 
+(9) In Article 7d, omit paragraph 1. 
+(10) In Article 8, for “ The Commission and the Member States shall 
+immediately inform each other” substitute «Member States may inform 
+such other Member States or the Commission as they consider 
+appropriate». 
+(11) In Article 10, omit paragraph 2. 
+
+SCHEDULE European Union (Al-Qaida Sanctions) Order 2013 
+ 
+ 
+Page 6 SD No.0271/13 c 
+ 
+(12) Omit Articles 12 and 13. 
+(13) After Article 13, omit the statement of application and effect. 
+(14) In Annex II, after entry for the United Kingdom insert— 
+«ISLE OF MAN 
+http://www.gov.im/treasury/customs/sanctions.xml». 
+ 
+
+European Union (Al-Qaida Sanctions) Order 2013 Explanatory Note 
+ 
+ 
+c SD No.0271/13 Page 7  
+ 
+EXPLANATORY NOTE 
+(This note is not part of the Order) 
+This Order applies, with modifications, Council Regulation (EC) No 881/2002 imposing 
+certain specific restrictive me asures directed against certain persons and entities 
+associated with the Al -Qaida network  as amended by Council Regulations 561/2003, 
+1286/2009, 754/2011 and 596/2013 as part of the law of the Island. 
+In it s application to the Island references in the Regulation to any Annex to the 
+Regulation are to be construed as references to the Annex as amended from time to 
+time. 
+A copy of Council Regulation (E C) No 881/2002 as amended and modified is included 
+in an Anne x (including copies of the Annexes to the Regulation as they have effect at 
+the time of draft of this Order), but the Annex does not form part of the Order. 
+Previous Orders concerning the application to the Island of Council Regulation (EC) 
+No 881/2002 are revoked. 
+
+
+
+   
+1 
+ 
+Annex 
+ 
+COUNCIL REGULATION (EC) No 881/2002 
+of 27 May 2002 
+imposing certain specific restrictive measures directed against certain persons and entities associated with 
+the Al-Qaida network 
+(title substituted by Council Regulation (EU) No 754/2011) 
+(OJ L 139, 29.5.2002, p. 9) 
+ 
+(Note: amendments made to the text of Regulation (EC) No 881/2002 by the EU instruments referred to in Article 
+3(3) of the Order are listed in the text. Modifications to the text as amended are shown as struckthrough for 
+omissions and as bold for inserted/substituted text.) 
+ 
+THE COUNCIL OF THE EUROPEAN UNION, 
+Having regard to the Treaty establishing the European Community, and in particular Articles 60, 301 and 308 
+thereof, 
+Having regard to Common Position 2002/402/CFSP concerning restrictive measures against Usama bin Laden, 
+members of the Al-Qaida organisation and the Taliban and other individuals, groups, undertakings and entities 
+associated with them and repealing Common Positions 96/746/CFSP, 1999/727/CFSP, 2001/154/CFSP and 
+2001/771/CFSP1, 
+Having regard to the proposal from the Commission2, 
+Having regard to the opinion of the European Parliament 3, 
+Whereas: 
+(1)  On 16 January 2002, the Security Council of the United Nations adopted Resolution 1390(2002) determining 
+that the Taliban had failed to respond to its demands made in a number of previous resolutions and 
+condemning the Taliban for allowing Afghanistan to be used as a base for terrorist training and activities and 
+also condemning the Al-Qaida network and other associated terrorist groups for their terrorist acts and 
+destruction of property. 
+(2)  The Security Council decided, inter alia, that the flight ban and certain export restrictions imposed on 
+Afghanistan further to its Resolutions 1267(1999) and 1333(2000) should be repealed and that the scope of the 
+freezing of funds and the prohibition on funds being made available, which were imposed further to these 
+Resolutions, should be adjusted. It also decided that a prohibition on providing the Taliban and the Al-Qaida 
+organisation with certain services related to military activities should be applied. In accordance with paragraph 
+3 of Resolution 1390(2002), those measures will be reviewed by the Security Council 12 months after 
+adoption of the resolution and at the end of this period the Security Council will either allow the measures to 
+continue or decide to improve them. 
+(3)  In this regard, the Security Council recalled the obligation to implement in full its Resolution 1373(2001) with 
+regard to any member of the Taliban and the Al-Qaida organisation, but also with regard to those who are 
+associated with them and have participated in the financing, planning, facilitation, preparation or perpetration 
+of terrorist acts. 
+(4)  These measures fall under the scope of the Treaty and, therefore, notably with a view to avoiding distortion of 
+competition, Community legislation is necessary to implement the relevant decisions of the Security Council 
+as far as the territory of the Community is concerned. For the purpose of this Regulation, the territory of the 
+Community is deemed to encompass the territories of the Member States to which the Treaty is applicable, 
+under the conditions laid down in that Treaty. 
+(5)  In order to create maximum legal certainty within the Community, the names and other relevant data with 
+regard to natural or legal persons, groups or entities whose funds should be frozen further to a designation by 
+the UN authorities, should be made publicly known and a procedure should be established within the 
+Community to amend these lists. 
+(6)  The competent authorities of the Member States should, where necessary, be empowered to ensure 
+compliance with the provisions of this Regulation. 
+                                           
+1 See page 4 of this Official Journal. 
+2  Proposal submitted on 6 March 2002 (not yet published in the Official Journal). 
+3 Opinion delivered on 11 April 2002 (not yet published in the Official Journal). 
+
+    
+2 
+ 
+(7)  UN Security Council Resolution 1267(1999) provides that the relevant UN Sanctions Committee may grant 
+exemptions from the freezing of funds on grounds of humanitarian need. Therefore, provision needs to be 
+made to render such exemptions applicable throughout the Community. 
+(8)  For reasons of expediency, the Commission should be empowered to amend the Annexes to this Regulation on 
+the basis of pertinent notification or information by the UN Security Council, the relevant UN Sanctions 
+Committee and Member States, as appropriate. 
+(9)  The Commission and Member States should inform each other of the measures taken under this Regulation 
+and of other relevant information at their disposal in connection with this Regulation, and cooperate with the 
+relevant UN Sanctions Committee, in particular by supplying it with information. 
+(10)  Member States should lay down rules on sanctions applicable to infringements of the provisions of this 
+Regulation and ensure that they are implemented. Those sanctions must be effective, proportionate and 
+dissuasive. 
+(11)  Taking into account that the freezing of funds is to be adjusted, it is necessary to ensure that sanctions for 
+breaches of this Regulation can be imposed as of the date of entry into force of this Regulation. 
+(12)  In view of the measures imposed under Resolution 1390(2002) it is necessary to adjust the measures imposed 
+in the Community by repealing Council Regulation (EC) No 467/20014 and adopting a new Regulation, 
+HAS ADOPTED THIS REGULATION: 
+Article 1 
+For the purpose of this Regulation, the following definitions shall apply: 
+1.  ‘funds’ means financial assets and economic benefits of every kind, including but not limited to cash, cheques, 
+claims on money, drafts, money orders and other payment instruments; deposits with financial institutions or 
+other entities, balances on accounts, debts and debt obligations; publicly and privately traded securities and debt 
+instruments, including stocks and shares, certificates presenting securities, bonds, notes, warrants, debentures, 
+derivatives contracts; interest, dividends or other income on or value accruing from or generated by assets; 
+credit, right of set-off, guarantees, performance bonds or other financial commitments; letters of credit, bills of 
+lading, bills of sale; documents evidencing an interest in funds or financial resources, and any other instrument 
+of export-financing; 
+2.  ‘economic resources’ means assets of every kind, whether tangible or intangible, movable or immovable, which 
+are not funds but can be used to obtain funds, goods or services; 
+3.  “freezing of funds” means preventing any move, transfer, alteration, use of, access to, or dealing with funds in 
+any way that would result in any change in their volume, amount, location, ownership, possession, character, 
+destination or other change that would enable the funds to be used, including portfolio management;  
+(point 3 substituted by Council Regulation (EU) No 1286/2009) 
+4.  ‘freezing of economic resources’ means preventing their use to obtain funds, goods or services in any way, 
+including, but not limited to, by selling, hiring or mortgaging them. 
+5. “Sanctions Committee” means the Committee of the UN Security Council established pursuant to UN Security 
+Council Resolution 1267 (1999) concerning Al Qaida;  
+(point 5 inserted by Council Regulation (EU) No 1286/2009 and amended by Council Regulation (EU) No 754/2011) 
+6.  “Statement of reasons” means the publicly releasable portion of the statement of case as provided by the 
+Sanctions Committee and/or, where applicable, the narrative summary of reasons for listing as provided by the 
+Sanctions Committee. 
+(point 6 inserted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 2 
+1.  All funds and economic resources belonging to, owned, held or controlled by a natural or legal person, entity, 
+body or group listed in Annex I and Annex Ia, shall be frozen.  
+(paragraph 1 amended by Council Regulation (EU) No 596/2013) 
+2.  No funds or economic resources shall be made available, directly or indirectly, to, or for the benefit of, natural 
+or legal persons, entities, bodies or groups listed in Annex I.  
+3.  Annex I shall consist of natural and legal persons, entities, bodies and groups designated by the UN Security 
+Council or by the Sanctions Committee as being associated with, the Al-Qaida network.  
+(paragraph 3 amended by Council Regulation (EU) No 754/2011) 
+                                           
+4 OJ L 67, 9.3.2001, p. 1. 
+
+   
+3 
+ 
+3a.  Annex Ia consists of a natural person previously designated by the Security Council and previously included 
+in Annex I, in relation to whom the Security Council decided that specific conditions should be applied when 
+unfreezing funds or economic resources that were frozen pursuant to the designation of the person in Annex I. 
+(paragraph 3a inserted by Council Regulation (EU) No 596/2013) 
+4.  The prohibition set out in paragraph 2 shall not give rise to liability of any kind on the part of the natural or 
+legal persons, entities, bodies or groups concerned, if they did not know, and had no reasonable cause to suspect, 
+that their actions would infringe these prohibitions. 
+(Article 2 substituted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 2a 
+1.  Article 2 shall not apply to funds or economic resources where:  
+(a)  any of the competent authorities of the Member States, as listed in Annex II, has determined, upon a 
+request made by an interested natural or legal person, that these funds or economic r esources:  
+(i)  are necessary to cover basic expenses, including payments for foodstuffs, rent or mortgage, 
+medicines and medical treatment, taxes, insurance premiums, and public utility charges;  
+(ii)  are intended exclusively for payment of reasonable professional fees and reimbursement of incurred 
+expenses associated with the provision of legal services;  
+(iii)  are intended exclusively for payment of fees or service charges for the routine holding or 
+maintenance of frozen funds or economic resources;  
+(iv)  are necessary for extraordinary expenses; or  
+(v)  were frozen pursuant to the inclusion, in Annex I, of a natural person as listed in Annex Ia; and  
+(b)  the determination referred to in point (a) has been notified to the Sanctions Committee; and  
+(i)  in the case of a determination under point (a)(i), (ii) or (iii), the Sanctions Committee has not 
+objected to the determination within three working days of notification;  
+(ii)  in the case of a determination under point (a) (iv), the Sanctions Committee has approved the 
+determination; or  
+(iii)  in case of a determination under point (a)(v), the competent authority of the relevant Member State, 
+as listed in Annex II, has provided assurances to the Sanctions Committee that the funds or 
+economic resources will not be transferred, directly or indirectly, to any natural or legal person, 
+entity, body or group, as listed in Annex I, or otherwise used for terrorist purposes, in line with 
+UNSCR 1373 (2001), and no member of the Sanctions Committee has objected to the 
+determination within 30 days of notification. 
+(paragraph 1 substituted by Council Regulation (EU) No 596/2013) 
+2.  ... 
+(paragraph 2 omitted by Council Regulation (EU) No 596/2013) 
+3.  Funds released and transferred within the Community in order to meet expenses or recognised by virtue of this 
+Article shall not be subject to further restrictive measures pursuant to Article 2. 
+4.  Article 2(2) shall not apply to the addition to frozen accounts of: 
+(a)  interest or other earnings due on those accounts; or 
+(b)  payments due under contracts, agreements or obligations that arose prior to the date on which those 
+accounts became subject to the provisions of UN Security Council resolutions implemented successively 
+through Regulation (EC) No 337/20005, Regulation (EC) No 467/20016 or this Regulation. 
+In the same manner as the account to which they are added, such interest, other earnings and payments shall also be 
+frozen. 
+(Article 2a inserted by Council Regulation (EC) No 561/2003) 
+ 
+Article 2b 
+Article 2(2) shall not prevent financial or credit institutions in the Union from crediting frozen accounts where they 
+receive funds transferred to the account of a listed natural or legal person, entity, body or group, provided that any 
+additions to such accounts will also be frozen. The financial or credit institution shall inform the competent 
+authorities about such transactions without delay. 
+(Article 2b inserted by Council Regulation (EU) No 1286/2009) 
+                                           
+5 OJ L 43, 16.2.2000, p. 1; Regulation as last amended by Regulation (EC) No 467/2001. 
+6 OJ L 67, 9.3.2001, p. 1; Regulation as last amended by Regulation (EC) No 881/2002. 
+
+    
+4 
+ 
+ 
+Article 3 
+Without prejudice to the powers of Member States in the exercise of their public authority, it shall be prohibited to 
+provide, directly or indirectly, technical advice, assistance or training related to military activities, including in  
+particular training and assistance related to the manufacture, maintenance and use of arms and related materiel of all 
+types, to any natural or legal person, entity, body or group listed in Annex I. 
+(Article 3 substituted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 4 
+1.  The participation, knowingly and intentionally, in activities, the object or effect of which is, directly or 
+indirectly, to circumvent Article 2 or to promote the transactions referred to in Article 3, shall be prohibited. 
+2.  Any information that the provisions of this Regulation are being, or have been, circumvented shall be notified 
+to the competent authorities of the Member States and, directly or through these competent authorities, to the 
+Commission. 
+ 
+Article 5 
+1.  Without prejudice to the applicable rules concerning reporting, confidentiality and professional secrecy and to 
+the provisions of Article 284 of the Treaty, natural and legal persons, entities and bodies shall: 
+(a)  provide immediately any information which would facilitate compliance with this Regulation, such as 
+accounts and amounts frozen in accordance with Article 2, to the competent authorities of the Member States 
+listed in Annex II where they are resident or located, and, directly or through these competent authorities, to 
+the Commission. 
+In particular, available information in respect of funds or economic resources owned or controlled by persons 
+designated by the United Nations Security Council or the Sanctions Committee and listed in Annex I during 
+the period of six months before the entry into force of this Regulation shall be provided; 
+(second subparagraph of Article 5(1)(a) substituted by Council Regulation (EU) No 1286/2009) 
+(b)  cooperate with the competent authorities listed in Annex II in any verification of this information. 
+2.  Any information provided or received in accordance with this Article shall be used only for the purposes for 
+which it was provided or received. 
+3.  Any additional information directly received by the Commission shall be made available to the competent 
+authorities of the Member States concerned. 
+ 
+Article 6 
+The freezing of funds and economic resources or the refusal to make funds or economic resources available, carried 
+out in good faith on the basis that such action is in accordance with this Regulation, shall not give rise to liability of 
+any kind on the part of the natural or legal person, entity or body implementing it, or its directors or employees, 
+unless it is proved that the funds and economic resources were froze n, or not made available, as a result of 
+negligence. 
+(Article 6 substituted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 7 
+1.  The Commission shall be empowered to:  
+(a)  amend Annex I and Ia, where necessary in accordance with the procedure referred to in Article 7b(2), and  
+(paragraph 1(a) amended by Council Regulation (EU) No 596/2013) 
+(b)  amend Annex II on the basis of information supplied by Member States.  
+(paragraph 1 substituted by Council Regulation (EU) No 1286/2009) 
+2.  Without prejudice to the rights and obligations of the Member States under the Charter of the United Nations, 
+the Commission shall maintain all necessary contacts with the Sanctions Committee for the pu rpose of the effective 
+implementation of this Regulation. 
+Article 7 
+The Treasury shall publish a notification of any amendment to Annex I or Annex Ia as soon as reasonably 
+practical after the amendment has been made.  
+ 
+  
+
+   
+5 
+ 
+Article 7a 
+1.  Where the United Nations Security Council or the Sanctions Committee decides to list a natural or legal 
+person, entity, body or group for the first time, the Commission shall, as soon as a statement of reasons has been 
+provided by the Sanctions Committee, take a decision to include such person, entity, body or group in Annex I.  
+2.  Once the decision referred to in paragraph 1 has been taken, the Commission shall without delay communicate 
+the statement of reasons provided by the Sanctions Committee, to the person, entity, body or group concerned, 
+either directly, if the address is known, or following the publication of a notice, providing him, her or it an 
+opportunity to express his, her or its views on the matter.  
+3.  Where observations are submitted, the Commission shall review its decision referred to in paragraph 1 in the 
+light of those observations and after following the procedure referred to in Article 7b(2). Those observations shall 
+be forwarded to the Sanctions Committee. The Commission shall communicate the result of its review to the 
+person, entity, body or group concerned. The result of the review shall also be forwarded to the Sanctions 
+Committee.  
+4.  If a further request is made, based on substantial new evidence, to remove a person, entity, bo dy or group from 
+Annex I, the Commission shall conduct a further review in accordance with paragraph 3 and after following the 
+procedure referred to in Article 7b(2).  
+5.  Where the United Nations decide to de-list a person, entity, body or group, or to amend the identifying data of 
+a listed person, entity, body or group, the Commission shall amend Annex I accordingly.  
+(Article 7a inserted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 7a 
+Where a person, entity, body or group has been listed in Annex I such person, entity, body or group may 
+submit any views on the matter to the Commission.  
+ 
+Article 7b 
+1.  The Commission shall be assisted by a committee.  
+2.  Where reference is made to this paragraph, Articles 5 and 7 of Decision 1999/468/EC shall apply.   
+The period laid down in Article 5(6) of Decision 1999/468/EC shall be set at three months.  
+(Article 7b inserted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 7c 
+1.  Persons, entities, bodies and groups which were included in Annex I before 3 September 2008 and continue to 
+be listed, may present to the Commission a request for a statement of reasons. The request shall be submitted in 
+writing in an official language of the Union.  
+2.  As soon as the requested statement of reasons is provided by the Sanctions Committee, the Commission shall 
+communicate it to the person, entity, body or group concerned, providing him, her or it an opportunity to express 
+his, her or its views on the matter.  
+3.  Where observations are submitted, the Commission shall review the decision to include the person, entity, 
+body or group concerned in Annex I, in the light of those observations and after following the procedure referred to 
+in Article 7b(2). Those observations shall be forwarded to the Sanctions Committee. The Commission shall 
+communicate the result of its review to the person, entity, body or group concerned. The result of the review shall 
+also be forwarded to the Sanctions Committee.  
+4.  If a further request is made, based on substantial new evidence, to remove a person, entity, body or group from 
+Annex I, the Commission shall conduct a further review in accordance with paragraph 3 and after following the 
+procedure referred to in Article 7b(2).  
+(Article 7c inserted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 7d 
+1.  The Commission shall process personal data in order to carry out its tasks under this Regulation and in 
+accordance with the provisions of Regulation (EC) No 45/2001 of the European Parliament and of the Council of 
+18 December 2000 on the protection of individuals with regard to the processing of personal data by the 
+Community institutions and bodies and on the free movement of such data 7.  
+                                           
+7 OJ L 8, 12.1.2001, p. 1 
+
+    
+6 
+ 
+2.  Annex I and Annex Ia shall include, where available, information on listed natural persons that is provided by 
+the United Nations Security Council or by the Sanctions Committee and that is necessary for the purpose of 
+identifying the persons concerned. Such information may include:  
+(a)  surname and given names, including alias names and titles, if any;  
+(b)  date and place of birth;  
+(c)  nationality;  
+(d)  passport and ID card numbers;  
+(e)  fiscal and social security numbers;  
+(f)  gender;  
+(g)  address or other information on whereabouts;  
+(h)  function or profession;  
+(i)  the date of designation referred to in Article 2(3).  
+(Article 7d inserted by Council Regulation (EU) No 1286/2009 and paragraph (2) amended by Council Regulation (EU) No 596/2013) 
+ 
+Article 7e 
+Annex I shall include, where available, information on legal persons and entities that is provided by the United 
+Nations Security Council or by the Sanctions Committee and that is necessary for the purpose of identifying the 
+person or entity concerned. Such information may include:  
+(a)  name;  
+(b)  place and date of registration;  
+(c)  registration number;  
+(d)  principal place of business or other information on the whereabouts;  
+(e)  date of designation referred to in Article 2(3).  
+(Article 7e inserted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 8 
+The Commission and the Member States shall immediately inform each other Member States may inform such 
+other Member States or the Commission as they consider appropriate  of the measures taken under this 
+Regulation and shall supply each other with relevant information at their disposal in connection with this 
+Regulation, in particular information received in accordance with Article 5 and in respect of violation and 
+enforcement problems and judgements handed down by national courts. 
+ 
+Article 9 
+This Regulation shall apply notwithstanding any rights conferred or obligations imposed by any international 
+agreement signed or any contract entered into or any licence or permit granted before the entry into force of this 
+Regulation. 
+ 
+Article 10 
+1.  Each Member State shall determine the sanctions to be imposed where the provisions of this Regulation are 
+infringed. 
+Such sanctions shall be effective, proportionate and dissuasive. 
+2.  Pending the adoption, where necessary, of any legislation to this end, the sanctions to be imposed where the 
+provisions of this Regulation are infringed, shall be those determined by the Member States in accordance with 
+Article 13 of Regulation (EC) No 467/2001. 
+3.  Each Member State shall be responsible for bringing proceedings against any natural or legal person, group or 
+entity under its jurisdiction, in cases of violation of any of the prohibitions laid down in this Regulation by any such 
+person, group or entity. 
+ 
+Article 11 
+This Regulation shall apply:  
+(a)  within the territory of the Union, including its airspace;  
+
+   
+7 
+ 
+(b)  on board any aircraft or any vessel under the jurisdiction of a Member State;  
+(c)  to any natural person inside or outside the territory of the Union who is a national of a Member State;  
+(d)  to any legal person, entity or body which is incorporated or constituted under the law of a Member State; (e) to 
+any natural or legal person, entity, body or group in respect of any business done in whole or in part within the 
+Union. 
+(Article 11 substituted by Council Regulation (EU) No 1286/2009) 
+ 
+Article 12 
+Regulation (EC) No 467/2001 is hereby repealed. 
+ 
+Article 13 
+This Regulation shall enter into force on the day following that of its publication in the Official Journal of the 
+European Communities. 
+ 
+This Regulation shall be binding in its entirety and directly applicable in all Member States.  
+ 
+Done at Brussels, 27 May 2002. 
+For the Council 
+The President 
+M. ARIAS CAÑETE 
+ 
+_____________ 
+  
+
+    
+8 
+ 
+ANNEX I 
+(as of 18 July 2013) 
+List of persons, groups and entities referred to in Article 2 
+ 
+Legal persons, groups and entities 
+— Abu Sayyaf Group (alias Al Harakat Al Islamiyya). Address: Philippines. Other information: (a) Associated with Jemaah Islamiyah (JI); (b) Current lea der is 
+Radulan Sahiron. Date of designation referred to in Article 2a (4) (b): 6.10.2001.  
+— Afghan Support Committee (ASC) (alias (a) Lajnat ul Masa Eidatul Afghania, (b) Jamiat Ayat-ur-Rhas al Islamiac, (c) Jamiat Ihya ul Turath al Islamia, (d) Ahya 
+ul Turas, (e) ASC). Address: (a) Headquarters — G. T. Road (probably Grand Trunk Road), near Pushtoon Garhi Pabbi, Peshawar, Pakistan; (b) Cheprahar Hadda, 
+Mia Omar Sabaqah School, Jalabad, Afghanistan. Other information: (a) Associated with the Revival of Islamic Heritage Society ; (b) Abu Bakr al-Jaziri served as 
+finance chief of ASC. Date of designation referred to in Article 2a (4) (b) : 11.1.2002.  
+— Al-Qaida (alias (a) ‘The Base’, (b) Al Qaeda, (c) Islamic Salvation Foundation, (d) The Group for the Preservation of the Holy Sites, (e) The  Islamic Army for the 
+Liberation of Holy Places, (f) The World Islamic Front for Jihad Against Jews  and Crusaders, (g) Usama Bin Laden Network (h) Usama Bin Laden Organisation, (i) 
+Al Qa'ida, (j) Al Qa'ida/Islamic Army). Other information: Formerly listed as Al Qa'ida/Islamic Army. Date of designation ref erred to in Article 2a (4) (b): 
+6.10.2001.  
+— Al Rashid Trust (alias (a) Al-Rasheed Trust, (b) Al Rasheed Trust, (c) Al-Rashid Trust, (d) Aid Organisation of The Ulema, Pakistan, (e) Al Amin Welfare Trust, 
+(f) Al Amin Trust, (g) Al Ameen Trust, (h) Al-Ameen Trust, (i) Al Madina Trust, (j) Al-Madina Trust, Pakistan). Address: (a) Kitas Ghar, Nazimabad 4, Dahgel -
+Iftah, Karachi, Pakistan; (b) Jamia Maajid, Sulalman Park, Melgium Pura, Lahore, Pakistan; (c) Office Dha’rbi -M’unin, Opposite Khyber Bank, Abbottabad Road, 
+Mansehra, Pakistan; (d) Office Dha’rbi-M’unin ZR Brothers, Katcherry Road, Chowk Yadgaar, Peshawar, Pakistan; (e) Office Dha’rbi -M’unin, Rm No. 3, Moti 
+Plaza, Near Liaquat Bagh, Muree Road, Rawalpindi, Pakistan; (f) Office Dha’rbi -M’unin, Top Floor, Dr. Dawa Khan Dental Clinic Surgeon, Main Baxae , Mingora, 
+Swat, Pakistan; (g) Kitab Ghar, Darul Ifta Wal Irshad, Nazimabad No 4, Karachi, Pakistan (Tel. (a) 668 33 01; (b) 0300 - 820 91 99, Fax 662 38 14); (h) 302b-40, 
+Good Earth Court, Opposite Pia Planitarium, Block 13a, Gulshan -I Igbal, Karachi, Pakistan (Tel. 497 92 63); (i) 617 Clifton Center, Block 5, 6th Floor, Clifton, 
+Karachi, Pakistan (Tel. 587 25 45); (j) 605 Landmark Plaza, 11 Chundrigar Road, Opposite Jang Building, Karachi, Pakistan (Te l. 262 38 18-19); (k) Jamia Masjid, 
+Sulaiman Park, Begum Pura, Lahore, Pakistan (Tel. 042-681 20 81). Other information: (a) Headquarters in Pakistan; (b) Operations in Afganistan: Herat, Jalalabad, 
+Kabul, Kandahar, Mazar, Sherif, also operations in Kosovo, Chechnya; (c) Until 21.10.2008 the UN list included the entries ‘Al Rashid Trust’ (listed on 6.10.2001) 
+and ‘Aid Organization of the Ulema, Pakistan’ (listed on 24.4.2002 and amended on 25.7.2006); The two entries were consolidat ed into this entity on 21 October 
+2008; (d) Founded by Mufti Rashid Ahmad Ledahyanoy; (e) Associated with Jaish-i- Mohammed, (f) Banned in Pakistan since October 2001; (g) Despite the closure 
+of its offices in Pakistan in February 2007 it has continued its activities. Date of designation referred to in Article 2a (4 ) (b): 6.10.2001.  
+— Al-Haramain Islamic Foundation (alias (a) Vazir, (b) Vezir). Address: (a) 64 Poturmahala, Travnik, Bosnia and Herzegovina; (b) S arajevo, Bosnia and 
+Herzegovina. Other information: Employees and associates include Najib Ben Mohamed Ben Salem Al -Waz. Date of designation referred to in Article 2a (4) (b): 
+13.3.2002.  
+— Al-Haramain Islamic Foundation (Somalia). Address: Somalia. Other information: The founder and former leader is Aqeel Abdulaziz Aqeel al-Aqeel. Date of 
+designation referred to in Article 2a (4) (b): 13.3.2002.  
+— Al-Itihaad Al-Islamiya/AIAI (alias AIAI). Other information: Reported to have operated in Somalia and Ethiopia. Date of designation referred to in Article 2a (4 ) 
+(b): 6.10.2001.  
+— Egyptian Islamic Jihad (alias (a) Egyptian Al-Jihad; (b) Jihad Group, (c) New Jihad, (d) Al-Jihad, (e) Egyptian Islamic Movement. Other information: Co -
+founded by Aiman Muhammed Rabi al-Zawahiri, who was also its military leader. Date of designation referred to in Article 2a (4) (b): 6.10.2001.  
+— Ansar al-Islam (alias (a) Devotees of Islam, (b) Jund al-Islam, (c) Soldiers of Islam, (d) Kurdistan Supporters of Islam, (e) Supporters of Islam in Kurdistan, (f) 
+Followers of Islam in Kurdistan, (g) Kurdish Taliban, (h) Soldiers of God, (i) Ansar al -Sunna Army, (j) Jaish Ansar al-Sunna, (k) Ansar al-Sunna). Other 
+information: (a) The founder is Najmuddin Faraj Ahmad; (b) Associated with Al -Qaida in Iraq; (c) Located and primarily active in northern Iraq but maintains a 
+presence in western and central Iraq. Date of designation referred to in Article 2a(4)(b): 24.2.2003.  
+— Armed Islamic Group (alias (a) Al Jamm'ah Al Islamiah Al-Musallah, (b) GIA, (c) Groupe Islamique Armé). Other information: Located in Algeria. Date of 
+designation referred to in Article 2a (4) (b): 6.10.2001.  
+— Asbat al-Ansar. Address: Ein el-Hilweh camp, Lebanon. Other information: (a) Active in northern Iraq; (b) Associated with Al -Qaida in Iraq. Date of designation 
+referred to in Article 2a (4) (b): 6.10.2001.  
+— Benevolence International Fund (alias Benevolent International Fund, (b) BIF-Canada). Address: (a) 2465, Cawthra Road, Unit 203, Mississauga, Ontario, L5A 
+3P2 Canada; (b) PO box 1508, Station B, Mississauga, Ontario, L4Y 4G2 Canada; (c) PO box 40015, 75, King Street South, Waterl oo, Ontario, N2J 4V1 Canada; (d) 
+92, King Street, 201, Waterloo, Ontario, N2J 1P5 Canada. Other information: Associated with Benevolence International Foundat ion. Date of designation referred to 
+in Article 2a (4) (b): 21.11.2002.  
+— Eastern Turkistan Islamic Movement (ETIM) (alias (a) The Eastern Turkistan Islamic Party, (b) The Eastern Turkistan Islamic Party of Allah, (c) Islamic Party of 
+Turkestan (d) Djamaat Turkistan, (e) ETIM). Other information: Active in China, South Asia and Central Asia. Date of designat ion referred to in Article 2a (4) (b): 
+11.9.2002.  
+— Global Relief Foundation (GRF) Address: (a) 9935 South 76th Avenue, Unit 1, Bridgeview, Illinois 60455, U.S.A.; (b) PO Box 14 06, Bridgeview, Illinois 60455, 
+U.S.A. Other information: (a) Other foreign locations: Afghanistan, Bangladesh, Eritrea, Ethiopia, Georgia, India, Iraq, West Bank and Gaza, Somalia and Syria; (b) 
+U.S. Federal Employer Identification: 36-3804626; (c) V.A.T. Number: BE 454419759. Date of designation referred to in Article 2a (4) (b): 2 2.10.2002.  
+— Harakat Ul-Mujahidin/HUM (alias (a) Al-Faran, (b) Al-Hadid, (c) Al-Hadith, (d) Harakat Ul-Ansar, (e) HUA, (f) Harakat Ul-Mujahideen), (g) HUM. Address: 
+Pakistan. Other information: (a) Associated with Jaish-i- Mohammed, Lashkar i Jhangvi (LJ) and Lashkar-e-Tayyiba; (b) Active in Pakistan and Afghanistan; (c) 
+Banned in Pakistan. Date of designation referred to in Article 2a (4) (b): 6.10.2001.  
+— Islamic Army of Aden  
+— Islamic International Brigade (IIB) (alias (a) The Islamic Peacekeeping Brigade, (b) The Islamic Peacekeeping Army, (c) The International Brigade, (d) Islamic 
+Peacekeeping Battalion, (e) International Battalion, (f) Islamic Peacekeeping International Brigade), (g) (IIB). Other inform ation: Linked to the Riyadus-Salikhin 
+Reconnaissance and Sabotage Battalion of Chechen Martyrs (RSRSBCM) and the Special Purpose Islamic Regiment (SPIR). Date of d esignation referred to in 
+Article 2a(4)(b): 4.3.2003.  
+— Islamic Movement of Uzbekistan (alias IMU). Other information: (a) Associated with the Eastern Turkistan Islamic Movement, Islamic Jihad Group and Emarat 
+Kavkaz; (b) Active in the Afghanistan/Pakistan border area, northern Afghanistan and Central Asia. Date of designation referr ed to in Article 2a (4) (b): 6.10.2001.  
+— Jaish-I-Momhammed (alias Army of Mohammed). Address: Pakistan. Other information: (a) Based in Peshawar and Muzaffarabad, Pakistan; (b) Associated wit h 
+Harakat ul-Mujahidin / HUM, Lashkar-e-Tayyiba, Al-Akhtar Trust International and Harakat-ul Jihad Islami; (c) Banned in Pakistan. Date of designation referred to 
+in Article 2a (4) (b): 17.10.2001.  
+— Jam’yah Ta’awun Al-Islamia (alias (a) Society of Islamic Cooperation, (b) Jam’iyat Al Ta’awun Al Islamiyya, (c) JIT). Address: Kandahar City, Afg hanistan. 
+Other information: Founded by Usama Mohammad Awad bin Laden in 2001. Date of designation referred to in Article 2a (4) (b): 1 7.10.2001.  
+— Jemaah Islamiya (alias (a) Jema'ah Islamiyah, (b) Jemaah Islamiyah, (c) Jemaah Islamiah, Jamaah Islamiyah, (d) Jama'ah Islamiyah). Other information: (a) 
+Operates in Southeast Asia, including Indonesia, Malaysia and the Philippines; (b) Associated with the Abu Sayyaf Group. Date  of designation referred to in Article 
+2a (4) (b): 25.10.2002.  
+— Lajnat Al Daawa Al Islamiya (alias (a) LDI, (b) Lajnat Al Dawa, (c) Islamic Missionary Commission). Address: (a) Afghanistan, (b) Pakistan. Othe r information: 
+Associated with the Libyan Islamic Fighting Group. Date of designation referred to in Article 2a (4) (b): 20.2.2003 .  
+— Lashkar i Jhangvi (LJ) (alias LJ). Other information: (a) Based primarily in Pakistan’s Punjab region and in the city of Karachi; (b) Active in Pakistan al though 
+banned as at 2010. Date of designation referred to in Article 2a (4) (b): 3.2.2003.  
+— Libyan Islamic Fighting Group (alias LIFG). Address: Libya. Other information: Members in Afghanistan merged with Al -Qaida in November 2007. Date of 
+designation referred to in Article 2a (4) (b): 6.10.2001.  
+
+   
+9 
+ 
+— Moroccan Islamic Combatant Group (alias (a) GICM, (b) Groupe Islamique Combattant Marocain). Address: Morocco. Other information: Associated with the 
+Organization of Al-Qaida in the Islamic Maghreb. Date of designation referred to in Article 2a (4) (b): 10.10.2002.  
+— Rabita Trust. Address: (a) Room 9A, Second Floor, Wahdat Road, Education Town, Lahore, Pakistan; (b) Wares Colony, Lahore, Pakistan (at the time of list ing). 
+Date of designation referred to in Article 2a (4) (b): 17.10.2001.  
+— Revival of Islamic Heritage Society (alias (a) Jamiat Ihia Al-Turath Al-Islamiya, (b) Revival of Islamic Society Heritage on the African Continent, (c) Jamia Ihya 
+Ul Turath, (d) RIHS). Address: (a) Pakistan; (b) Afghanistan. Other information: (a) Only the Pakistan and Afghanistan office s of this entity are designated; (b) 
+Associated with Abu Bakr al-Jaziri and Afghan Support Committee (ASC). Date of designation referred to in Article 2a (4) (b): 11.1.2002.  
+— Riyadus-Salikhin Reconnaissance and Sabotage Battalion of Chechen Martyrs (RSRSBCM) (alias (a) Riyadus -Salikhin Reconnaissance and Sabotage Battalion, 
+(b) Riyadh-as-Saliheen, (c) The Sabotage and Military Surveillance Group of the Riyadh al -Salihin Martyrs, (d) Firqat al-Takhrib wa al-Istitla al-Askariyah li 
+Shuhada Riyadh al-Salihin, (e) Riyadu- Salikhin Reconnaissance and Sabotage battalion of Shahids (Martyrs), (f) RSRSBCM). Other information: Associated with 
+the Islamic International Brigade (IIB), the Special Purpose Islamic Regiment (SPIR) and Emarat Kavkaz. Date of designation r eferred to in Article 2a(4)(b): 
+4.3.2003.  
+— The Organization of Al-Qaida in the Islamic Maghreb (alias (a) AQIM, (b) Al Qaïda au Maghreb islamique (AQMI), (c) Le Groupe Salafiste pour la Prédication 
+et le Combat (GSPC), (d) Salafist Group For Call and Combat. Address: (a) Alge ria, (b) Mali, (c) Mauritania, (d) Morocco, (e) Niger, (f) Tunisia. Other information: 
+(a) Headed by Abdelmalek Droukdel; (b) Zone of operation includes Algeria and parts of Mali, Mauritania, Niger, Tunisia and M orocco. Date of designation referred 
+to in Article 2a (4) (b): 6.10.2001.  
+— Special Purpose Islamic Regiment (SPIR) (alias (a) The Islamic Special Purpose Regiment, (b) The al -Jihad-Fisi-Sabililah Special Islamic Regiment, (c) Islamic 
+Regiment of Special Meaning, (d) SPIR).’ Other information: Link ed to the Islamic International Brigade (IIB) and the Riyadus -Salikhin Reconnaissance and 
+Sabotage Battalion of Chechen Martyrs (RSRSBCM). Date of designation referred to in Article 2a(4)(b): 4.3.2003.  
+— Tunisian Combatant Group (alias (a) Groupe Combattant Tunisien, (b), Groupe Islamiste Combattant Tunisien, (c) GICT. Address: Tunisia. Other information: 
+Associated with the Organization of Al-Qaida in the Islamic Maghreb. Date of designation referred to in Article 2a (4) (b): 10.10.2002.  
+— Ummah Tameer E-Nau (UTN) (alias UTN). Address: Street 13, Wazir Akbar Khan, Kabul Afghanistan, Pakistan. Other information: (a) Its directors included 
+Mahmood Sultan Bashir-Ud-Din, Majeed Abdul Chaudhry and Mohammed Tufail; (b) Banned in Pakistan. Date of designation re ferred to in Article 2a (4) (b): 
+24.12. 2001.  
+— Wafa Humanitarian Organisation (alias (a) Al Wafa, (b) Al Wafa Organisation, (c) Wafa Al-Igatha Al-Islamia). Address: (a) Jordan house No 125, Street 54, 
+Phase II. Hayatabad, Peshawar, Pakistan (at the time of listing); (b) Saudi Arabia (at the time of listing); (c) Kuwait (at the time of listing); (d) United Arab Emirates 
+(at the time of listing); (e) Afghanistan (at the time of listing). Other information: Headquarters in Kandahar, Afghanistan as at 2001. Date of designation referred to 
+in Article 2a (4) (b): 6.10.2001.  
+— Djamat Houmat Daawa Salafia (DHDS) (alias (a) DHDS, (b) Djamaat Houmah Al-Dawah Al-Salafiat, (c) Katibat el Ahouel). Address: Algeria Other 
+information: Associated with the Armed Islamic Group (GIA) and the Organization of Al-Qaida in the Islamic Maghreb. Date of designation referred to in Article 2a 
+(4) (b): 11.11.2003.  
+— Al-Haramain Foundation (Indonesia) (alias Yayasan Al-Manahil-Indonesia). Address: Jalan Laut Sulawesi Block DII/4, Kav ling Angkatan Laut Duren Sawit, 
+Jakarta Timur 13440, Indonesia (at the time of listing). Other information: (a) Telephone 021 -86611265 and 021-86611266; (b) Fax: 021- 8620174. Date of 
+designation referred to in Article 2a (4) (b): 26.1.2004.  
+— Al-Haramain Foundation (Pakistan). Address: House No 279, Nazimuddin Road, F -10/1, Islamabad, Pakistan (at the time of listing). Date of designation referred 
+to in Article 2a (4) (b): 26.1.2004.  
+— Al-Haramayn Foundation (Kenya). Address: (a) Nairobi, Kenya (at the t ime of listing); (b) Garissa, Kenya (at the time of listing); (c) Dadaab, Kenya (at the time 
+of listing). Date of designation referred to in Article 2a (4) (b): 26.1.2004.  
+— Al-Haramayn Foundation (Tanzania). Address: (a) PO box 3616, Dar es Salaam, Tanza nia (at the time of listing), (b) Tanga (at the time of listing); (c) Singida (at 
+the time of lising). Date of designation referred to in Article 2a (4) (b): 26.1.2004.  
+— Al Furqan (alias (a) Dzemilijati Furkan, (b) Dzem'ijjetul Furqan, (c) Association fo r Citizens Rights and Resistance to Lies, (d) Dzemijetul Furkan, (e) 
+Association of Citizens for the Support of Truth and Suppression of Lies, (f) Sirat, (g) Association for Education, Culture a nd Building Society — Sirat, (h) 
+Association for Education, Cultural and to Create Society — Sirat, (i) Istikamet, (j) In Siratel, (k) Citizens' Association for Support and Prevention of lies – Furqan). 
+Address: (a) 30a Put Mladih Muslimana (former name Palva Lukaca Street), 71000 Sarajevo, Bosnia and Herzegovina; (b ) 72 ul. Strossmajerova, Zenica, Bosnia and 
+Herzegovina; (c) 42 Muhameda Hadzijahica, Sarajevo, Bosnia and Herzegovina; (d) 70 and 53 Strosmajerova Street, Zenica, Bosni a and Herzegovina; (e) Zlatnih 
+Ljiljana Street, Zavidovici, Bosnia and Herzegovina). Ot her information: (a) Registered in Bosnia and Herzegovina as a citizens' association under the name of 
+‘Citizens' Association for Support and Prevention of lies – Furqan’ on 26.9.1997; (b) Al Furqan ceased its work by decision of the Ministry of Justice of  the Bosnia 
+and Herzegovina Federation (decision number 03-054-286/97 dated 8.11.2002); (c) Al Furqan was no longer in existence as at Decemeber 2008. Date of designation 
+referred to in Article 2a (4) (b): 11.5.2004.  
+— Taibah International — Bosnia Offices (alias (a) Taibah International Aid Agency, (b) Taibah International Aid Association, (c) Al Taibah, Intl, (d) Taibah 
+International Aide Association). Address: (a) 6 Avde Smajlovic Street, Novo Sarajevo, Bosnia -Herzegovina; (b) 26, Tabhanska Street, Visoko, Bosnia-Herzegovina; 
+(c) 3, Velika Cilna Ulica, Visoko, Bosnia- Herzegovina. Other information: (a) In 2002-2004, Taibah International – Bosnia offices used premises of the Culture 
+Home in Hadzici, Sarajevo, Bosnia and Herzegovina; (b) The organization was officially registered in Bosnia and Herzegovina as a branch of Taibah International 
+Aid Association under registry number 7; (c) Taibah International – Bosnia offices ceased its work by decision of the Ministry of Justice of the Bosnia and 
+Herzegovina Federation (decision on cessation of operation number 03-05-2-70/03). Date of designation referred to in Article 2a (4) (b): 11.5.2004.  
+— Al-Haramain & Al Masjed Al-Aqsa Charity Foundation (alias (a) Al Haramain Al Masjed Al Aqsa, (b) Al-Haramayn Al Masjid Al Aqsa, (c) Al-Haramayn and 
+Al Masjid Al Aqsa Charitable Foundation, (d) Al Harammein Al Masjed Al -Aqsa Charity Foundation). Address: (a) 2A Hasiba Brankovica, Sarajevo, Bosnia and 
+Herzegovina (branch address); (b) 14 Bihacka Street, Sarajevo, Bosnia an d Herzegovina; (c) 64 Potur mahala Street, Travnik, Bosnia and Herzegovina; (d) Zenica, 
+Bosnia and Herzegovina. Other information: (a) Used to be officially registered in Bosnia and Herzegovina under registry numb er 24; (b) Al-Haramain & Al Masjed 
+Al-Aqsa Charity Foundation ceased its work by decision of the Ministry of Justice of the Bosnia and Herzegovina Federation (decision on cessation of operation 
+number 03-05-2-203/04); (c) It was no longer in existence as at December 2008; (d) Its premises and human itarian activities were transferred under Government 
+supervision to a new entity called Sretna Buducnost. Date of designation referred to in Article 2a (4) (b): 28.6.2004.  
+— Al-Haramain (Afghanistan branch). Address: Afghanistan (at the time of listing). Date of designation referred to in Article 2a (4) (b): 6.7.2004.  
+— Al-Haramain (Albanian branch). Address: Irfan Tomini Street 58, Tirana, Albania (at the time of listing). Date of designation re ferred to in Article 2a (4) (b): 
+6.7.2004.  
+— Al-Haramain (Bangladesh branch). Address: House 1, Road 1, S -6, Uttara, Dhaka, Bangladesh (at the time of listing). Date of designation referred to in Article 2a 
+(4) (b): 6.7.2004.  
+— Al-Haramain (Ethiopia branch). Address: Woreda District 24 Kebele Section 13, Addis Ababa, Ethiopia (at the time of listing). Da te of designation referred to in 
+Article 2a (4) (b): 6.7.2004.  
+— Al-Haramain (The Netherlands branch) (alias Stichting Al Haramain Humanitarian Aid). Address: Jan Hanzenstraat 114, 1053 SV Amsterdam, Netherlands (at 
+the time of listing). Date of designation referred to in Article 2a (4) (b): 6.7.2006.  
+— Al-Haramain Foundation (Union of the Comoros). Address: B/P: 1652 Moroni, U nion of the Comoros (at the time of listing). Date of designation referred to in 
+Article 2a (4) (b): 28.9.2004.  
+— Al-Haramain Foundation (United States of America). Address: (a) 1257 Siskiyou Blvd., Ashland, OR 97520, USA, (b) 3800 Highway 99  S, Ashland, OR 97520, 
+USA, (c) 2151 E Division St, Springfield, MO 65803, USA. Other information: The United States -based branch of Al-Haramain Foundation was formally 
+established by Suliman Hamd Suleiman al-Buthe and an associate in 1997. Date of designation referred to in Article 2a (4) (b): 28.9.2004.  
+Al-Qaida in Iraq (alias (a) AQI, (b) al-Tawhid, (c) the Monotheism and Jihad Group, (d) Qaida of the Jihad in the Land of the Two Rivers, (e) Al -Qaida of Jihad in 
+the Land of the Two Rivers, (f) The Organization of Jihad's Base in the Country of the Two Rivers, (g) The Organization Base of Jihad/Country of the Two Rivers, 
+(h) The Organization Base of Jihad/Mesopotamia, (i) Tanzim Qa'idat Al -Jihad fi Bilad al-Rafidayn, (j) Tanzeem Qa'idat al Jihad/Bilad al Raafidaini,  (k) Jama'at Al-
+Tawhid Wa'al-Jihad, (l) JTJ, (m) Islamic State of Iraq, (n) ISI, (o) al -Zarqawi network, (p) Jabhat al Nusrah, (q) Jabhet al-Nusra, (r) Al-Nusrah Front, (s) The Victory 
+Front, (t) Al-Nusrah Front for the People of the Levant, (u) Islamic State in Iraq and the Levant). Date of designation referred to in Article 2a (4) (b): 18.10.2004.  
+
+    
+10 
+ 
+— Lashkar e-Tayyiba (alias (a) Lashkar-e-Toiba, (b) Lashkar-i-Taiba, (c) al Mansoorian, (d) al Mansooreen, (e) Army of the Pure, (f) Army of the Righteous, (g) 
+Army of the Pure and Righteous, (h) Paasban-e-Kashmir (i) Paasban-i-Ahle- Hadith, (j) Pasban-e-Kashmir, (k) Pasban-e-Ahle-Hadith, (l) Paasban-e-Ahle-Hadis, (m) 
+Pashan-e-ahle Hadis, (n) Lashkar e Tayyaba, (o) LET, (p) Jamaat -ud-Dawa, (q) JUD (r) Jama'at al-Dawa, (s) Jamaat ud-Daawa, (t) Jamaat ul-Dawah, (u) Jamaat-ul-
+Dawa, (v) Jama'at-i-Dawat, (w) Jamaiat-ud-Dawa, (x) Jama'at-ud-Da'awah, (y) Jama'at-ud- Da'awa, (z) Jamaati-ud-Dawa, (aa) Falah-i-Insaniat Foundation (FIF). 
+Date of designation referred to in Article 2a (4) (b): 2.5.2005.  
+— Islamic Jihad Group (alias (a) Jama’at al-Jihad, (b) Libyan Society, (c) Kazakh Jama’at, (d) Jamaat Mojahedin, (e) Jamiyat, (f) Jamiat al -Jihad al-Islami, (g) 
+Dzhamaat Modzhakhedov, (h) Islamic Jihad Group of Uzbekistan, (i) al-Djihad al-Islami, (j) Zamaat Modzhakhedov Tsentralnoy Asii, (k) Islamic Jihad Union). 
+Other information: (a) Founded and led by Najmiddin Kamolitdinovich Jalolov and Suhayl Fatilloevich Buranov; (b) Associated w ith the Islamic Movement of 
+Uzbekistan and Emarat Kavkaz; (c) Active in the Afghanistan/Pakistan border area, Central Asia, South Asia region and some European States. Date of designation 
+referred to in Article 2a (4) (b): 1.6.2005.  
+— Al-Akhtar Trust International (alias (a) Al Akhtar Trust, (b) Al-Akhtar Medical Centre, (c) Akhtarabad Medical Camp, (d) Pakistan Relief Foundation, (e) 
+Pakistani Relief Foundation, (f) Azmat-e-Pakistan Trust, (g) Azmat Pakistan Trust). Address: (a) ST -1/A, Gulsahn-e-Iqbal, Block 2, Karachi, 25300, Pakistan; (b) 
+Gulistan-e-Jauhar, Block 12, Karachi, Pakistan. Other information: (a) Regional offices in Pakistan: Bahawalpur, Bawalnagar, Gilgit, Isl amabad, Mirpur Khas, 
+Tando-Jan-Muhammad; (b) Akhtarabad Medical Camp is in Spin Boldak, Afghanistan; (c) Registered by membe rs of Jaish-i-Mohammed; (d) Associated with 
+Harakat ul-Mujahidin/ HUM, Lashkar I Jhanghvi (LJ) and Lashkar -e-Tayyiba; (e) Banned in Pakistan. Date of designation referred to in Article 2a (4) (b): 
+17.8.2005.  
+— Sanabel Relief Agency Limited (alias (a) Sanabel Relief Agency (b) Sanabel L'il-Igatha, (c) SRA, (d) Sara, (e) Al-Rahama Relief Foundation Limited). Address: 
+(a) 63 South Rd, Sparkbrook, Birmingham B 111 EX, United Kingdom (b) 1011 Stockport Rd, Levenshulme, Manchester M9 2TB, Unite d Kingdom (c) P.O. Box 
+50, Manchester M19 25P, United Kingdom (d) 98 Gresham Road, Middlesbrough, United Kingdom (e) 54 Anson Road, London NW2 6AD, United Kingdom. Other 
+information: (a) charity number: 1083469, (b) registration number: 3713110. Date of designation referred  to in Article 2a (4) (b): 7.2.2006.  
+— International Islamic Relief Organisation, Philippines, Branch offices ( alias (a) International Islamic Relief Agency, (b) International Relief Organisation, (c) 
+Islamic Relief Organization, (d) Islamic World Relief, (e) International Islamic Aid Organisation, (f) Islamic Salvation Committee, (g) The Human Relief Committee 
+of the Muslim World League, (h) World Islamic Relief Organisation, (i) Al Igatha Al -Islamiya, (j) Hayat al-Aghatha al-Islamia al-Alamiya, (k) Hayat al- Igatha, (l) 
+Hayat Al-'Igatha, (m) Ighatha, (n) Igatha, (o) Igassa, (p) Igasa, (q) Igase, (r) Egassa, (s) IIRO). Address: (a) International Islamic  Relief Organisation, Philippines 
+Office, 201 Heart Tower Building; 108 Valero Street; Salcedo Village, M akati City; Manila, Philippines, (b) Zamboanga City, Philippines, (c) Tawi Tawi, 
+Philippines, (d) Marawi City, Philippines, (e) Basilan, Philippines, (e) Cotabato City, Philippines. Other information: (a) A ssociated with the Abu Sayyaf Group and 
+Jemaah Islamiyah; (b) All offices closed in 2006 but as of early 2009, the IIRO office in Manila, the Philippines had reopened. Date of  designation referred to in 
+Article 2a (4) (b): 4.8.2006.  
+— International Islamic Relief Organization, Indonesia, Branch Office (a lias (a) International Islamic Relief Agency, (b) International Relief Organization, (c) 
+Islamic Relief Organization, (d) Islamic World Relief, (e) International Islamic Aid Organization, (f) Islamic Salvation Comm ittee, (g) The Human Relief Committee 
+of the Muslim World League, (h) World Islamic Relief Organization, (i) Al Igatha Al -Islamiya, (j) Hayat al-Aghatha al-Islamia al-Alamiya, (k) Hayat al-Igatha, (l) 
+Hayat Al-‘Igatha, (m) Ighatha, (n) Igatha, (o) Igassa, (p) Igasa, (q) Igase, (r) Egassa, (s) IIRO ). Address: (a) International Islamic Relief Organization, Indonesia 
+Office; Jalan Raya Cipinang Jaya No. 90; East Jakarta, 13410, Indonesia; (b) P.O. Box 3654; Jakarta 54021, Indonesia; (c) 8 J alan Tarnan Simanjuntak Barat, 
+Cipinang Cempedak Jakarta Timur 13340 Indonesia. Other information: Associated with Jemaah Islamiyah and the International Islamic Relief Organization, 
+Philippines, Branch Offices. Date of designation referred to in Article 2a (4) (b): 9.11.2006.  
+— Rajah Solaiman Movement (alias (a) Rajah Solaiman Islamic Movement, (b) Rajah Solaiman Revolutionary Movement). Address: (a) Barangay Mal -Ong, Anda, 
+Pangasinan Province, Philippines; (b) Sitio Dueg, Barangay Maasin, San Clemente, Tarlac Province, Philippines; (c) Number 50,  Purdue Street, Cubao, Quezon City, 
+Philippines. Other information: (a) Founded and headed by Hilarion Del Rosario Santos III; (b) Associated with the Abu Sayyaf  Group and Jemaah Islamiyah the 
+International Islamic Relief Organisation, Philippines, branch offices and Khadafi  Abubakar Janjalani. Date of designation referred to in Article 2a (4) (b): 4.6.2008.  
+— Al-Qaida in the Arabian Peninsula (alias (a) AQAP, (b) Al-Qaida of Jihad Organization in the Arabian Peninsula, (c) Tanzim Qa’idat al -Jihad fi Jazirat al-Arab, 
+(d) Al-Qaida Organization in the Arabian Peninsula, (e) Al-Qaida in the South Arabian Peninsula, (f) Ansar al-Shari’a, (g) AAS, (h) Al-Qaida in Yemen, (i) AQY). 
+Other information: Location: Yemen or Saudi-Arabia. Ansar al-Shari’a was formed in early 2011 by AQAP. Date of designation referred to in Article 2a(4)(b): 
+19.1.2010.  
+— Harakat-ul Jihad Islami (alias (a) HUJI, (b) Movement of Islamic Holy War, (c) Harkat -ul-Jihad-al Islami, (d) Harkat- al-Jihad-ul Islami, (e) Harkat-ul- Jehad-al-
+Islami, (f) Harakat ul Jihad-e-Islami, (g) Harakat-ul-Ansar, (h) HUA). Other information: (a) Established in Afghanistan in 1980; (b) In 1993 merged with Harakat 
+ul-Mujahidin to form Harakat ul-Ansar; (c) In 1997 split from Harakat ul-Ansar and resumed using its former name; (d) Operating in India, Pakistan and 
+Afghanistan; (e) Banned in Pakistan. Date of designation referred to in Article 2a(4) (b): 6.8.2010.  
+— Emarat Kavkaz. Other information: (a) Mainly active in the Russian Federation, Afghanistan and Pakistan; (b) Led by Doku Khamatovich Umarov. Date of 
+designation referred to in Article 2a(4)(b): 29.7.2011.  
+— Tehrik-e Taliban Pakistan (TTP) (alias (a) Tehrik-I-Taliban Pakistan, (b) Tehrik-e-Taliban, (c) Pakistani Taliban, (d) Tehreek-e-Taliban). Other information: 
+(a) Tehrik-e Taliban is based in the tribal areas along the Afghanistan/Pakistan border; (b) Formed in 2007, its leader is Hakimullah Me hsud; (c) Wali Ur Rehman is 
+the Emir of TTP for South Waziristan. Date of designation referred to in Article 2a (4) (b): 29.7.2011.   
+— Jemmah Anshorut Tauhid (JAT) (alias (a) Jemaah Anshorut Tauhid, (b) Jemmah Ansharut Tauhid, (c) Jem'mah Ansharut Tauhid, (d) Jamaah Ansharut Tauhid, 
+(e) Jama'ah Ansharut Tauhid, (f) Laskar 99). Address: Jl. Semenromo number 58, 04/XV Ngruki, Cemani, Gr ogol, Sukoharjo, Jawa Tengah, Indonesia, Telephone: 
+0271-2167285, Email: info@ansharuttauhid.com. Other information: (a) Founded and led by Abu Bakar Ba'asyir; (b) Established on 27 Jul. 2008 in Solo, Indonesia; 
+(c) Associated with Jemmah Islamiya (JI); (d) Website: http:/ansharuttauhid.com/. Date of designation referred to in Article 2a(4)(b): 12.3.2012.  
+— Mouvement pour l’Unification et le Jihad en Afrique de l’Ouest (MUJAO). Address: (a) Mali, (b) Algeria. Date of designation r eferred to in Article 2a (4) (b): 
+5.12.2012.  
+— Ansar Eddine (alias Ansar Dine). Address: Mali. Date of designation referred to in Article 2a (4)(b): 20.3.2013.  
+ 
+Natural persons 
+(functions in brackets are those under the former Taliban regime of Afghanistan) 
+Nashwan Abd Al-Razzaq Abd Al-Baqi (alias (a) Abdal Al-Hadi Al-Iraqi, (b) Abd Al-Hadi Al-Iraqi, (c) Abu Abdallah). Date of birth: 1961. Place of birth: Mosul, 
+Iraq. Nationality: Iraqi. Other information: (a) Al-Qaida senior official, (b) In custody of the United States of Americ a, as of July 2007.  
+Abdelhalim Hafed Abdelfattah Remadna (alias (a) Abdelhalim Remadna, (b) Jalloul). Address: Algeria. Date of birth: 2.4.1966. Place of birth: Biskra, Algeria. 
+Nationality: Algerian. Other information: Deported from Italy to Algeria on 1 2.8.2006. Date of designation referred to in Article 2a (4) (b): 3.9.2002.  
+Abdul Rahman YASIN (alias (a) Taha, Abdul Rahman S. (b) Taher, Abdul Rahman S. (c) Yasin, Abdul Rahman Said (d) Yasin, Aboud); date of birth: 10 Apr 19 60; 
+place of birth: Bloomington, Indiana United States of America; nationality: American; passport No: (a) 27082171 (United States of America (Issued on 2 1 June 1992 
+in Amman, Jordan)) (b) MO887925 (Iraq); national identification: SSN 156 -92-9858 (United States of America); other information: Abdul Rahman Yasin is in Iraq.  
+Abdullah Ahmed Abdullah El Alfi (alias (a) Abu Mariam, (b) Al-Masri, Abu Mohamed, (c) Saleh). Date of birth: 6.6.1963. Place of birth: Gharbia, Egypt. 
+Nationality: Egyptian  
+Mohamad Iqbal Abdurrahman (alias (a) Rahman, Mohamad Iqbal; (b) A Rahman, Mohamad Iqbal; (c) Abu Jibril Abdurrahman; (d) Fikiruddin Muqti; (e) 
+Fihiruddin Muqti, (f) Abdul Rahman, Mohamad Iqbal). Address: Jalan Nakula, Komplek Witana Harja III Blok C 106 -107, Tangerang, Indonesia. Date of birth: (a) 
+17.8.1957, (b) 17.8.1958. Place of birth: (a) Korleko-Lombok Timur, Indonesia, (b) Tirpas-Selong Village, East Lombok, Indonesia. Nationality: Indonesian. 
+National identification No: 3603251708570001. Date of designation referred to in Article 2a (4 )(b): 28.1.2003.  
+Mahfouz Ould Al-Walid (alias (a) Abu Hafs the Mauritanian, (b) Khalid Al-Shanqiti, (c) Mafouz Walad Al-Walid). Date of birth: 1.1.1975. Place of birth: 
+Mauritania. Nationality: Mauritanian. Date of designation referred to in Article 2a (4) (b): 6.10.2001.  
+Zayn Al-Abidin Muhammad Hussein (alias (a) Abu Zubaida, (b) Abd Al-Hadi Al-Wahab, (c) Zain Al-Abidin Muhammad Husain, (d) Zayn Al-Abidin Muhammad 
+Husayn, (e) Zeinulabideen Muhammed Husein Abu Zubeidah, (f) Abu Zubaydah, (g) Tariq Hani). Date of birth: 12.3.1971. Place of  birth: Riyadh, Saudi Arabia. 
+Nationality: Palestinian. Other information: (a) Close associate of Usama bin Laden and facilitator of terrorist travel; (b) In custody of the United States of America 
+as at July 2007. Date of designation referred to in Article 2a (4) (b):  25.1.2001.  
+
+   
+11 
+ 
+Adel Ben Al-Azhar Ben Youssef Ben Soltane (alias Zakariya). Address: Tunisia. Date of birth: 14.7.1970. Place of birth: Tunis, Tunisia. Nationality: Tunisian. 
+Passport No: M408665 (Tunisian passport issued on 4.10.2000 which expired on 3.10.20 05). Other information: (a) Italian fiscal code: BNSDLA70L14Z352B, (b) 
+Deported from Italy to Tunisia on 28.2.2004. Date of designation referred to in Article 2a(4)(b): 3.9.2002.  
+Abdul Manan Agha (alias (a) Abdul Manan, (b) Abdul Man’am Saiyid, (c) Saiyid Abd al-Man (formerly listed as)). Title: Haji. Date of designation referred to in 
+Article 2a (4) (b): 17.10.2001. 
+Ahmed Khalfan Ghailani (alias (a) Ahmad, Abu Bakr, (b) Ahmed, Abubakar, (c) Ahmed, Abubakar K., (d) Ahmed, Abubakar Khalfan, (e) Ahmed, Abubakary K., 
+(f) Ahmed, Ahmed Khalfan, (g) Ali, Ahmed Khalfan, (h) Ghailani, Abubakary Khalfan Ahmed, (i) Ghailani, Ahmed, (j) Ghilani, Ah mad Khalafan, (k) Hussein, 
+Mahafudh Abubakar Ahmed Abdallah, (l) Khalfan, Ahmed, (m) Mohammed, Shariff Omar, (n) Haytham a l-Kini, (o) Ahmed The Tanzanian, (p) Foopie, (q) Fupi, (r) 
+Ahmed, A, (s) Al Tanzani, Ahmad, (t) Bakr, Abu, (u) Khabar, Abu). Address: United States of America. Date of birth: (a) 14.3. 1974, (b) 13.4.1974, (c) 14.4.1974, 
+(d) 1.8.1970. Place of birth: Zanzibar, Tanzania. Nationality: Tanzania. Date of designation referred to in Article 2a(4)(b): 17.10.2001.  
+Ahmed Mohammed Hamed Ali (alias (a) Abdurehman, Ahmed Mohammed, (b) Ahmed Hamed, (c) Ali, Ahmed Mohammed, (d) Ali, Hamed, (e) Hemed, Ahmed, 
+(f) Shieb, Ahmed, (g) Abu Fatima, (h) Abu Islam, (i) Abu Khadiijah, (j) Ahmed The Egyptian, (k) Ahmed, Ahmed, (l) Al -Masri, Ahmad, (m) Al-Surir, Abu Islam, 
+(n) Shuaib. Date of birth: 13.1.1967. Place of birth: Badari, Asyout, Egypt. Nationality: Egyptian. Other informa tion: Afghanistan. Date of designation referred to in 
+Article 2a(4)(b): 17.10.2001.  
+Khalid Abd Al-Rahman Hamd Al-Fawaz (alias (a) Al-Fauwaz, Khaled, (b) Al-Fauwaz, Khaled A., (c) Al-Fawwaz, Khalid, (d) Al Fawwaz, Khalik; (e) Al-Fawwaz, 
+Khaled, (f) Al Fawwaz, Khaled, (g) Khalid Abdulrahman H. Al Fawaz). Address: London, United Kingdom. Date of birth: 24.8.1962. Place of birth: K uwait. 
+Nationality: Saudi Arabian. Passport No: 456682 (issued on 6.11.1990, expired on 13.9.1995). Date of designation referred to  in Article 2a(4)(b): 24.4.2002.  
+Mohammad Hamdi Mohammad Sadiq Al-Ahdal (alias (a) Al-Hamati, Muhammad, (b) Muhammad Muhammad Abdullah Al - Ahdal, (c) Mohamed Mohamed 
+Abdullah Al-Ahdal (d) Abu Asim Al-Makki (e) Ahmed). Date of birth: 19.11.1971. Address: Jamal street, Al -Dahima alley, Al-Hudaydah, Yemen. Place of birth: 
+Medina, Saudi Arabia. Nationality: Yemeni. Passport No: 541939 (Yemeni passport issued in Al -Hudaydah, Yemen, issued on 31.7.2000 in the name of Muhammad 
+Muhammad Abdullah Al-Ahdal). National identification No: 216040 (Yemeni identity card number). Date of designation r eferred to in Article 2a (4) (b): 
+17.10.2001.  
+Amin Muhammad Ul Haq Saam Khan (alias (a) Al-Haq, Amin, (b) Amin, Muhammad, (c) Dr Amin, (d) Ul-Haq, Dr Amin). Date of birth: 1960. Place of birth 
+Nangarhar Province, Afghanistan. Nationality: Afghan. Other in formation: (a) Security coordinator for Usama bin Laden, (b) Repatriated to Afghanistan in February 
+2006. Date of designation referred to in Article 2a(4)(b): 25.1.2001.  
+Salim Ahmad Salim Hamdan (alias (a) Saqr Al-Jaddawi, (b) Saqar Al Jadawi, (c) Saqar Aljawadi, (d) Salem Ahmed Salem Hamdam). Address: Shari Tunis, Sana'a, 
+Yemen. Date of birth: 1965. Place of birth: (a) Al-Mukalla, Yemen, (b) Al-Mukala, Yemen. Nationality: Yemeni. Passport No: 00385937 (Yemeni passport). Other 
+information: (a) Address is previous address, (b) transferred from United States custody to Yemen in November 2008. Date of designation referred to in Art icle 2a 
+(4) (b): 25.1.2001.  
+Abu Bakr Al-Jaziri (alias Yasir Al-Jazari). Nationality: (a) Algerian, (b) Palestinian. Other informat ion: (a) Finance chief of the Afghan Support Committee (ASC), 
+(b) Al-Qaida facilitator and communication expert, (c) Believed to be in Algeria as at April 2010. Date of designation referred to i n Article 2a (4)(b): 11.1.2002.  
+Ibrahim Ali Abu Bakr Tantoush (alias (a) Abd al-Muhsin, (b) Ibrahim Ali Muhammad Abu Bakr, (c) Abdul Rahman, (d) Abu Anas, (e) Ibrahim Abubaker 
+Tantouche, (f) Ibrahim Abubaker Tantoush, (g) Abd al-Muhsi, (h) Abd al-Rahman, (i) Al-Libi). Address: Johannesburg, South Africa. Date of birth: 1966. Place of 
+birth: al Aziziyya, Libya. Nationality: Libyan. Passport No: 203037 (Libyan passport issued in Tripoli). Other information: ( a) Associated with Afghan Support 
+Committee (ASC), Revival of Islamic Heritage Society (RIHS) and the Libyan Isl amic Fighting Group (LIFG). Date of designation referred to in Article 2a (4)(b): 
+11.1.2002.  
+Mostafa Kamel Mostafa Ibrahim (alias (a) Mustafa Kamel Mustafa, (b) Adam Ramsey Eaman, (c) Kamel Mustapha Mustapha, (d) Mustapha Kamel Mustapha, (e) 
+Abu Hamza, (f) Mostafa Kamel Mostafa, (g) Abu Hamza Al-Masri, (h) Al-Masri, Abu Hamza, (i) Al-Misri, Abu Hamza). Address: (a) 9 Aldbourne Road, Shepherds 
+Bush, London W12 OLW, United Kingdom; (b) 8 Adie Road, Hammersmith, London W6 OPW, United Kingdom. Date of birth: 1 5.4.1958. Place of birth: 
+Alexandria, Egypt. Nationality: British. Date of designation referred to in Article 2a(4)(b): 24.4.2002.  
+Nazih Abdul Hamed Nabih Al-Ruqai’i (alias (a) Anas Al-Liby, (b) Anas Al-Sibai (c) Nazih Abdul Hamed Al-Raghie). Address: Al Nawafaliyyin, Jarraba Street, 
+Taqsim Al Zuruq, Tripoli, Libyan Arab Jamahiriya. Date of birth: (a) 30.3.1964 (b) 14.5.1964. Place of birth: Tripoli, Libyan  Arab Jamahiriya. Nationality: Libyan. 
+Passport No: 621570. National identification No: 200310/I. Dat e of designation referred to in Article 2a(4)(b): 17.10.2001.  
+Mohamed Ben Belgacem Ben Abdallah Al-Aouadi (alias (a) Mohamed Ben Belkacem Aouadi, (b) Fathi Hannachi). Address: (a) 23, 50th Steet, Zehrouni, Tunis, 
+Tunisia. Date of birth: 11.12.1974. Place of birth: Tunis, Tunisia. Nationality: Tunisian. Passport No: L191609 (Tunisian passport issued on 28.2.1996 which expired 
+on 27.2.2001). National identification No: 04643632 issued on 18.6.1999. Other information: (a) Italian fiscal code: DAOMMD74 T11Z352Z, (b) Mother's name is 
+Ourida Bint Mohamed, (c) Deported from Italy to Tunisia on 1.12.2004. Date of designation referred to in Article 2a(4)(b): 24 .4.2002.  
+Asem, Esmatullah, Maulavi, SG of Afghan Red Crescent Society (ARCS)  
+Hassan Dahir Aweys (alias (a) Ali, Sheikh Hassan Dahir Aweys, (b) Awes, Shaykh Hassan Dahir, (c) Hassen Dahir Aweyes, (d) Ahmed Dahir Aweys, (e) 
+Mohammed Hassan Ibrahim, (f) Aweys Hassan Dahir, (g) Hassan Tahir Oais, (h) Hassan Tahir Uways, (i) Hassan Dahir Awes, (j) Sh eikh Aweys, (k) Sheikh Hassan, 
+(l) Sheikh Hassan Dahir Aweys). Title: (a) Sheikh, (b) Colonel. Address: Somalia. Date of birth: 1935. Place of birth: Somali a. Nationality: Somali. Other 
+information: (a) Southern Somalia (as of November 2012), (b) Also reported to be in E ritrea as of November 2007. Date of designation referred to in Article 2a 
+(4)(b): 9.11.2001.  
+Aiman Muhammed Rabi Al-Zawahiri (alias (a) Ayman Al-Zawahari, (b) Ahmed Fuad Salim, (c) Al Zawahry Aiman Mohamed Rabi Abdel Muaz, (d) Al Zawahiri 
+Ayman, (e) Abdul Qader Abdul Aziz Abdul Moez Al Doctor, (f) Al Zawahry Aiman Mohamed Rabi, (g) Al Zawahry Aiman Mohamed Rabie, (h) Al Zawahry 
+Aiman Mohamed Robi, (i) Dhawahri Ayman, (j) Eddaouahiri Ayman, (k) Nur Al Deen Abu Mohammed, (l) Ayman Al Zawahari, (m) Ahman  Fuad Salim, (n) Abu 
+Fatma, (o) Abu Mohammed). Title: (a) Doctor, (b) Dr. Date of birth: 19.6.1951. Place of birth: Giza, Egypt. Nationality: Egyp tian. Passport No: (a) 1084010 
+(Egyptian passport), (b) 19820215. Other information: (a) Former operational and mil itary leader of Egyptian Islamic Jihad, now a close associate of Usama Bin 
+Laden, (b) Believed to be in the Afghanistan/Pakistan border area. Date of designation referred to in Article 2a(4)(b): 25.1. 2001.  
+Said Bahaji (alias (a) Zouheir Al Maghribi, (b) Mohamed Abbattay, (c) Abderrahmane Al Maghribi). Address: formerly resident at Bunatwiete 23, D -21073 
+Hamburg, Germany. Date of birth: 15.7.1975. Place of birth: Haselünne (Lower Saxony), Germany. Nationality: (a) German, (b) M oroccan. Passports: (a) 
+Provisional German passport No 28642163 issued by the City of Hamburg (b) Expired Moroccan passport No 954242 issued on 28.6.1995 i n Meknas, Morocco. 
+National identification No: BPA Nr. 1336597587. Other information: (a) Deputy Head of the Media Committee of Al -Qaida as at April 2010, (b) Believed to be in 
+the Afghanistan/Pakistan border area. Date of designation referred to in Article 2a(4)(b): 30.9.2002.  
+Mohamed Aouani (alias (a) Lased Ben Heni, (b) Al-As’ad Ben Hani, (c) Mohamed Ben Belgacem Awani, (d) Mohamed Abu Abda, (e) Abu Obeida). Date of birth: 
+(a) 5.2.1970, (b) 5.2.1969. Nationality: Tunisian. Place of birth: (a) Tripoli, Libya, (b) Tunis, Tunisia. Other information:  Professor of Chemistry (b) Deported from 
+Italy to Tunisia on 27.8.2006. Date of designation referred to in Article 2a(4)(b): 24.4.2002.  
+Ramzi Mohamed Abdullah Binalshibh (alias (a) Binalsheidah, Ramzi Mohamed Abdullah, (b) Bin Al Shibh, Ramzi, (c) Omar, Ra mzi Mohamed Abdellah, (d) 
+Mohamed Ali Abdullah Bawazir, (e) Binalshibh Ramzi Mohammed Abdullah, (f) Ramzi Binalshib, (g) Ramzi Mohamed Abdellah Omar Ha ssan Alassiri, (h) 
+Binalshibh Ramsi Mohamed Abdullah, (i) Abu Ubaydah, (j) Umar Muhammad ‘Abdallah Ba’ Am ar, (k) Ramzi Omar). Date of birth: (a) 1.5.1972, (b) 16.9.1973. 
+Place of birth: (a) Gheil Bawazir, Hadramawt, Yemen, (b) Khartoum, Sudan. Nationality: Yemeni. Passport No: 00085243 (issued on 17.11.1997 in Sanaa, Yemen). 
+Other information: (a) Arrested in Karachi, Pakistan, on 30.9.2002, (b) In custody of the United States of America, as of May 2010. Date of designation referred  to in 
+Article 2a(4)(b): 30.9.2002.  
+Bin Marwan, Bilal; born 1947.  
+Al-Mokhtar Ben Mohamed Ben Al-Mokhtar Bouchoucha (alias Bushusha, Mokhtar). Address: Via Milano 38, Spinadesco (CR), Italy. Date of birth: 13.10.1969. 
+Place of birth: Tunis, Tunisia. Nationality: Tunisian. Passport No: K754050 (Tunisian passport issued on 26.5.1999 which expi red on 25.5.2004). National 
+identification No: 04756904 issued on 14.9.1984. Other information: (a) Italian fiscal code: BCHMHT69R13Z352T, (b) Mother's name is Hedia Ba nnour. Date of 
+designation referred to in Article 2a(4)(b): 24.4.2002.  
+Mounir El Motassadeq (alias Mounir el Moutassadeq). Address: Germany. Date of birth: 3.4.1974. Place of birth: Marrakesh, Morocco. Nationality: Moroccan. 
+Passport No: H 236483 (Moroccan passport). National identification No: E -491591 (Moroccan national identity card). Other information: (a) in prison in Germany, 
+(b) Father's name is Brahim Brik. Mother's name is Habiba Abbes. Date of designation referred to in Article 2a(4)(b): 30.9.20 02.  
+Zakarya Essabar (alias Zakariya Essabar). Date of birth: 3.4.1977. Place of birth: Essaouria, Morocco. Nationality: Moroccan. Passport No: (a) M 271351 
+(Moroccan passport issued on 24.10.2000 by the Embassy of Morocco in Berlin); (b) K -348486 (Moroccan passport). National identification No: (a) E -189935 
+
+    
+12 
+ 
+(Moroccan National Identity number); (b) G-0343089 (Moroccan National Identity Card). Other information: (a) Father's name is Mohamed ben Ahmed; (b) 
+Mother's name is Sfia bent Toubali. Date of designation referred to in Article 2a (4) (b): 30.9.2002.  
+Abd El Kader Mahmoud Mohamed El Sayed (alias (a) Es Sayed, Kader, (b) Abdel Khader Mahmoud Mohamed el Sayed). Date of birth: 26.12.1962. Place of birth: 
+Egypt. Nationality: Egyptian. Other information: (a) Italian Fiscal Code: SSYBLK62T26Z336L, (b) Considered a fugitive from ju stice by the Italian authorities. Date 
+of designation referred to in Article 2a (4)(b): 24.4.2002.  
+Sami Ben Khamis Ben Saleh Elsseid (alias (a) Omar El Mouhajer, (b) Saber). Address: 6, Ibn Al-Haythman Street, Manubah, Tunis, Tunisia. Date of birth: 
+10.2.1968. Place of birth: Menzel Jemil, Bizerte, Tunisia. Natio nality: Tunisian. Passport No: K929139 (Tunisian passport issued on 14.2.1995, expired on 
+13.2.2000). National identification No: 00319547 (issued on 8.12.1994). Other information: (a) Italian fiscal code: SSDSBN68B 10Z352F, (b) Mother's name is Beya 
+Al-Saidani, (c) Deported from Italy to Tunisia on 2 June 2008. Date of designation referred to in Article 2a (4) (b): 24.4.2002.  
+Gulbuddin Hekmatyar (alias (a) Gulabudin Hekmatyar, (b) Golboddin Hikmetyar, (c) Gulbuddin Khekmatiyar, (d) Gulbuddin Hekmatiar, (e)  Gulbuddin 
+Hekhmartyar, (f) Gulbudin Hekmetyar). Date of birth: 1.8.1949. Place of birth: Kunduz Province, Afghanistan. Nationality: Afg han. Other information: (a) Belongs 
+to the Kharoti tribe; (b) Believed to be in the Afghanistan/Pakistan border area as at January 2011; (c) Father’s name is Ghulam Qader. Date of designation referred 
+to in Article 2a (4)(b): 20.2.2003.  
+Ri'ad Muhammad Hasan Muhammad Hijazi (alias (a) Hijazi, Raed M. (b) Al-Hawen, Abu-Ahmad (c) Al-Shahid, Abu-Ahmad (d) Raed Muhammad Hasan 
+Muhammad Hijazi, (e) Al-Maghribi, Rashid (the Moroccan) (f) Al-Amriki, Abu-Ahmad (the American)). Date of birth: 30.12.1968. Place of birth: California, United 
+States of America. Nationality: Jordanian. National identification No: 9681029476. Other information: (a) United States Social S ecurity Number 548-91-5411; (b) In 
+custody in Jordan as at March 2010; (c) Father’s name is Mohammad Hijazi. Mother’s name is Sakin a. Date of designation referred to in Article 2a (4) (b): 
+17.10.2001.  
+Ali Ghaleb Himmat. Address: (a) Via Posero 2, CH-6911 Campione D'Italia, Italy, (b) other location in Italy, (c) Syria. Date of birth: 16.6.1938. Place of birth: 
+Damascus, Syria. Nationality: Italian since 1990.  
+Nurjaman Riduan Isamuddin (alias (a) Hambali, (b) Nurjaman, (c) Isomuddin, Nurjaman Riduan, (d) Hambali Bin Ending, (e) Encep Nurjaman (birth name), (f) 
+Hambali Ending Hambali, (g) Isamuddin Riduan, (h) Isamudin Ridwan). Date of  birth: 4.4.1964. Place of birth: Cianjur, West Java, Indonesia. Nationality: 
+Indonesian. Other information: (a) Senior leader of Jemaah Islamiyah, (b) Brother of Gun Gun Rusman Gunawan; (c) In custody o f the United States of America, as 
+of July 2007. Date of designation referred to in Article 2a (4)(b): 28.1.2003.  
+Kabir, A., Maulavi (Governor of Nangarhar Province)  
+Mufti Rashid Ahmad Ladehyanoy (alias (a) Ludhianvi, Mufti Rashid Ahmad, (b) Ahmad, Mufti Rasheed, (c) Wadehyanoy, Mufti Rashid Ahmad). Nation ality: 
+Pakistani. Other information: (a) Founder of Al-Rashid Trust; (b) Reportedly deceased in Pakistan on 18 Feb. 2002. Date of designation referred to in Article 2a (4) 
+(b): 17.10.2001.  
+Al-Azhar Ben Mohammed Ben El-Abed Al-Tlili (alias Lazar Ben Mohammed Tlili). Address: Via Carlo Porta 97, Legnano, Italy. Date of birth: 26.3.1969. Place of 
+birth: Feriana, Al-Kasrain, Tunisia. Nationality: Tunisian. Passport No: M351140 (Tunisian passport expired on 16.6.2005). Other information: (a ) Italian fiscal 
+code: TLLLHR69C26Z352G; (b) Released from prison in Italy on 15.1.2007 (c) Mother’s name is Essayda Bint Salih Al -Tlili. Date of designation referred to in 
+Article 2a(4)(b): 3.9.2002.  
+Mahmood, Sultan Bashir-Ud-Din (aka Mahmood, Sultan Bashiruddin; aka M ehmood, Dr. Bashir Uddin; aka Mekmud, Sultan Baishiruddin), Street 13, Wazir Akbar 
+Khan, Kabul, Aghanistan; alt. date of birth 1937; alt. date of birth 1938; alt. date of birth 1939; alt. date of birth 1940; alt. date of birth 1941; alt. date of birth 1942; 
+alt. date of birth 1943; alt. date of birth 1944; alt. date of birth 1945; nationality: Pakistani.  
+Majeed, Abdul (aka Majeed Chaudhry Abdul; aka Majid, Abdul); date of birth 15 Apr 1939; alt. date of birth 1938; nationality:  Pakistani).  
+Makhtab Al-Khidamat (alias (a) MAK, (b) Al Kifah). Other information: Absorbed into Al -Qaida. Date of designation referred to in Article 2a (4) (b): 6.10.2001.  
+Isam Ali Mohamed Alouche (alias Mansour Thaer). Date of birth: (a) 1972 (b) 21.3.1974. Place of birth: Baghdad , Iraq. Nationality: Jordanian. Other information: 
+Deported from Germany to Jordan in February 2005. Date of designation referred to in Article 2a (4) (b): 3.9.2002.  
+Mehdi Ben Mohamed Ben Mohamed Kammoun (alias Salmane). Address: Via Masina 7, Milan, Italy. Date of birth: 3.4.1968. Place of birth: Tunis, Tunisia. 
+Nationality: Tunisian. Passport No: M307707 (Tunisian passport issued on 12.4.2000 which expired on 11.4.2005). Other informa tion: (a) Italian fiscal code: 
+KMMMHD68D03Z352N, (b) Deported from Ital y to Tunisia on 22.7.2005 (c) Serving an eight-year prison term in Tunisia. Date of designation referred to in Article 
+2a(4)(b): 3.9.2002.  
+Mohammad, Qari Din (Minister of Higher Education).  
+Mustafa Mohamed Fadhil (alias (a) Al Masri, Abd Al Wakil, (b) Ali, Hassan, (c) Anis, Abu, (d) Elbishy, Moustafa Ali, (e) Fadil, Mustafa Muhamad, (f) Fazul, 
+Mustafa, (g) Mohammed, Mustafa, (h) Mustafa Ali Elbishy, (i) Al -Nubi, Abu, (j) Hussein, (k) Jihad, Abu, (l) Khalid, (m) Man, Nu, (n) Yussrr, Abu). Date of birth: 
+(a) 23.6.1976, (b) 1.1.1976. Place of birth: Cairo, Egypt. Nationality: Kenyan. National identification No: 12773667 (Kenyan id entity card); serial No 201735161. 
+Date of designation referred to in Article 2a (4) (b): 17.10.2001.  
+Muttaqi, Amir Khan (Taliban representative in UN-led talks).  
+Nabil Ben Mohamed Ben Ali Ben Attia (alias Abu Salim). Address: Via Val Bavona 1, Milan, Italy. Date of birth: 11.5.1966. Place of birth: Tunis, Tunisia 
+Nationality: Tunisian. Passport No: L289032 (Tunisian passport issued  on 22.8.2001 which expires on 21.8.2006). Date of designation referred to in Article 2a(4)(b): 
+3.9.2002.  
+Qalamuddin, Maulavi (Head of Olympic Committee).  
+Riadh Ben Belkassem Ben Mohamed Al-Jelassi. Address: Italy. Date of birth: 15.12.1970. Place of birth: Al-Mohamedia, Tunisia. Nationality: Tunisian. Passport 
+No: L276046 (Tunisian passport issued on 1.7.1996 which expired on 30.6.2001). Other information: (a) Mother's name is Reem A l-Askari, (b) Member of Tunisian 
+Combatant Group. Date of designation referred to in Article 2a(4)(b): 3.9.2002.  
+Sadruddin, Alhaj, Mullah (Mayor of Kabul City)  
+Samir Abd El Latif El Sayed Kishk (alias Samir Abdellatif el Sayed Keshk). Date of birth: 14.5.1955. Place of birth: Gharbia, Egypt. Nationality: Egyptian. Other 
+information: Deported from Italy to Egypt on 2.7.2003. Date of designation referred to in Article 2a (4)(b): 3.9.2002.  
+Sayed, Alhaj Mullah Sadudin (Mayor of Kabul City)  
+Sayf al-Adl (alias Saif Al-’Adil). Date of birth: 1963. Place of birth: Egypt. Other info rmation: (a) Thought to be an Egyptian national; (b) Responsible for Usama 
+bin Laden's security. Date of designation referred to in Article 2a(4)(b): 25.1.2001.  
+Tarek Ben Habib Ben Al-Toumi Al-Maaroufi (alias (a) Abu Ismail, (b) Abou Ismail el Jendoubi, (c) Abou Ismail Al Djoundoubi). Address (a) rue Léon Théodore 
+107/1, 1090 Jette, Brussels, Belgium. Date of birth: 23.11.1965. Place of birth: Ghardimaou, Tunisia. Nationality: (a) Tunisi an. Passport No: E590976 (Tunisian 
+passport issued on 19.6.1987 which expired on 18.6.1992). Other information: (a) Belgian nationality withdrawn on 26.1.2009, (b) In detention in Nivelles, Belgi um 
+as of October 2010. Date of designation referred to in Article 2a (4) (b): 3.9.2002.  
+Tariq Anwar El Sayed Ahmed (alias (a) Hamdi Ahmad Farag, (b) Amr Al-Fatih Fathi, (c) Tarek Anwar El Sayed Ahmad). Date of birth: 15.3.1963. Place of birth: 
+Alexandria, Egypt. Nationality: Egyptian. Other information: Reportedly deceased in October 2001. Date of designation referre d to in Article 2a (4) (b): 6.10.2001.  
+Tharwat Salah Shihata (alias (a) Tarwat Salah Abdallah, (b) Salah Shihata Thirwat, (c) Shahata Thirwat, (d) Tharwat Salah Shihata Ali). Date of birth: 29. 6.1960. 
+Place of birth: Egypt. Nationality: Egyptian. Date of designation referred to in Article 2a(4)(b): 6.10.2001.  
+Mohammed Tufail (alias (a) Tufail, S.M., (b) Tufail, Sheik Mohammed). Date of birth: 5.5.1930. Nationality: Pakistani. Other information: Served as a director of 
+Ummah Tameer e-Nau (UTN). Date of designation referred to in Article 2a(4)(b): 24.12.2001.  
+Uthman Omar Mahmoud (alias (a) Uthman, Al-Samman, (b) Uthman, Umar, (c) Al-Filistini, (d) Abu Qatada, (e) Takfiri, Abu Umr, (f) Abu Umar, Abu Omar, (g) 
+Umar, Abu Umar, (e) Abu Ismail). Date of birth: (a) 30.12.1960, (b) 13.12.1960. Other information: Currently in custod y in the United Kingdom.  
+Wa’el Hamza Abd Al-Fatah Julaidan (alias (a) Wa’il Hamza Julaidan, (b) Wa'el Hamza Jalaidan, (c) Wa'il Hamza Jalaidan, (d) Wa’el Hamza Jaladin, (e) Wa’il 
+Hamza Jaladin, (f) Wail H.A. Jlidan, (g) Abu Al-Hasan al Madani). Date of birth: (a) 22.1.1958, (b) 20.1.1958. Place of birth: Al -Madinah, Saudi Arabia. 
+Nationality: Saudi. Passport No: (a) A- 992535 (Saudi Arabian passport), (b) B 524420 (issued on 15.7.1998, expired on 22.5.2003). Other information: Executive 
+director of Rabita Trust. Date of designation referred to in Article 2a(4)(b): 11.9.2002.  
+
+   
+13 
+ 
+Yassine Chekkouri. Address: 7, 7th Street, Hay Anas Safi, Morocco. Date of birth: 6.10.1966. Place of birth: Safi, Morocco. N ationality: Moroccan. Passport No: 
+F46947 (Moroccan passport). National identification No: H-135467 (Moroccan national identity card). Other information: (a) Mother’s name is Feue Hlima Bent 
+Barka and father’s name is Abderrahmane Mohammed Ben Azzouz, (b) Deported from Italy to Morocco on 26.2.2004. Date of design ation referred to in Article 
+2a(4)(b): 3.9.2002.  
+Zaief, Abdul Salam, Mullah (Deputy Minister of Mines and Industries)  
+Youssef Ben Abdul Baki Ben Youcef Abdaoui (alias (a) Abu Abdullah, (b) Abdellah, (c) Abdullah, (d) Abou Abdullah, (e) Abdullah Youssef). Address: Via Torino 
+8/B, Cassano Magnago (VA), Italy. Date of birth: 4.9.1966. Place of birth: Kairouan, Tunisia. Nationality: Tunisian. Passport  No: G025057 (Tunisian passport issued 
+on 23.6.1999, expired on 5.2.2004). National Identification No: AO 2879097 (Italian Identity Card valid until 30.10.2012. Oth er information: (a) Italian fiscal code: 
+BDA YSF 66P04 Z352Q; (b) Inadmissible to the Schengen area; (c) Mother’s n ame is Fatima Abdaoui; (d) Member of an organization operating in Italy directly 
+linked with The Organization of Al-Qaida in the Islamic Maghreb. Date of designation referred to in Article 2a(4)(b): 25.6.2003.  
+Mohamed Amine Akli (alias (a) Akli Amine Mohamed, (b) Killech Shamir, (c) Kali Sami, (d) Elias). Address: Algeria. Place of birth: Bordj el Kiffane, Algeria. 
+Date of birth: 30.3.1972. Nationality: Algerian. Other information: (a) Father’s name is Lounes; (b) Mother’s name is Kadidja ; (c) Inadmissible to the Schengen area; 
+(d) Deported from Spain to Algeria in August 2009. Date of designation referred to in Article 2a(4)(b): 25.6.2003.  
+Mehrez Ben Mahmoud Ben Sassi Al-Amdouni (alias (a) Fabio Fusco, (b) Mohamed Hassan, (c) Meherez Hamdouni, (d) Amdouni  Mehrez ben Tah, (e) Meherez 
+ben Ahdoud ben Amdouni, (f) Abu Thale). Address: Italy. Date of birth: (a) 18.12.1969, (b) 25.5.1968, (c) 18.12.1968, (d) 14. 7.1969. Place of birth: (a) Asima-
+Tunis, Tunisia; (b) Naples, Italy; (c) Tunisia; (d) Algeria. Nationa lity: Tunisian. Passport No: G737411 (Tunisian passport issued on 24.10.1990, expired on 
+20.9.1997). Other information: (a) Father’s name is Mahmoud ben Sasi, (b) Mother’s name is Maryam bint al -Tijani, (c) Inadmissible to the Schengen area. Date of 
+designation referred to in Article 2a (4) (b): 25.6.2003.  
+Chiheb Ben Mohamed Ben Mokhtar Al-Ayari (alias (a) Hichem Abu Hchem, (b) Ayari Chihbe, (c) Ayari Chied, (d) Adam Hussainy, (e) Hichem, (f) Abu Hichem, 
+(g) Moktar). Address: Via Bardo, Tunis, Tunisia. Date of birth: 19.12.1965. Place of birth: (a) Tunis, Tunisia; (b) Greece. Nationality: Tunisian. Passport No: 
+L246084 (Tunisian passport issued on 10.6.1996, expired on 9.6.2001). Other information: (a) Extradited from Italy to Tunisia  on 13 April 2006; (b) Mother’s name 
+is Fatima al-Tumi, (c) Inadmissible to the Schengen area. Date of designation referred to in Article 2a (4) (b): 25.6.2003.  
+Lionel Dumont (alias (a) Jacques Brougere, (b) Abu Hamza, (c) Di Karlo Antonio, (d) Merlin Oliver Christian Rene, (e)  Arfauni Imad Ben Yousset Hamza, (f) 
+Imam Ben Yussuf Arfaj, (g) Abou Hamza, (h) Arfauni Imad, (i) Bilal, (j) Hamza, (k) Koumkal, (l) Kumkal, (m) Merlin, (n) Tinet , (o) Brugere, (p) Dimon). Address: 
+France. Date of birth: 21.1.1971. Place of birth: Roubaix, France. Nationality: French. Other information: In custody in France as of May 2004. Date of designation 
+referred to in Article 2a (4) (b): 25.6.2003.  
+Moussa Ben Omar Ben Ali Essaadi (alias (a) Dah Dah, (b) Abdelrahmman, (c) Bechir). Address: Tunisia. Da te of birth: 4.12.1964. Place of birth: Tabarka, Tunisia. 
+Nationality: Tunisian. Passport No: L335915 (Tunisian passport issued in Milan, Italy on 8.11.1996, expired on 7.11.2001). Ot her information: Left Sudan to Tunisia 
+in 2011. Date of designation referred to in Article 2a (4) (b): 25.6.2003.  
+Khalil Ben Ahmed Ben Mohamed Jarraya (alias (a) Khalil Yarraya, (b) Ben Narvan Abdel Aziz, (c) Abdel Aziz Ben Narvan, (d) Amro, (e) Omar, (f) Amrou, (g) 
+Amr). Address: Nuoro, Italy. Date of birth: (a) 8.2.1969, (b)  15.8.1970. Place of birth: (a) Sfax, Tunisia; (b) Sereka, former Yugoslavia. Nationality: Tunisian. 
+Passport No: (a) K989895 (Tunisian passport issued on 26.7.1995 in Genoa, Italy, expired on 25.7.2000). Other information: Da te of birth: 15.8.1970 and place of 
+birth: Sereka, former Yugoslavia are for aliases Ben Narvan Abdel Aziz and Abdel Aziz Ben Narvan. Date of designation referre d to in Article 2a (4) (b): 25.6.2003.  
+Faouzi Ben Mohamed Ben Ahmed Al-Jendoubi (alias (a) Jendoubi Faouzi, (b) Said, (c) Samir). Date of birth: 30.1.1966. Place of birth: (a) Tunis, Tunisia; (b) 
+Morocco. Nationality: Tunisian. Passport No: K459698 (Tunisian passport issued on 6.3.1999, expired on 5.3.2004). Other infor mation: (a) Mother’s name is Um 
+Hani al-Tujani; (b) Inadmissible to the Schengen area; (c) Reported untraceable by the Italian authorities since June 2002. Date of d esignation referred to in Article 
+2a (4) (b): 25.6.2003.  
+Najib Ben Mohamed Ben Salem Al-Waz (alias (a) Ouaz Najib, (b) Ouaz Nagib). Address: Via Tovaglie Number 26, Bologna, Italy. Date of birth: 12.4.1960. Place 
+of birth: Al Haka’imah, Governorate of Mahdia, Tunisia. Nationality: Tunisian. Passport No: K815205 (Tunisian passport issued  on 17.9.1994, expired on 
+16.9.1999). Other information: (a) Mother’s name is Salihah Amir; (b) Inadmissible to the Schengen area. Date of designation refe rred to in Article 2a(4) (b): 
+25.6.2003.  
+Ahmed Hosni Rarrbo (alias (a) Rarrbo Abdallah, (b) Rarrbo Abdullah, (c) Rarrbo Ahmed Hosn i). Address: Algeria. Date of birth: 12.9.1974. Place of birth: (a) 
+Bologhine, Algeria; (b) France. Nationality: Algerian. Date of designation referred to in Article 2a(4)(b): 25.6.2003.  
+Zulkifli Abdul Hir (alias (a) Musa Abdul Hir, (b) Muslimin Abdulmota lib, (c) Salim Alombra, (d) Armand Escalante, (e) Normina Hashim, (f) Henri Lawi, (g) 
+Hendri Lawi, (h) Norhana Mohamad, (i) Omar Salem, (j) Ahmad Shobirin, (k) Bin Abdul Hir Zulkifli, (l) Abdulhir Bin Hir, (m) H assan, (n) Hogalu, (o) Hugalu, (p) 
+Lagu, (q) Marwan). Address: Seksyen 17, Shah Alam, Selangor, Malaysia. Date of birth: (a) 5.1.1966, (b) 5.10.1966. Place of birth: Muar  Johor, Malaysia. 
+Nationality: Malaysian. Passport No: A 11263265. National identification No: 660105 -01-5297 Other Information: (a) Mother's name is Minah Binto Aogist Abd 
+Aziz, (b) Driver license number D2161572 issued in California, USA. Date of designation referred to in Article 2a (4) (b): 9. 9.2003.  
+Agus Dwikarna. Date of birth: 11 August 1964. Place of birth: Makassar, South Su lawesi, Indonesia. Nationality: Indonesian. Other information: arrested on 
+13.3.2002, sentenced 12.7.2002 in the Philippines.  
+Salim Y Salamuddin Julkipli (alias (a) Kipli Sali, (b) Julkipli Salim). Date of birth: 20.6.1967. Place of birth: Tulay, Jolo  Sulu, Phillippines. Nationality: Filipino. 
+Other information: In detention in the Philippines as at May 2011. Date of designation referred to in Article 2a (4) (b): 9.9 .2003.  
+Amran Mansor (alias Henry). Address: Kg. Sg. Tiram, Johor, Malaysia. Date of birth:  25.5.1964. Place of birth: Johor, Malaysia. Nationality: Malaysian. Passport 
+No: A 10326821. National identification No: 640525-01-5885. Other Information: Released from detention and believed to be in Indonesia. Date of designation 
+referred to in Article 2a(4)(b) 9.9.2003.  
+Aris Munandar. Date of birth: (a) 1.1.1971, (b) between 1962 and 1968. Place of birth: Sambi, Boyolali, Java, Indonesia.  
+Abdul Hakim Murad (alias (a) Murad, Abdul Hakim Hasim, (b) Murad, Abdul Hakim Ali Hashim, (c) Murad, Abdul Hakim al Hashim, (d) Saeed Akman, (e) Saeed 
+Ahmed, (f) Abdul Hakim Ali al-Hashem Murad). Date of birth: 11.4.1968. Place of birth: Kuwait. Nationality: Pakistani. Passport No: (a) 665334 (Pakistani p assport 
+issued in Kuwait), (b) 917739 (Pakistani passport issued in Pakistan on 8.9.1991, expired on 7.8.1996). Other information: (a) Mother's name is Aminah Ahmad Sher 
+al-Baloushi, (b) In custody of the United States. Date of designation referred to in Article 2a (4) (b): 9.9.2003.  
+Parlindungan SIREGAR (alias (a) Siregar, Parlin (b) Siregar, Saleh Parlindungan); date of birth: (a) 25 April 1957, (b) 25 April 1967; place of birth: Indones ia; 
+nationality: Indonesian.  
+Yazid Sufaat (alias (a) Joe, (b) Abu Zufar). Address: Taman Bukit Ampang, Selangor, Malaysia. Date of  birth: 20.1.1964. Place of birth: Johor, Malaysia. 
+Nationality: Malaysian. Passport No: A 10472263. National identification No: 640120 -01-5529. Date of designation referred to in Article 2a (4) (b): 9.9.2003.  
+Yassin SYWAL (alias (a) Salim Yasin, (b) Mochtar Yasin Mahmud, (c) Abdul Hadi Yasin, (d) Muhamad Mubarok, (e) Muhammad Syawal, (f) Abu Seta, (g) 
+Mahmud, (h) Abu Muamar); date of birth: approximately 1972; nationality: Indonesian.  
+Yunos Umpara Moklis (alias (a) Muklis Yunos, (b) Mukhlis Yunos, (c) Saifullah Mukhlis Yunos, (d) Saifulla Moklis Yunos; (e) Hadji Onos). Address: Philippines. 
+Date of birth: 7.7.1966. Place of birth: Lanao del Sur, Philippines. Nationality: Filipino. Date of designation referred to i n Article 2a (4) (b): 9.9.2003.  
+Mohamed Ghassan Ali Abu Dhess (alias (a) Yaser Hassan, (b) Abu Ali Abu Mohamed Dhees, (c) Mohamed Abu Dhess). Address: Germany. Date of birth: (a) 
+22.6.1966, (b) 1.2.1966. Place of birth: (a) Irbid, Jordan; (b) Hasmija; (c) Hashmija, Iraq. Nationality: Jordanian. Passport  No: (a) German International travel 
+document No 0695982, expired; (b) German International travel document No 0785146, valid until 8.4.2004. Other information: ( a) Father’s name is Mouhemad 
+Saleh Hassan; (b) Mother’s name is Mariam Hassan, née Chalabia; (c) Associated with Is mail Abdallah Sbaitan Shalabi, Djamel Moustfa and Aschraf Al -Dagma. 
+Date of designation referred to in Article 2a (4) (b): 23.9.2003.  
+Aschraf Al-Dagma (alias Aschraf Al Dagma). Address: Germany. Date of birth: 28.4.1969. Place of birth: (a) Abasan, Gaza S trip, Palestinian Territories, (b) 
+Kannyouiz, Palestinian Territories. Nationality: Unresolved/Palestinian origin. Other information: (a) Refugee travel documen t issued by Landratsamt Altenburger 
+Land (Altenburg County Administration Office), Germany, date d 30.4.2000; (b) Associated with Ismail Abdallah Sbaitan Shalabi, Djamel Moustfa and Mohamed 
+Abu Dhess. Date of designation referred to in Article 2a (4) (b): 23.9.2003.  
+Djamel Moustfa (alias (a) Ali Barkani (Date of birth: 22.8.1973; place of birth: Moro cco); (b) Kalad Belkasam (Date of birth: 31.12.1979); (c) Mostafa Djamel 
+(Date of birth: 31.12.1979; place of birth: Mascara, Algeria); (d) Mostefa Djamel (Date of birth: 26.9.1973; place of birth: Mahdia, Algeria); (e) Mustafa Djamel 
+(Date of birth: 31.12.1979; place of birth: Mascara, Algeria); (f) Balkasam Kalad (Date of birth: 26.8.1973; place of birth: Algiers, Algeria); (g ) Bekasam Kalad 
+(Date of birth: 26.8.1973; place of birth: Algiers, Algeria); (h) Belkasam Kalad (Date of birth: 26.8.1973; place o f birth: Algiers, Algeria); (i) Damel Mostafa (Date 
+of birth: 31.12.1979; place of birth: Algiers, Algeria); (j) Djamal Mostafa, date of birth 31.12.1979 in Mascara, Algeria; (k ) Djamal Mostafa (Date of birth 
+
+    
+14 
+ 
+10.6.1982); (l) Djamel Mostafa (Date of birth 31.12.1979; place of birth: Maskara, Algeria); (m) Djamel Mostafa (Date of birth (a) 31.12.1979 (b) 22.12.1973; place 
+of birth: Algiers, Algeria); (n) Fjamel Moustfa (Date of birth 28.9.1973; place of birth: Tiaret, Algeria); (o) Djamel Mustaf a (Date of birth: 31.12.1979); (p) Djamel 
+Mustafa (Date of birth: 31.12.1979; place of birth: Mascara, Algeria); (q) Mustafa). Address: Algeria. Date of birth: 28.9.19 73. Place of birth: Tiaret, Algeria. 
+Nationality: Algerian. Other information: (a) Father’s name is Dje lalli Moustfa; (b) Mother’s name is Kadeja Mansore; (c) Algerian birth certificate, issued for 
+Djamel Mostefa, date of birth 25.9.1973 in Mehdia, Tiaret province, Algeria; (d) Driving licence No 20645897 (counterfeit Dan ish driving licence, made out to Ali 
+Barkani, born on 22.8.1973 in Morocco); (e) Associated with Ismail Abdallah Sbaitan Shalabi, Mohamed Abu Dhess and Aschraf Al -Dagma; (f) Deported from 
+Germany to Algeria in September 2007. Date of designation referred to in Article 2a(4)(b): 23.9.2003.  
+Ismail Abdallah Sbaitan Shalabi (alias (a) Ismain Shalabe, (b) Ismail Abdallah Sbaitan Shalabi). Address: Germany. Date of birth: 30.4.1973. Place of birth: 
+Beckum, Germany. Nationality: Jordanian of Palestinian origin. Passport No: (a) E778675 (Passport of  the Hashemite Kingdom of Jordan, issued in Rusaifah on 
+23.6.1996, valid until 23.6.2001); (b) H401056, JOR 9731050433 (Passport of the Hashemite Kingdom of Jordan, issued on 11.4.2 001, valid until 10.4.2006). 
+Remark: Other information: (a) Father’s name is Abdullah Shalabi; (b) Mother’s name is Ammnih Shalabi; (c) Associated with Djamel Moustfa, Mohamed Abu 
+Dhess and Aschraf al-Dagma. Date of designation referred to in Article 2a (4)(b): 23.9.2003.  
+Dawood Ibrahim Kaskar (alias (a) Dawood Ebrahim, (b) Sheikh Dawood Hassan, (c) Abdul Hamid Abdul Aziz, (d) Anis Ibrahim, (e) Aziz Dilip, (f) Daud Hasan 
+Shaikh Ibrahim Kaskar, (g) Daud Ibrahim Memon Kaskar, (h) Dawood Hasan Ibrahim Kaskar, (i) Dawood Ibrahim Memon, (j) Dawood S abri, (k) Kaskar Dawood 
+Hasan, (l) Shaikh Mohd Ismail Abdul Rehman, (m) Dowood Hassan Shaikh Ibrahim, (n) Ibrahim Shaikh Mohd Anis, (o) Shaikh Ismail Abdul, (p) Hizrat). Title: (a) 
+Sheikh, (b) Shaikh. Address: (a) White House, Near Saudi Mosque, Clifton, Karachi, Pakistan, (b) House Nu 37 — 30th Street — defence, Housing Authority, 
+Karachi Pakistan. Date of birth: 26.12.1955. Place of birth: (a) Bombay, (b) Ratnagiri, India. Nationality: Indian. Passport No: (a) A-333602 (Indian passport issued 
+on 4.6.1985 in Bombay, India), (b) M110522 (Indian passport issued on 13.11.1978 in Bombay, India), (c) R841697 (Indian passport issued on 26.11.1981 in 
+Bombay), (d) F823692 (JEDDAH) (Indian passport issued by CGI in Jeddah, on 2.9.1989), (e) A501801 (BOMBAY) (Indian passport i ssued on 26.7.1985), (f) 
+K560098 (BOMBAY) (Indian passport issued on 30.7.1975), (g) V57865 (BOMBAY) (issued on 3.10.1983), (h) P537849 (BOMBAY) (issue d on 30.7.1979), (i) 
+A717288 (MISUSE) (issued on 18.8.1985 in Dubai, (j) G866537 (MISUSE) (Pakistani passport issued on 12.8.1991 i n Rawalpindi), (k) C-267185 (issued in Karachi 
+in July 1996), (l) H-123259 (issued in Rawalpindi in July 2001), (m) G -869537 (issued in Rawalpindi), (n) KC-285901. Other information: Passport No A-333602 
+has been revoked by the Government of India. Date of designation referred to in Article 2a (4) (b): 3.11.2003.  
+Mokhtar Belmokhtar (alias (a) Belaouar Khaled Abou El Abass, (b) Belaouer Khaled Abou El Abass, (c) Belmokhtar Khaled Abou El Abes, (d) Khaled Abou El 
+Abass, (e) Khaled Abou El Abbes, (f) Khaled Abou El Abes, (g) Khaled Abulabbas Na Oor, (h) Mukhtar Belmukhtar, (i) Abou Abbes Khaled, (j) Belaoua, (k) 
+Belaour). Date of birth: 1.6.1972. Place of birth: Ghardaia, Algeria. Nationality: Algerian. Other information: (a) Father’s name is Mohamed and mother’s name is 
+Zohra Chemkha, (b) Member of the Council of the The Organization of Al -Qaida in the Islamic Maghreb (AQIM); (c) Head of Katibat el Moulathamoune active in 
+AQIM's 4th region (Sahel/Sahara). Date of designation referred to in Article 2a (4) (b):1 1.11.2003.  
+Said Ben Abdelhakim Ben Omar Al-Cherif (alias (a) Cherif Said, (b) Binhamoda Hokri, (c) Hcrif Ataf, (d) Bin Homoda Chokri, (e) Atef Cherif, (f) Sherif Ataf, (g) 
+Ataf Cherif Said, (h) Cherif Said, (i) Cherif Said, (j) Djallal, (k) Youcef, (l) Ab ou Salman, (m) Said Tmimi). Address: Corso Lodi 59, Milan, Italy. Date of birth: (a) 
+25.1.1970, (b) 25.1.1971, (c) 12.12.1973. Place of birth: (a) Menzel Temime, Tunisia; (b) Tunisia; (c) Sosa, Tunisia; (d) Sol isse, Tunisia; (e) Tunis, Tunisia; (f) 
+Algeria; (g) Aras, Algeria. Nationality: Tunisian. Passport No: M307968 (Tunisian passport issued on 8.9.2001, expired on 7.9.2006).  Other information: Mother's 
+name is Radhiyah Makki. Date of designation referred to in Article 2a (4) (b): 12.11.2003.  
+Imed Ben Mekki Zarkaoui (alias (a) Dour Nadre, (b) Dour Nadre, (c) Daour Nadre, (d) Imad ben al -Mekki ben al-Akhdar al-Zarkaoui, (f) Zarga, (g) Nadra). 
+Address: 41-45, Rue Estienne d’Orves, Pré Saint Gervais, France. Date of birth: (a) 15.1.1973, (b) 15.1. 1974, (c) 31.3.1975. Place of birth: (a) Tunis, Tunisia; (b) 
+Morocco; (c) Algeria. Nationality: Tunisian. Passport No: M174950 (Tunisian passport issued on 27.4.1999 which expired on 26. 4.2004). Other information: 
+Mother’s name is Zina al-Zarkaoui. Date of designation referred to in Article 2a (4) (b): 12.11.2003.  
+Kamal Ben Maoeldi Ben Hassan Al-Hamraoui (alias (a) Hamroui Kamel ben Mouldi, (b) Hamraoui Kamel, (c) Kamel, (d) Kimo). Address: (a) Via Bertesi 27, 
+Cremona, Italy, (b) Via Plebiscito 3, Cremona, Italy. Date of birth: (a) 21.10.1977, (b) 21.11.1977. Place of birth: (a) Beja, Tunisia; (b) Morocco; (c) Tunisia. 
+Nationality: Tunisian. Passport No: P229856 (Tunisian passport issued on 1.11.2002, expired on 31.10.2007). Other information : (a) Mother’s name is Khamisah al-
+Kathiri; (b) Subject to a decree of expulsion, suspended on 17.4.2007 by the European Court of Human Rights; (c) Re -arrested in Italy on 20 May 2008; (d) 
+Inadmissible to the Schengen area. Date of designation referred to in Article 2a ( 4) (b): 12.11.2003.  
+Maxamed Cabdullaah Ciise, (alias (a) Maxamed Cabdullaahi Ciise, (b) Maxammed Cabdullaahi, (c) Cabdullah Mayamed Ciise. Address: Somalia. Date of birth: 
+8.10.1974. Place of birth: Kismaayo, Somalia. Nationality: Somali. National identif ication: PX910063D (United Kingdom identification number). Other information: 
+Present in Somalia as of April 2009 following transfer from United Kingdom. Date of designation referred to in Article 2a(4)( b): 12.11.2003.  
+Radi Abd El Samie Abou El Yazid El Ayashi, (alias Mera’i). Address: Via Cilea 40, Milan, Italy (domicile). Date of birth: 2.1.1972. Place of birth: El Gharbia 
+(Egypt). Other information: (a) In custody in Italy, due for release on 6.1.2012; (b) Subject to expulsion from Italy after s erving the sentence. Date of designation 
+referred to in Article 2a (4) (b): 12.11.2003.  
+Hamadi Ben Abdul Azis Ben Ali Bouyehia (alias (a) Gamel Mohamed, (b) Abd el Wanis Abd Gawwad Abd el Latif Bahaa, (c) Mahmoud Hamid). Address: Corso 
+XXII Marzo 39, Milan, Italy. Date of birth: (a) 29.5.1966 (b) 25.5.1966 (Gamel Mohamed), (c) 9.5.1986 (Abd el Wanis Abd Gawwad Abd el Latif Bahaa). Plac e of 
+birth: (a) Tunis, Tunisia, (b) Morocco (Gamel Mohamed), (c) Egypt (Abd el Wanis Abd Gawwad Abd el Latif Bahaa). Nationality: Tunisian. Passport No: L723315 
+(Tunisian passport issued on 5.5.1998 which expired on 4.5.2003). Other information: In prison in Italy until 28 July 2011. D ate of designation referred to in Article 
+2a (4) (b): 12.11.2003.  
+Mohammad Tahir Hammid (alias Abdelhamid Al Kurdi). Title: Imam. Date of birth: 1.11.1975. Place of birth: Poshok, Iraq. Other information: (a) A deportati on 
+order was issued by the Italian authorities on 18.10.2004; (b) Considered a fugitive from justice by the Italian authorities as of September 2007. Date of designation 
+referred to in Article 2a (4) (b): 12.11.2003.  
+Mohammed Daki. Address: Casablanca, Morocco. Date of birth: 29.3.1965. Place of birth: Casablanca, Morocco. Nationality: Moroccan. Passpor t No: (a) G 482731 
+(Moroccan passport), (b) L446524 (Moroccan passport). National identification No: BE -400989 (Moroccan National Identity Card). Other information: (a) Father’s 
+name is Lahcen; (b) Mother’s name is Izza Brahim; (c) Deported from Italy to Morocco on 10.12.2005. Date of d esignation referred to in Article 2a (4) (b): 
+12.11.2003.  
+Mohamed Amin Mostafa. Adress: Via della Martinella 132, Parma, Italy. Date of birth: 11.10.1975. Place of birth: Kirkuk, Iraq. Other information:  Under 
+administrative control measure in Itlay scheduled to expire on 15 January 2012. Date of designation referred to in Article 2a (4) (b): 12.11.2003.  
+Mustapha Nasri Ben Abdul Kader Ait El Hadi. Date of birth: 5.3.1962. Place of birth: Tunis, Tunisia. Nationality: (a) Algerian (b) German. Other informat ion: (a) 
+son of Abdelkader and Amina Aissaoui; (b) Residing in Bonn, Germany, as of February 1999.  
+Nessim Ben Mohamed Al-Cherif Ben Mohamed Saleh Al-Saadi (alias (a) Nassim Saadi, (b) Dia el Haak George, (c) Diael Haak George, (d) El Dia Haak George, 
+(e) Abou Anis, (f) Abu Anis). Address: (a) Via Monte Grappa 15, Arluno (Milan), Italy; (b) Via Cefalonia 11, Milan, Italy (domici le, last known address). Date of 
+birth: (a) 30.11.1974, (b) 20.11.1974. Place of birth: (a) Haidra Al -Qasreen, Tunisia; (b) Lebanon; (c) Algeria. Nationality: Tunisian. Passport No: M788331 
+(Tunisian passport issued on 28.9.2001, expired on 27.9.2006). Other information: (a) In detention in Italy until 27.4.2012; (b) Father’s name is Mohamed Sharif; (c) 
+Mother’s name is Fatima. Date of designation referred to in Article 2a (4) (b): 12.11.2003.  
+Noureddine Ben Ali Ben Belkassem Al-Drissi (alias (a) Drissi Noureddine, (b) Abou Ali, (c) Faycal). Address: Via Plebiscito 3, Cremona, Italy. Date of birth: 
+30.4.1964. Place of birth: Tunis, Tunisia. Nationality: Tunisian. Passport No: L851940 (Tunisian passport issued on 9.9.1998, expired on 8.9.2003). Other 
+information: (a) Under administrative control measure in Italy until 5 May 2010; (b) Inadmissible to the Schengen area; (c) M other’s name is Khadijah al-Drissi. 
+Date of designation referred to in Article 2a (4) (b): 12.11.2003.  
+Al-Azhar Ben Khalifa Ben Ahmed Rouine (alias (a) Salmane, (b) Lazhar). Address: Tunisia. Date of birth: 20.11.1975. Place of birth: Sfax, Tunisia. Nationality: 
+Tunisian. Passport No: P182583 (Tunisian passport issued on 13.9.2003, expired on 12.9.2007). Other information: (a) Considered a fugitive from justice by the 
+Italian authorities as at July 2008; (b) Under administrative control measure in Tunisia as at 2010. D ate of designation referred to in Article 2a (4) (b): 12.11.2003.  
+Mourad Ben Ali Ben Al-Basheer Al-Trabelsi (alias (a) Aboue Chiba Brahim, (b) Arouri Taoufik, (c) Ben Salah Adnan, (d) Sassi Adel, (e) Salam Kamel, (f) Salah 
+Adnan, (g) Arouri Faisel, (h) Bentaib Amour, (i) Adnan Salah, (j) Hasnaoui Mellit, (k) Arouri Taoufik ben Taieb, (l) Abouechiba Brahim, (m) Farid Arouri, (n)  Ben 
+Magid, (o) Maci Ssassi, (p) Salah ben Anan, (q) Hasnaui Mellit, (r) Abou Djarrah). Address: Libya Street Number 9, Manzil Tmi m, Nabeul, Tunisia. Date of birth: 
+(a) 20.5.1969, (b) 2.9.1966, (c) 2.9.1964, (d) 2.4.1966, (e) 2.2.1963, (f) 4.2.1965, (g) 2.3.1965, (h) 9.2.1965, (i) 1.4.1966 , (j) 1972, (k) 9.2.1964, (l) 2.6.1964, (m) 
+2.6.1966, (n) 2.6.1972. Place of birth: (a) Manzil Tmim, Tunisia; (b) Libya; (c) Tunisia; (d) Algeria; (e) Morocco; (f) Lebanon. Nationality: Tunisian. Passport No: 
+G827238 (Tunisian passport issued on 1.6.1996 which expired on 31.5.2001). Other information: (a) Extradited from Italy to Tu nisia on 13.12.2008; (b) Inadmissible 
+to the Schengen area; (c) Mother’s name is Mabrukah al-Yazidi. Date of designation referred to in Article 2a (4) (b): 12.11.2003.  
+
+   
+15 
+ 
+Saifi Ammari (alias (a) El Para (combat name), (b) Abderrezak Le Para, (c) Abou Haidara, (d) El Ourassi, ( e) Abderrezak Zaimeche, (f) Abdul Rasak Ammane Abu 
+Haidra, (g) Abdalarak). Address: Algeria. Date of birth: (a) 1.1.1968, (b) 24.4.1968. Place of birth: (a) Kef Rih, Algeria, ( b) Guelma, Algeria. Nationality: Algerian. 
+Other information: Former member of the GSPC listed as The Organization of Al-Qaida in the Islamic Maghreb. Date of designation referred to in Article 2a (4) (b): 
+4.12.2003.  
+Sulaiman Jassem Sulaiman Ali Abo Ghaith (alias Abo Ghaith). Date of birth: 14.12.1965. Place of birth: Kuwait. Passpor t No: 849594 (Kuwaiti passport issued on 
+27.11.1998 in Kuwait, expired on 24.6.2003). Other information: (a) Kuwaiti citizenship withdrawn in 2002; (b) Left Kuwait fo r Pakistan in June 2001. Date of 
+designation referred to in Article 2a (4) (b): 16.1.2004.   
+Djamel Lounici (alias Jamal Lounici). Address: Algeria. Date of birth: 1.2.1962. Place of birth: Algiers, Algeria. Nationality: Algerian. Other inf ormation: (a) 
+Father’s name is Abdelkader and mother’s name is Johra Birouh; (b) Returned from Italy to Alg eria where he resides since November 2008; (c) Son in law of 
+Othman Deramchi. Date of designation referred to in Article 2a (4) (b): 16.1.2004.  
+Abd-al-Majid Aziz Al-Zindani (alias (a) Abdelmajid Al-Zindani, (b) Abd Al-Majid Al-Zindani, (c) Abd Al-Meguid Al-Zandani). Title: Sheikh. Address: P.O. Box 
+8096, Sana’a, Yemen. Date of birth: 1950. Place of birth: Yemen. Nationality: Yemeni. Passport No: A005487 (issued 13.8.1995) . Date of designation referred to in 
+Article 2a (4) (b): 27.2.2004.  
+Othman Deramchi (alias Abou Youssef). Address: Algeria. Date of birth: 7.6.1954. Place of birth: Tighennif, Algeria. Nationality: Algerian. Other in formation: (a) 
+Italian fiscal code DRMTMN54H07Z301T; (b) Deported from Italy to Algeria on 22.8. 2008, (c) Father in law of D jamel Lounici. Date of designation referred to in 
+Article 2a (4) (b): 17.3.2004.  
+Farid Aider (alias (a) Achour Ali, (b) Terfi Farid, (c) Abdallah). Date of birth: 12.10.1964. Place of birth: Algiers, Algeria. Nationality: Alg erian. Other information: 
+(a) Italian Fiscal Code DRAFRD64R12Z301; (b) Arrest warrant issued by the Italian authorities on 16.11.20 07; (c) Considered a fugitive from justice by the Italian 
+authorities as of 14.12.2007. Date of designation referred to in Article 2a(4)(b): 17.3.2004.  
+Abdelhadi Ben Debka (alias (a) L'Hadi Bendebka, (b) El Hadj ben Debka, (c) Abd Al Hadi, (d) Hadi). Addr ess: Algeria. Date of birth: 17.11.1963. Place of birth: 
+Algiers, Algeria. Nationality: Algerian. Other information: Deported from Italy to Algeria on 13.9.2008. Date of designation referred to in Article 2a (4) (b): 
+17.3.2004.  
+Yacine Ahmed Nacer (alias (a) Yacine di Annaba, (b) Il Lungo, (c) Naslano). Address: 6 rue Mohamed Khemisti, Annaba, Algeria. Date of birth: 2.12.1967. Place 
+of birth: Annaba, Algeria. Nationality: Algerian. Other information: (a) Reportedly residing in Algeria as of 2009; (b) Fathe r's name is Ahmed Nacer Abderrahmane 
+and Mother's name is Hafsi Mabtouka. Date of designation referred to in Article 2a (4) (b): 17.3.2004.  
+Abderrahmane Kifane. Address: 25 via Padre Massimiliano Kolbe, Sant'Anastasia (NA), Italy. Date of birth: 7.3.1963.  Place of birth: Casablanca, Morocco. 
+Nationality Moroccan. Date of designation referred to in Article 2a (4) (b):17.3.2004.  
+Abd Al Wahab Abd Al Hafiz (alias (a) Ferdjani Mouloud, (b) Mourad, (c) Rabah Di Roma, (d) Abdel Wahab Abdelhafid (e) Said). Date o f birth: 7.9.1967, (b) 
+30.10.1968. Place of birth: (a) Algiers, Algeria; (b) Algeria. Other information: (a) Arrest warrant issued by the Italian au thorities; (b) Considered a fugitive from 
+justice by the Italian authorities as at of June 2009. Date of des ignation referred to in Article 2a (4) (b): 17.3.2004.  
+Fethi Ben Hassen Ben Salem Al-Haddad (alias (a) Fethi ben Assen Haddad, (b) Fathy Hassan al Haddad). Address: (a) 184 Via Fulvio Testi, Cinisello Balsamo 
+(MI), Italy, (b) 1 Via Porte Giove, Mortara (PV), Italy (domicile). Date of birth: (a) 28.6.1963. (b) 28.3.1963. Place of birth: Tataouene, Tunisia. Nationality 
+Tunisian. Passport No: L183017 (Tunisian passport issued on 14.2.1996, expired on 13.2.2001). Other information: Italian fisc al code: HDDFTH63H28Z352V. Date 
+of designation referred to in Article 2a (4) (b): 17.3.2004  
+Moustafa Abbes (alias (a) Mostafa Abbes, (b) Mostafa Abbas, (c) Mustafa Abbas (d) Moustapha Abbes). Address: Algeria. Date of birth: 5.2.1962. Plac e of birth: 
+(a) Osniers, Algeria, (b) France. Nationality: Algerian. Other information: Brother of Youcef Abbes. Date of designation referred to in Article 2 a (4) (b): 17.3.2004.  
+Youcef Abbes (alias Giuseppe). Date of birth: 5.1.1965. Place of birth: Bab el Oued, Algiers, Algeria. Natio nality: Algerian. Other information: (a) Father’s name is 
+Mokhtar; (b) Mother’s name is Abbou Aicha. Date of designation referred to in Article 2a (4) (b): 17.3.2004.  
+Hacene Allane (alias (a) Hassan the Old, (b) Al Sheikh Abdelhay, (c) Boulahia, (d) Abu a l-Foutouh, (e) Cheib Ahcéne). Date of birth: 17.1.1941. Place of birth: 
+Médéa, Algeria. Nationality: Algerian. Other information: Confirmed to have died on 16.4.2004 in northern Niger. Date of desi gnation referred to in Article 2a (4) 
+(b): 3.5.2004.  
+Kamel Djermane (alias (a) Bilal, (b) Adel, (c) Fodhil, (d) Abou Abdeljalil). Address: Algeria. Date of birth: 12.10.1965. Place of birth: Oum el Bo uaghi, Algeria. 
+Nationality: Algerian. Other information: (a) In detention in Algeria as at April 2010; (b) Former  member of the Katibat Tarek Ibn Ziad of The Organization of Al -
+Qaida in the Islamic Maghreb. Date of designation referred to in Article 2a (4) (b): 3.5.2004.  
+Dhou El-Aich (alias Abdel Hak). Date of birth: 5.8.1964. Place of birth: Blida, Algeria. Nationality: Algerian. Other information: Confirmed to h ave died in Chad on 
+8.3.2004. Date of designation referred to in Article 2a (4) (b): 3.5.2004.  
+Ahmad Zerfaoui (alias (a) Abdullah, (b) Abdalla, (c) Smail, (d) Abu Khaoula, (e) Abu Cholder, (f) Nuhr). Date of birth: 15.7.1963. Place of birth: Chréa, Algeria . 
+Nationality: Algerian. Other information: (a) Former member of the Organization of Al -Qaida in the Islamic Maghreb, (b) Confirmed to have died in northern Mali 
+on 19.9.2006. Date of designation referred to in Article 2a (4) (b): 3.5.2004.  
+Imad Ben Bechir Ben Hamda Al-Jammali. Address: Qistantiniyah Street, Manzal Tmim, Nabul, Tunisia (home address). Date of birth: 25.1.1968. Place of birth: 
+Menzel Temime, Tunisia. Nationality: Tunisian. Passport No: K693812 (Tunisian passport issued on 23.4.1999, expired on 22.4.2 004). Other information: (a) Italian 
+fiscal code: JMM MDI 68A25 Z352D; (b) In detention in Tunis, Tunisia as at December 2009; (c) Mother’s name is Jamilah. Date of designation referred to in 
+Article 2a (4) (b): 23.6.2004.  
+Habib Ben Ahmed Al-Loubiri (alias Al-Habib ben Ahmad ben al-Tayib al-Lubiri). Address: Al-Damus, Manzal Tmim, Nabul, Tunisia (habitual residence). Date of 
+birth: 17.11.1961. Place of birth: Menzel Temime, Tunisia. Nationality: Tunisian. Passport No: M788439 (Tunisian passport iss ued on 20.10.2001, expired on 
+19.10.2006). Other information: (a) Italian fiscal code: LBR HBB 61S17 Z352F; (b) In detention in Tunisia as at Dec. 2009; (c ) Mother’s name is Fatima bint al-
+Mukhtar. Date of designation referred to in Article 2a (4) (b): 23.6.2004.  
+Aqeel Abdulaziz Aqeel Al-Aqeel (alias (a) Aqeel Abdulaziz Al-Aqil, (b) Ageel Abdulaziz A. Alageel). Address: Saudi Arabia (as at April 2009). Date of birth: 
+29.4.1949. Place of birth: Uneizah, Saudi Arabia. Nationality: Saudi Arabian. Passport No: (a) C 1415363 (issue d on 21.5.2000 (16/2/1421H); (b) E 839024 (issued 
+on 3.1.2004, expired on 8.11.2008). Other information: In detention in Saudi Arabia as at November 2010. Date of designation referred to in Article 2a (4) (b): 
+6.7.2004.  
+Hassan Abdullah Hersi Al-Turki (alias (a) Hassan Turki, (b) Hassen Abdelle Fihiye, (c) Sheikh Hassan Abdullah Fahaih, (d) Hassan Al - Turki, (e) Hassan Abdillahi 
+Hersi Turki, (f) Sheikh Hassan Turki, (g) Xasan Cabdilaahi Xirsi, (h) Xasan Cabdulle Xirsi). Date of birth: approximately 194 4. Place of birth: Region V, Ethiopia 
+(the Ogaden Region in eastern Ethiopia). Nationality: Somali. Address: Reported to be in Southern Somalia, lower Juba near Ki smayo, mainly in Jilibe and Burgabo 
+as of November 2012. Date of designation referred to in Article 2a (4) (b): 6.7.2004.  
+Khadafi Abubakar Janjalani (alias (a) Khadafy Janjalani, (b) Khaddafy Abubakar Janjalani, (c) Abu Muktar). Date of birth: 3.3.1975. Place of birth: Isabela, 
+Basilan, the Philippines. Nationality: Filipino. Other information: Report edly deceased in 2006. Date of designation referred to in Article 2a (4) (b): 22.12.2004.  
+Muhsin Fadhil Ayed Ashour Al-Fadhli (alias (a) Muhsin Fadhil 'Ayyid al Fadhli (b) Muhsin Fadil Ayid Ashur al Fadhli, (c) Abu Majid Samiyah, (d) Abu Samia). 
+Address: Block Four, Street 13, House No 179, Al-Riqqa area, Kuwait City, Kuwait. Date of birth: 24.4.1981. Place of birth: Kuwait. Nationality: Kuwaiti. Passport 
+No: (a) 106261543 (Kuwaiti passport), (b) 1420529 (Kuwaiti passport issued in Kuwait, expired on 31.3. 2006). Other information: Wanted by the Kuwaiti Security 
+Authorities; Fugitive as of July 2008.  
+Abu Rusdan (alias (a) Abu Thoriq, (b) Rusdjan, (c) Rusjan, (d) Rusydan, (e) Thoriquddin, (f) Thoriquiddin, (g) Thoriquidin, (h) Toriquddin). Da te of birth: 
+16.8.1960. Place of birth: Kudus, Central Java, Indonesia.  
+Zulkarnaen (alias (a) Zulkarnan, (b) Zulkarnain, (c) Zulkarnin, (d) Arif Sunarso, (e) Aris Sumarsono, (f) Aris Sunarso, (g) Ustad Daud Zulkarna en, (h) Murshid). 
+Date of birth: 1963. Place of birth: Gebang village, Masaran, Sragen, Central Java, Indonesia. Nationality: Indonesian.  
+Faycal Boughanemi (alias (a) Faical Boughanmi, (b) Faysal al-Bughanimi). Address: Number 5/B Viale Cambonino, Cremona, Italy. Date of birth: 28.10.1966. 
+Place of birth: Tunis, Tunisia. Nationality: Tunisian. Other information: (a) Italian fiscal code: BGHFCL66R28Z352G, (b) In detention in Italy as  at June 2009. Date 
+of designation referred to in Article 2a (4) (b): 29.7.2005.  
+Abdelkader Laagoub (alias Rachid). Address: Number 4 Via Europa, Paderno Ponchielli (Cremona), Italy. Date of birth: 23.4.1966. Place of birth: Casablanca, 
+Morocco. Nationality: Moroccan. Passport No: D-379312 (Moroccan). National Identification No: DE-473900 (Moroccan identity card). Other information: (a) 
+
+    
+16 
+ 
+Italian fiscal code LGBBLK66D23Z330U; (b) Father’s name is Mamoune Mohamed; (c) Mother’s name is Fatna Ahmed. Date of designa tion referred to in Article 
+2a (4) (b): 29.7.2005.  
+Abd Allah Mohamed Ragab Abdel Rahman (alias (a) Abu Al-Khayr, (b) Ahmad Hasan, (c) Abu Jihad). Date of birth: 3.11.1957. Place of birth: Kafr Al -Shaykh, 
+Egypt. Nationality: Egyptian. Other information: (a) Believed to be in Pakistan or Afghanistan. (b) Member of Egypian Islamic  Jihad. Date of designation referred to 
+in Article 2a (4) (b): 29.9.2005.  
+Zaki Ezat Zaki Ahmed (alias (a) Rif'at Salim, (b) Abu Usama). Address: (a) Pakistan, (b) Afghanistan. Date of birth: 21.4.1960. Place of birth: (a) Sharq iyah, Egypt, 
+(b) Zaqazig, Egypt. Nationality: Egyptian. Other information: (a) Fa ther’s name is Ahmed Ezat Zaki, (c) Member of Egyptian Islamic Jihad. Date of designation 
+referred to in Article 2a (4) (b): 29.9.2005.  
+Mohammed Ahmed Shawki Al Islambolly (alias (a) Abu Khalid, (b) Abu Ja'far, (c) Mohamed El Islambouli). Address: (a) Pakistan, (b) Afghanistan. Date of birth: 
+21.1.1957. Place of birth: El-Minya, Qena Egypt. Nationality: Egyptian. Other information: (a) Father’s name is Shawki al -Islambolly; (b) Member of the Egyptian 
+Islamic Jihad. Date of designation referred to in Article 2a (4) (b): 29.9.2005.  
+Al Sayyid Ahmed Fathi Hussein Eliwah (alias (a) Al Sayyid Ahmed Fathi Hussein Eliwa, (b) Al Sayyid Ahmed Fathi Hussein Alaiwah, (c) Al Sayyid Ahmed Fathi 
+Hussein Elaiwa, (d) Al Sayyid Ahmed Fathi Hussein Ilewah, (e) Al Sayyid Ahmed Fathi Hussein Alaywah, (f) El Sayed Ahmad Fathi  Hussein Elaiwa, (g) Hatim, (h) 
+Hisham, (i) Abu Umar, (j) El-Sayed Ilawah). Date of birth: (a) 30.7.1964, (b) 30.1.1964, (c) 3.7.19 54. Address: United Kingdom. Place of birth: Suez, Egypt. 
+Nationality: Egyptian. Passport No: RP0185179 (United Kingdom passport in the name of Al -Sayyid Ilewah, which was issued on 11.9.2001 and expires on 
+11.9.2011). Other information: (a) Father’s name is Fathi Hussein Elaiwa (b) Member of Egyptian Islamic Jihad. Date of designation referred to in Article 2a (4) (b): 
+29.9.2005.  
+Ali Sayyid Muhamed Mustafa Bakri (alias (a) Ali Salim, (b) Abd Al-Aziz al-Masri). Date of birth: 18.4.1966. Place of birth: Beni-Suef, Egypt. Nationality: 
+Egyptian. Other information: Member of the Shura Council of Al -Qaida and Egyptian Islamic Jihad. Date of designation referred to in Article 2a (4) (b): 29.9.2005.  
+Hani Al-Sayyid Al-Sebai Yusif (alias (a) Hani Yousef Al-Sebai, (b) Hani Youssef, (c) Hany Youseff, (d) Hani Yusef, (e) Hani al -Sayyid Al-Sabai, (f) Hani al-
+Sayyid El Sebai, (g) Hani al-Sayyid Al Siba’i, (h) Hani al-Sayyid El Sabaay, (i) El- Sababt, (j) Abu Tusnin, (k) Abu Akram, (l) Hani El Sayyed Elsebai Yusef, (m) 
+Abu Karim, (n) Hani Elsayed Youssef). Address: London, United Kingdom. Date of birth: (a) 1.3.1961, (b) 16.6.1960. Place of bir th: Qaylubiyah, Egypt. 
+Nationality: Egyptian. Other information: Father's name is Mohamed Elsayed Elsebai. Date of designation refe rred to in Article 2a(4)(b): 29.9.2005.  
+Ata Abdoulaziz Rashid (alias (a) Ata Abdoul Aziz Barzingy, (b) Abdoulaziz Ata Rashid). Date of birth: 1.12.1973. Place of birth: Sulaimaniya, Iraq. Nation ality: 
+Iraqi. Passport No: German travel document (‘Reiseausweis’) A 0020375. Other information: (a) In prison in Germany; (b) Member of Ansar Al -Islam. Date of 
+designation referred to in Article 2a (4) (b): 6.12.2005.  
+Dieman Abdulkadir Izzat (alias Deiman Alhasenben Ali Aljabbari). Address: Bavaria, Germany. Date of birth: 4.7.1965. Place of birth: Kirkuk, Iraq. Nationality: 
+Iraqi. Passport No: German travel document (‘Reiseausweis’) A 0141062 (revoked as at Sep.2012). Date of designation referred to in Article 2a (4) (b): 6.12.2005.  
+Yasser Mohamed Ismail Abu Shaweesh (alias Yasser Mohamed Abou Shaweesh). Address: Germany. Date of birth: 20.11.1973. Place of birth: Benghazi, Libya. 
+Nationality: Stateless Palestinian. Passport No: (a) 939254 (Egyptian travel document), (b) 0003213 (Egyptian passport), (c) 981358 (Egyptian passport), (d) 
+C00071659 (passport substitute issued by the Federal Republic of Germany). Other information: (a) In prison in Germany; (b) H is brother is Ismail Mohamed Ismail 
+Abu Shaweesh. Date of designation referred to in Article 2a (4) (b): 6.12 .2005.  
+Mazen Salah Mohammed (alias (a) Mazen Ali Hussein, (b) Issa Salah Muhamad). Date of birth: (a) 1.1.1982, (b) 1.1.1980. Place of birth: Baghdad, Iraq. 
+Nationality: Iraqi. Passport No: German travel document (‘Reiseausweis’) A 0144378 (revoked as at Sep.2012). Address: 94051 Hauzenberg, Germany. Date of 
+designation referred to in Article 2a (4) (b): 6.12.2005.  
+Farhad Kanabi Ahmad (alias (a) Kaua Omar Achmed, (b) Kawa Hamawandi (previously listed as). Date of birth: 1.7.1971. Place of birth: Arbil, Ir aq. Nationality: 
+Iraqi. Passport No: German travel document (‘Reiseausweise’) A 0139243 (revoked as at Sep.2012). Address: Iraq. Date of desig nation referred to in Article 2a (4) 
+(b): 6.12.2005.  
+Isnilon Totoni Hapilon (alias (a) Isnilon Hapilun, (b) Isnilun Hapilun, (c) Abu Musab, (d) Salahudin, (e) Tuan Isnilon). Date of birth: (a) 18.3.1966, (b) 10.3.1967. 
+Place of birth: Bulanza, Lantawan, Basilan, the Philippines. Nationality: Filipino.  
+Rafik Mohamad Yousef (alias Mohamad Raific Kairadin). Date of birth: 27.8.1974. Place of birth: Baghdad, Iraq. Nationality: Iraqi. Passport No: German travel 
+document (‘Reiseausweis’) A 0092301. Address: Germany. Other information: (a) Member of Alsar Al -Islam; (b) In prison in Germany. Date of designation referred 
+to in Article 2a (4) (b): 6.12.2005.  
+Ibrahim Mohamed Khalil (alias (a) Khalil Ibrahim Jassem, (b) Khalil Ibrahim Mohammad, (c) Khalil Ibrahim Al Zafiri, (d) Khalil). Date of birth: (a) 2.7.197 5, (b) 
+2.5.1972, (c) 3.7.1975, (d) 1972, (e) 2.5.1975. Place of bir th: (a) Mosul, Iraq (b) Baghdad, Iraq. Nationality: Iraqi. Passport No: German travel document 
+(‘Reiseausweis’) A 0003900. Address: Germany. Other information: In prison in Germany. Date of designation referred to in Art icle 2a (4) (b): 6.12.2005.  
+Radulan Sahiron (alias (a) Radullan Sahiron, (b) Radulan Sahirun, (c) Radulan Sajirun, (d) Commander Putol). Date of birth: (a) 1955, (b) circa 1952. Place of 
+birth: Kaunayan, Patikul, Jolo Island, the Philippines. Nationality: Filipino.  
+Jainal Antel Sali (jr.) (alias (a) Abu Solaiman, (b) Abu Solayman, (c) Apong Solaiman, (d) Apung). Date of birth: 1.6.1965. Place of birth: Barangay Lanote,  Bliss, 
+Isabela, Basilan, the Philippines. Nationality: Filipino. Other information: Reportedly deceased in 2007. Date of de signation referred to in Article 2a (4) (b): 
+6.12.2005.  
+Abdullah Anshori (alias (a) Abu Fatih, (b) Thoyib, Ibnu, (c) Toyib, Ibnu, (d) Abu Fathi). Date of birth: 1958. Place of birth: Pacitan, East Java, In donesia. 
+Nationality: Indonesian.  
+Abu Bakar Ba’asyir (alias (a) Baasyir, Abu Bakar, (b) Bashir, Abu Bakar, (c) Abdus Samad, (d) Abdus Somad). Date of birth: 17.8.1938. Place of birth: J ombang, 
+East Java, Indonesia. Nationality: Indonesian.  
+Gun Gun Rusman Gunawan (alias (a) Gunawan Rusman, (b) Abd Al-Hadi, (c) Abdul Hadi, (d) Abdul Karim, (e) Bukhori, (f) Bukhory). Date of birth: 6.7.1977. 
+Place of birth: Cianjur, West Java, Indonesia. Nationality: Indonesian. Other information: Brother of Nurjaman Riduan Isamudd in Date of designation referred to in 
+Article 2a (4) (b): 21.4.2006.  
+Taufik Rifki (alias (a) Refke Taufek, (b) Rifqi Taufik, (c) Rifqi Tawfiq, (d) Ami Iraq, (e) Ami Irza, (f) Amy Erja, (g) Ammy Erza, (h) Ammy Izza,  (i) Ami 
+Kusoman, (j) Abu Obaida, (k) Abu Obaidah, (l) Abu Obeida, (m) Abu Ubai dah, (n) Obaidah, (o) Abu Obayda, (p) Izza Kusoman, (q) Yacub, Eric). Address: 
+Philippines. Date of birth: 19.8.1974. Place of birth: Dacusuman Surakarta, Central Java, Indonesia. Nationality: Indonesian.  Other information: In detention in the 
+Philippines as at May 2011. Date of designation referred to in Article 2a (4) (b): 21.4.2006.  
+Ismail Mohamed Ismail Abu Shaweesh. Date of birth: 10.3.1977. Place of birth: Benghazi, Libya. Nationality: Stateless Palestinian. Passport No: (a) 0003684 
+(Egyptian travel document), (b) 981354 (Egyptian passport). Other information: (a) In detention since 22.5.2005; (b) His brother is Yasser Moh amed Ismail Abu 
+Shaweesh. Date of designation referred to in Article 2a (4) (b): 2.8.2006.  
+Jamal Housni (alias (a) Djamel il marocchino, (b) Jamal Al Maghrebi, (c) Hicham). Date of birth: 22.2.1983. Place of birth: Morocco. Address: (a) Via Uccelli di 
+Nemi 33, Milan, Italy, (b) Via F. De Lemene 50, Milan, Italy. Other information: In custody as at June 2009. Date of designat ion referred to in Article 2a (4) (b): 
+2.8.2006.  
+Nessim Ben Romdhane Sahraoui (alias (a) Dass, (b) Nasim al-Sahrawi). Address: Tunisia. Date of birth: 3.8.1973. Place of birth: Bizerta, Tunisia. Nationality: 
+Tunisian. Other information: In detention in Tunisia as at June 2009. Date of designation referred to in Article 2a (4) (b): 2.8.2006.  
+Merai Zoghbai (alias (a) Mohamed Lebachir, (b) Meri Albdelfattah Zgbye, (c) Zoghbai Merai Abdul Fattah, (d) Lazrag Faraj, (e) Larzg Ben Ila, (h) M uhammed El 
+Besir, (f) F’raji di Singapore, (g) F’raji il Libico, (h) Farag, (i) Fredj). Date of birth: (a) 4.4.1969, (b) 4.4.1960, (c) 4.6.1960, (d) 13.11. 1960, (e) 11.8.1960, (f) 
+13.11.1960, (g) 14.1.1968. Place of birth: (a) Bengasi, Libya, (b) Bendasi, Libya, (c) Morocco, (d) Libya.  Other information: Member of Libyan Islamic Fighting 
+Group. Date of designation referred to in Article 2a (4) (b): 2.8.2006.  
+Najmuddin Faraj Ahmad (alias (a) Mullah Krekar, (b) Fateh Najm Eddine Farraj, (c) Faraj Ahmad Najmuddin). Address: Heimdalsgate 3 6-V, 0578 Oslo, Norway. 
+Date of birth: (a) 7.7.1956, (b) 17.6.1963. Place of birth: Olaqloo Sharbajer, Al -Sulaymaniyah Governorate, Iraq. Nationality: Iraqi.  
+Mohammed Al Ghabra. Address: East London, United Kingdom. Date of birth: 1.6.1980. Place of birth : Damascus, Syria. Nationality: British. Passport No: 
+094629366 (United Kingdom). Other information: (a) Father’s name is Mohamed Ayman Ghabra; (b) Mother’s name is Dalal. Date of  designation referred to in 
+Article 2a (4) (b): 12.12.2006.  
+Salem Nor Eldin Amohamed Al-Dabski (alias (a) Abu Al-Ward, (b) Abdullah Ragab, (c) Abu Naim (d) Abdallah al - Masri). Address: Bab Ben Ghasheer, Tripoli, 
+Libya. Date of birth: 1963. Place of birth: Tripoli, Libya. Nationality: Libyan. Passport number: (a) 345751 (Libyan passport ); (b) 1990/345751 (Libyan passport). 
+
+   
+17 
+ 
+National Identification No: 220334. Other information: (a) Mother’s name is Kalthoum Abdul Salam Al -Shaftari; (b) Senior Member of Libyan Islamic Fighting 
+Group and member of Al-Qaida. Date of designation referred to in Article 2a (4) (b) : 8.6.2007.  
+Said Youssef Ali Abu Aziza (alias (a) Abdul Hamid, (b) Abu Therab). Date of birth: 1958. Place of birth: Tripoli, Libya. Nationality: Libyan. Passport number: (a) 
+87/437555 (Libyan passport), (b) 274381 (Libyan passport). Libyan national ident ification number: 145126. Other information: (a) Mother’s name is Fatima Isa, (b) 
+Member of Libyan Islamic Fighting Group and Al-Qaida. Date of designation referred to in Article 2a (4) (b): 8.6.2007.  
+Aly Soliman Massoud Abdul Sayed (alias (a) Ibn El Qaim, (b) Mohamed Osman, (c) Adam). Address: Ghout El Shamal, Tripoli, Libya. Date of birth: 1969. Place 
+of birth: Tripoli, Libya. Nationality: Libyan. Passport number: 96/184442 (Libyan Passport). Other information: Member of Lib yan Islamic Fighting Group. Date of 
+designation referred to in Article 2a (4) (b): 8.6.2007.  
+Abdelmalek Droukdel (alias Abou Mossaab Abdelouadoud) Address: Algeria. Date of birth: 20.4.1970. Place of birth: Meftah, Wilaya of Blida, Algeria. 
+Nationality: Algerian. Other information: (a) Head of The Organization of Al-Qaida in the Islamic Maghreb; (b) Father’s name is Rabah Droukdel; (c) Mother’s 
+name is Z’hour Zdigha. Date of designation referred to in Article 2a (4) (b): 27.8.2007.  
+Fahd Muhammad ‘Abd Al-‘Aziz Al-Khashiban (alias (a) Fahad H. A. Khashayban, (b) Fahad H. A. al-Khashiban, (c) Fahad H. A. Kheshaiban, (d) Fahad H. A. 
+Kheshayban, (e) Fahad H. A. al-Khosiban, (f) Fahad H. A. Khasiban, (g) Fahd Muhammad ‘Abd Al -‘Aziz al-Khashayban (h) Fahd Muhammad‘ Abd al-‘Aziz al-
+Khushayban, (i) Fahad al-Khashiban, (j) Fahd Khushaiban, (k) Fahad Muhammad A. al -Khoshiban, (l) Fahad Mohammad A. al-Khoshiban, (m) Fahad Mohammad 
+Abdulaziz Alkhoshiban, (n) Abu Thabit, (o) Shaykh Abu Thabit, (p) Shaykh Thabet, (q) Abu Abdur Rahman, (r) Abdur Abu Ra hman). Address: Saudi Arabia. Date 
+of birth: 16.10.1966. Place of birth: Oneiza, Saudi Arabia. Passport No: G477835 (Saudi Arabian, issued on 26.6.2006, expired  on 3.5.2011). Nationality: Saudi 
+Arabian. Other information: Involved in the financing of and o therwise provided assistance to the Abu Sayyaf Group. Date of designation referred to in Article 2a (4) 
+(b): 9.10.2007.  
+Abdul Rahim Al-Talhi (alias (a) ‘Abdul-Rahim Hammad al-Talhi, (b) Abd’ Al-Rahim Hamad al-Tahi, (c) Abdulrheem Hammad A Altalhi, (d) Abe Al-Rahim al-
+Talahi, (e) Abd Al-Rahim Al Tahli, (f) ‘Abd al-Rahim al-Talhi, (g) Abdulrahim Al Tahi, (h) Abdulrahim al-Talji, (i) ‘Abd-Al-Rahim al Talji, (j) Abdul Rahim 
+Hammad Ahmad Al-Talhi, (k) Abdul Rahim, (l) Abu Al Bara’a Al Naji, (m) Shuwayb Junayd. Address: Buraydah, Saudi Arabia. Date of birth: 8.12.1961. Place of 
+birth: Al-Shefa, Al-Taif, Saudi Arabia. Passport No: F275043 (Saudi Arabian, issued on 29.5.2004, expired on 5.4.2009). Nationality: Saudi Arabia n. Other 
+information: Involved in the financing of, arms supply to and otherwise provided assistance to the Abu Sayyaf Group. Date of designation referred to in Article  2a 
+(4) (b): 9.10.2007.  
+Muhammad ‘Abdallah Salih Sughayr (alias (a) Muhammad’ Abdallah Salih Al- Sughayir, (b) Muhammad’ Abdallah Salih Al-Sughaier, (c) Muhammad’ Abdallah 
+Salih Al-Sughayer, (d) Mohd Al-Saghir, (e) Muhammad Al- Sugayer, (f) Muhammad ‘Abdallah Salih Al-Sughair, (g) Muhammad ‘Abdallah Salih Al-Sugair, (h) 
+Muhammad ‘Abdallah Salih Al-Suqayr, (i) Mohammad Abdullah S Ssughayer, (j) Abu Bakr, (k) Abu Abdullah. Date of birth: 20.8.1972. Place of birth: Al -
+Karawiya, Oneiza, Saudi Arabia. Passport No: E864131 (Saudi Arabian, issued on 30.12.2001, expired on 6.11.2006). Nationality : Saudi Arabian. Other 
+information: Involved in the financing of, arms supply to, recruitment for and otherwise provided assistance to the Abu Sayyaf Group. Date of designat ion referred to 
+in Article 2a (4) (b): 9.10.2007.  
+Hamid Abdallah Ahmad Al-Ali (alias (a) Dr Hamed Abdullah Al-Ali, (b) Hamed Al-'Ali, (c) Hamed bin 'Abdallah Al-'Ali, (d) Hamid 'Abdallah Al-'Ali, (e) Hamid 
+'Abdallah Ahmad Al-'Ali, (f) Hamid bin Abdallah Ahmed Al-Ali, (g) Hamid Abdallah Ahmed Al-Ali, (h) Abu Salim). Date of birth: 20.1.1960. Place of birth: 
+Kuwait. Nationality: Kuwaiti. Passport No: 1739010 (Kuwaiti passport issued on 26.5.2003 in Kuwait, expired on 25.5.2008.). Other information: Resident  in 
+Kuwait (as at Mar.2009). Date of designation referred to in Article 2a (4) (b):16.1.2008.  
+Jaber Abdallah Jaber Ahmad Al-Jalahmah (alias (a) Jaber Al-Jalamah, (b) Abu Muhammad Al-Jalahmah, (c) Jabir Abdallah Jabir Ahmad Jalahmah, (d) Jabir 
+'Abdallah Jabir Ahmad Al-Jalamah, (e) Jabir Al-Jalhami, (f) Abdul-Ghani, (g) Abu Muhammad). Date of birth: 24.9.1959. Place of birth: Al -Khitan area, Kuwait. 
+Nationality: Kuwaiti. Passport No: (a) 101423404, (b) 2541451 (Kuwaiti passport which expires on 16.2.2017), (c) 002327881 (K uwaiti passport). National 
+identification No: 259092401188 (Kuwait). Date of Designation: referred to in Article 2a (4) (b): 16.1.2008.  
+Mubarak Mushakhas Sanad Mubarak Al-Bathali (alias (a) Mubarak Mishkhis Sanad Al-Bathali, (b) Mubarak Mishkhis Sanad Al-Badhali, (c) Mubarak Al-Bathali, 
+(d) Mubarak Mishkhas Sanad Al-Bathali, (e) Mubarak Mishkhas Sanad Al-Bazali, (f) Mobarak Meshkhas Sanad Al-Bthaly, (g) Abu Abdulrahman). Address: Al-
+Salibekhat area, Kuwait. Date of birth: 1.10.1961. Place of birth: Kuwait. Nationality: Kuwaiti. Passport No: (a) 101856740 ( Kuwaiti passport issued on 12.5.2005, 
+expired on 11.5.2007), (b) 002955916 (Kuwaiti passport). National identification No: 261122400761 (Kuwait). Date of designation referred to in Article 2 a (4) (b): 
+16.1.2008.  
+Ricardo Perez Ayeras (alias (a) Abdul Kareem Ayeras, (b) Abdul Karim Ayeras, (c) Ricky Ayeras, (d) Jimboy, ( e) Isaac Jay Galang Perez, (f) Abdul Mujib). 
+Address: (a) Barangay Mangayao, Tagkawayan, Quezon, Philippines; (b) Barangay Tigib, Ayungon, Negros Oriental, Philippines. D ate of birth: 15.9.1973. Place of 
+birth: 24 Paraiso Street, Barangay Poblacion, Mandaluyong City, Philippines. Nationality: Filipino. Other information: (a) Member of the Rajah Solaiman 
+Movement; (b) Arrested by the Philippine authorities on 14 March 2011. Date of designation referred to in Article 2a (4) (b):  4.6.2008.  
+Pio Abogne De Vera (alias (a) Ismael De Vera, (b) Khalid, (c) Ismael, (d) Ismail, (e) Manex, (f) Tito Art, (g) Dave, (h) Leo). Address: Concepcion, Zar agosa, Nueva 
+Ecija, Philippines. Date of birth: 19.12.1969. Place of birth: Bagac, Bagamanok, Catanduanes, Philippines. Nati onality: Filipino. Other information: (a) Father's name 
+is Honorio Devera; (b) Mother's name is Fausta Abogne; (c) In detention in the Philippines as of May 2011. Date of designatio n referred to in Article 2a (4) (b): 
+4.6.2008.  
+Redendo Cain Dellosa (alias (a) Abu Ilonggo, (b) Brandon Berusa, (c) Abu Muadz, (d) Arnulfo Alvarado, (e) Habil Ahmad Dellosa, (f) Uthman, (g) Dodong (h)  
+Troy). Address: 3111, Ma. Bautista, Punta, Santa Ana, Manila, Philippines. Date of birth: 15.5.1972. Place of birth: Punta, Santa Ana, Manila, Philippines. 
+Nationality: Filipino. Other information: (a) Father's name is Fernando Rafael Dellosa; (b) Mother's name is Editha Parado Ca in; (c) In detention in the Philippines as 
+of May 2011. Date of designation referred to in Article 2a (4) (b): 4.6.2008.  
+Feliciano Semborio Delos Reyes jr. (alias (a) Abubakar Abdillah, (b) Abdul Abdillah). Title: Ustadz. Address: Philippines. Date of birth: 4.11.1963. Place of birth: 
+Arco, Lamitan, Basilan, Philippines. Nationality: Filipino. Other in formation: (a) Father's name is Feliciano Delos Reyes Sr.; (b) Mother's name is Aurea Semborio; 
+(c) In detention in the Philippines as of May 2011. Date of designation referred to in Article 2a (4) (b): 4.6.2008.  
+Ruben Pestano Lavilla, Jr. (alias (a) Reuben Lavilla, (b) Sheik Omar, (c) Mile D Lavilla, (d) Reymund Lavilla, (e) Ramo Lavilla, (f) Mike de Lavilla, (g) Abdullah 
+Muddaris, (h) Ali Omar, (i) Omar Lavilla, (j) Omar Labella, (k) So, (l) Eso, (m) Junjun). Title: Sheik. Address: 10th Avenue,  Caloocan City, Philippines. Date of 
+birth: 4.10.1972. Place of birth: Sitio Banga Maiti, Barangay Tranghawan, Lambunao, Iloilo, Philippines. Nationality: Filipin o. Passport No: (a) MM611523 
+(Filipino passport, 2004); (b) EE947317 (Filipino passport 2000 - 2001); (c) P421967 (Filipino passport number (1995- 1997). Other information: (a) Associated with 
+Khadafi Abubakar Janjalani and the International Islamic Relief Organisation, Philippines branch offices; (b) In detention in  the Philippines as of May 2011. Date of 
+designation referred to in Article 2a (4) (b): 4.6.2008.  
+Dinno Amor Rosalejos Pareja (alias (a) Johnny Pareja, (b) Khalil Pareja, (c) Mohammad, (d) Akmad, (e) Mighty, (f) Rash). Address: Atimonana, Quezon Province, 
+Philippines. Date of birth: 19.7.1981. Place of birth: Cebu City, Philippines. Nationality: Filipino. Other information: (a) Member of the Rajah Solaiman Movement 
+(b) Father’s name is Amorsolo Jarabata Pareja; (d) Mother’s name is Leonila Cambaya Rosalejos. Date of designation referred t o in Article 2a (4) (b): 4.6.2008.  
+Hilarion Del Rosario Santos III (alias (a) Akmad Santos, (b) Ahmed Islam, (c) Ahmad Islam Santos, (d) Abu Hamsa, (e) Hilarion Santos III, (f) Abu Abdullah 
+Santos, (g) Faisal Santos, (h) Lakay, (i) Aki, (j) Aqi). Title: Amir. Addre ss: 50, Purdue Street, Cubao, Quezon City, Philippines. Date of birth: 12.3.1966. Place of 
+birth: 686 A. Mabini Street, Sangandaan, Caloocan City, Philippines. Nationality: Filipino. Passport No: AA780554 (Filipino p assport). Other information: (a) 
+Founder and leader of the Rajah Solaiman Movement and linked to the Abu Sayyaf Group. (b) In detention in the Philippines as of May 2 011. Date of designation 
+referred to in Article 2a (4) (b): 4.6.2008.  
+Angelo Ramirez Trinidad (alias (a) Calib Trinidad, (b) Kalib Trinidad, (c) Abdul Khalil, (d) Abdukahlil, (e) Abu Khalil, (f) Anis). Address: 3111 Ma. Bautista, 
+Punta, Santa Ana, Manila, Philippines. Date of birth: 20.3.1978. Place of birth: Gattaran, Cagayan Province, Philippines. Nat ionality: Filipino. Other information: (a) 
+Distinguishing marks include scars on both legs; (b) Member of the Rajah Solaiman Movement and associated with the Abu Sayyaf  Group and the Jemaah 
+Islamiyah; (b) In detention in the Philippines as of May 2011. Date of designation referred to i n Article 2a (4) (b): 4.6.2008  
+Ahmed Deghdegh (alias (a) Abd El Illah, (b) Abdellillah, (c) Abdellah Ahmed, (d) Said). Date of birth: 17.1.1967. Place of birth: Anser, Wilaya (pr ovince) of Jijel, 
+Algeria. Nationality: Algerian. Address: Algeria. Other information: (a) Mother’s name is Zakia Chebira; (b) Fath er’s name is Lakhdar. Date of designation referred 
+to in Article 2a (4) (b): 3.7.2008.  
+Yahia Djouadi (alias (a) Yahia Abou Ammar, (b) Abou Ala). Date of birth: 1.1.1967. Place of birth: M’Hamid,Wilaya (province) of Sidi Bel Abbes, Al geria. 
+Nationality: Algerian. Other information: (a) Located in Northern Mali as of June 2008; (b) Mother’s name is Zohra Fares; (c) Father’s name is Mohamed. Date of 
+designation referred to in Article 2a (4) (b): 3.7.2008.  
+
+    
+18 
+ 
+Salah Eddine Gasmi (alias (a) Abou Mohamed Salah, (b) Bounouadher). Date of birth: 13.4.1974. Place of birth: Zeribet El Oued, Wilaya (province) of Biskra, 
+Algeria. Nationality: Algerian. Address: Algeria. Other information: (a) Mother’s name is Yamina Soltane; (b) Father’s name i s Abdelaziz. Date of designation 
+referred to in Article 2a (4) (b): 3.7.2008.  
+Amor Mohamed Ghedeir (alias (a) Abdelhamid Abou Zeid, (b) Youcef Adel, (c) Abou Abdellah, (d) Abid Hammadou). Date of birth: Approximately 1958. Place 
+of birth: Deb-Deb, Amenas, Wilaya (province) of Illizi, Algeria. Nationality: Algerian. Other information: (a) Mother’s name is Benarouba Bachira; (b) Father’s 
+name is Mabrouk. Date of designation referred to in Article 2a (4) (b): 3.7.2008.  
+Adil Muhammad Mahmud Abd Al-Khaliq (alias (a) Adel Mohamed Mahmoud Abdul Khaliq; (b) Adel Mohamed Mahmood Abdul Khaled). Date of birth: 
+2.3.1984. Place of birth: Bahrain. Passport No: 1632207 (Bahrain). Other information: (a) Has acted on behalf of and provided  financial, material and logistical 
+support to Al-Qaida and the Libyan Islamic Fighting Group, including provision of electrical parts used in explosives, computers, GPS devices and milit ary 
+equipment. (b) Trained by Al-Qaida in small arms and explosives in South Asia and fought with Al -Qaida in Afghanistan. (c) Arrested in the United Arab Emirates 
+(UAE) in January 2007 on charges of being a member of Al -Qaida and the Libyan Islamic Fighting Group. (d) Following his conviction in the United Arab Emirates 
+in late 2007, he was transferred to Bahrain in early 2008 to ser ve out the remainder of his sentence.  
+Abd Al-Rahman Muhammad Jaffar Ali (alias (a) Abd al-Rahman Muhammad Jaffir; (b) Abd al-Rahman Muhammad Jafir Ali; (c) Abd al-Rahman Jaffir Ali; (d) 
+Abdul Rahman Mohamed Jaffer Ali; (e) Abdulrahman Mohammad Jaffar; (f) Ali Al -Khal; (g) Abu Muhammad Al-Khal). Date of birth: 15.1.1968. Place of birth: 
+Muharraq, Bahrain. Nationality: Bahraini. Other information: (a) Bahrain -based financier and facilitator for Al-Qaida. (b) In January 2008, convicted by the Bahraini 
+High Criminal Court for financing terrorism, undergoing terrorist training, facilitatin g the travel of others to receive terrorist training abroad, and for membership in a 
+terrorist organization. Released after Court verdict and completion of his sentence. (c) Located in Bahrain (May 2008).  
+Khalifa Muhammad Turki Al-Subaiy (alias (a) Khalifa Mohd Turki Alsubaie, (b) Khalifa Mohd Turki al -Subaie, (c) Khalifa Al-Subayi, (d) Khalifa Turki bin 
+Muhammad bin al-Suaiy). Date of birth: 1.1.1965. Place of birth: Doha, Qatar. Nationality: Qatari. Passport No: 00685868 (issued in Doha on 5 .2.2006 and expiring 
+on 4.2.2010). Identity card number: 26563400140 (Qatar). Address: Doha, Qatar. Other information: Mother's name is Hamdah Ahm ad Haidoos. Date of designation 
+referred to in Article 2a(4)(b): 10.10.2008.  
+Redouane El Habhab (alias Abdelrahman). Address: Iltisstrasse 58, 24143 Kiel, Germany (previous address). Date of birth: 20.12.1969. Place of birth: Casablanca, 
+Morocco. Nationality: (a) German, (b) Moroccan. Passport No: 1005552350 (German passport issued on 27.3.2001 by Municipality of Kiel, Germany, expired on 
+26.3.2011). Identity card No: 1007850441 (German federal identity card issued on 27.3.2001 by Municipality of Kiel, Germany, expired on 26.3.2011). Date of 
+designation referred to in Article 2a (4) (b): 12.11.2008.  
+Fritz Martin Gelowicz (alias Robert Konars, (b) Markus Gebert, (c) Malik, (d) Benzl, (e) Bentley). Address: Böfinger Weg 20, 89075 Ulm, Germany (previous 
+address). Date of birth: (a) 1.9.1979, (b) 10.4.1979. Place of birth: (a) Munich, Germany; (b) Liège, Belgium. Nationality: G erman. Passport No: 7020069907 
+(German passport issued in Ulm, Germany, expired on 11 May 2010). National identification No: 7020783883 (German Federal Iden tity Card, issued in Ulm, 
+Germany, expired on 10.6.2008). Other information: (a) Associated with the Is lamic Jihad Union (IJU), also known as the Islamic Jihad Group; (b) Associated with 
+Daniel Martin Schneider and Adem Yilmaz; (c) In detention in Germany as of June 2010. Date of designation referred to in Arti cle 2a (4) (b): 27.10.2008.  
+Daniel Martin Schneider (alias Abdullah). Address: Petrusstrasse 32, 66125 Herrensohr, Dudweiler, Saarbrücken, Germany (previous address). Date of birth: 
+9.9.1985. Place of birth: Neunkirchen (Saar), Germany. Nationality: German. Passport No: 2318047793 (German passport iss ued in Friedrichsthal, Germany, on 
+17.5.2006, expired on 16.5.2011). National identification No: 2318229333 (German Federal Identity Card issued in Friedrichsth al, Germany, on 17.5.2006, expired 
+on 16.5.2011 (reported lost)). Other information: (a) Associa ted with the Islamic Jihad Union (IJU), also known as the Islamic Jihad Group; (b) Associated with Fritz 
+Martin Gelowicz and Adem Yilmaz; (c) In detention in Germany as of June 2010. Date of designation referred to in Article 2a ( 4) (b): 27.10.2008.  
+Adem Yilmaz (alias Talha). Date of birth: 4.11.1978. Place of birth: Bayburt, Turkey. Nationality: Turkish. Passport No: TR -P 614166 (Turkish passport issued by 
+the Turkish Consulate General in Frankfurt/Main on 22.3.2006, expired on 15.9.2009. Address: Südlich e Ringstrasse 133, 63225 Langen, Germany (previous 
+address). Other information: (a) Associated with the Islamic Jihad Union (IJU), also known as the Islamic Jihad Group since a t least the beginning of 2006. 
+Associated with Fritz Martin Gelowicz and Daniel Martin Schneider; (b) In detention in Germany as of June 2010. Date of designation referred to in Article 2a(4)(b): 
+27.10.2008.  
+Haji Muhammad Ashraf (alias Haji M. Ashraf). Date of birth: 1.3.1965. Nationality: Pakistani. Date of designation referred to i n Article 2a (4)(b): 10.12.2008. 
+Other information: Father's name is Noor Muhammad.  
+Mahmoud Mohammad Ahmed Bahaziq (alias (a) Bahaziq Mahmoud, (b) Abu Abd al-Aziz, (c) Abu Abdul Aziz, (d) Shaykh Sahib). Date of birth: (a) 17.8.1943, (b) 
+1943, (c) 1944. Place of birth: India. Nationality: Saudi Arabian. National identification No: 4 -6032-0048-1 (Saudi Arabia). Date of designation referred to in Article 
+2a(4)(b): 10.12.2008.  
+Zaki-ur-Rehman Lakhvi (alias (a) Zakir Rehman Lakvi, (b) Zaki Ur-Rehman Lakvi, (c) Kaki Ur-Rehman, (d) Zakir Rehman, (e) Abu Waheed Irshad Ahmad 
+Arshad, (f) Chachajee). Address: (a) Barahkoh, P.O. DO, Tehsil and District Islamabad, Pakistan (location as at May 2008), (b ) Chak No. 18/IL, Rinala Khurd, 
+Tehsil Rinala Khurd, District Okara, Pakistan (previous location). Date of birth: 30.12.1960. Place of birth: Okara, Pakistan. Nationality: Pakistani. National 
+identification No: 61101-9618232-1 (Pakistan). Date of designation referred to in Article 2a(4)(b): 10.12.2008.  
+Hafiz Muhammad Saeed (alias (a) Hafiz Muhammad, (b) Hafiz Saeed, (c) Hafiz Mohammad Sahib, (d) Hafez Mohammad Saeed, (e) Hafiz Mohammad Sayeed, (f) 
+Hafiz Mohammad Sayid, (g) Tata Mohammad Syeed, (h) Mohammad Sayed, (i) Hafiz Ji (k) Muhammad Saeed). Address: House No 116E, Mohalla Johar, Lahore, 
+Tehsil, Lahore City, Lahore District, Pakistan (location as at May 2008). Date of birth: 5.6.1950. Place of birth: Sargodha, Punjab, Pakistan. Nationality: Pakistani. 
+National identification No: 3520025509842-7 (Pakistan). Date of designation referred to in Article 2a (4) (b): 10.12.2008.  
+Abdul Haq (alias (a) Maimaitiming Maimaiti, (b) Abdul Heq, (c) Abuduhake, (d) Abdulheq Jundullah, (e) 'Abd Al - Haq, (f) Memetiming Memeti, (g) Memetiming 
+Aximu, (h) Memetiming Qekeman, (i) Maiumaitimin Maimaiti, (j) Abdul Saimaiti, (k) Muhammad Ahmed Khaliq, (l) Maimaiti Iman, (m) Muhelisi, (n) Qerman, (o) 
+Saifuding). Date of birth: 10.10.1971. Place of birth: Chele County, Khuttan Area, Xinjiang Uighur Autonomous Region, China. Nationality: Chinese. National 
+identification No: 653225197110100533 (Chinese identity card). Other information: (a) Located in Pakistan as at April 2009; ( b) Reportedly deceased in Pakistan in 
+February 2010. Date of designation referred to in Article 2a (4) (b): 15.4.2009.  
+Atilla Selek (alias Muaz). Address: Kauteräckerweg 5, 89077 Ulm, Germany. Date of birth: 28.2.1985. Place of birth: Ulm, Germany. Nationality: Ge rman. Passport 
+No: 7020142921 (German passport issued in Ulm, Germany, valid until 3.12.2011). National identificat ion No: 702092811 (German national identity card 
+(Bundespersonalausweis), issued in Ulm, Germany, expired on 6.4.2010). Other information: (a) Member of the Islamic Jihad Uni on (IJU), also known as the Islamic 
+Jihad Group; (b) In detention in Germany as of June 2010. Date of designation referred to in Article 2a (4) (b): 18.6.2009.  
+Arif Qasmani (alias (a) Muhammad Arif Qasmani, (b) Muhammad 'Arif Qasmani, (c) Mohammad Arif Qasmani, (d) Arif Umer, (e) Qasmani Baba, (f) Memon 
+Baba, (g) Baba Ji). Address: House Number 136, KDA Scheme No. 1, Tipu Sultan Road, Karachi, Pakistan. Date of birth: Approxim ately 1944. Place of birth: 
+Pakistan. Nationality: Pakistani. Other information: In de tention as of June 2009. Date of designation referred to in Article 2a(4)(b): 29.6.2009.  
+Mohammed Yahya Mujahid (alias Mohammad Yahya Aziz). Date of birth: 12 March 1961. Place of birth: Lahore, Punjab Province, Pakistan. Nationality: 
+Pakistani. National identification No: 35404-1577309-9 (Pakistani national identification number). Other information: In detention as of June 2009. Date of 
+designation referred to in Article 2a(4)(b): 29.6.2009.  
+Fazeel-A-Tul Shaykh Abu Mohammed Ameen Al-Peshawari (alias (a) Shaykh Aminullah, (b) Sheik Aminullah, (c) Abu Mohammad Aminullah Peshawari, (d) 
+Abu Mohammad Amin Bishawri, (e) Abu Mohammad Shaykh Aminullah Al- Bishauri, (f) Shaykh Abu Mohammed Ameen al-Peshawari, (g) Shaykh Aminullah 
+Al-Peshawari). Address: Ganj District, Peshawar, Pakistan. Date of birth: (a) Approximately 1967, (b) Approximately 1961, (c) Approximately 1973. Place of birt h: 
+Konar province, Afghanistan. Other information: In detention as of June 2009. Date of designation referred to in Article 2a(4 )(b): 29.6.2009.  
+Omar Mahmoud Uthman (alias (a) Al-Samman Uthman, (b) Umar Uthman, (c) Omar Mohammed Othman, (d) Abu Qatada Al -Filistini, (e) Abu Umr Takfiri, (f) 
+Abu Omar Abu Umar, (g) Abu Umar Umar (e) Abu Ismail). Date of birth: (a) 30.12.1960, (b) 13.12. 1960. Place of Birth: Bethlehem, West Bank, Palestinian 
+Territories. Nationality: Jordanian. Address: United Kingdom (since 1993). Other information: Detained in the United Kingdom between October 2002 and March 
+2005 and between August 2005 and June 2008. In custody in the United Kingdom since December 2008 (as at March 2009). Date of designation referred to in 
+Article 2a(4)(b): 17.10.2001.  
+Ali Ghaleb Himmat. Address: (a) Via Posero 2, CH-6911 Campione D’Italia, Italy (b) other location in Italy, (c) Syria . Date of birth: 16.6.1938. Place of birth: 
+Damascus, Syria. Nationality: Italian since 1990.  
+Mustapha Nasri Ben Abdul Kader Ait El Hadi. Date of birth: 5.3.1962. Place of birth: Tunis, Tunisia. Nationality: (a) Algerian, (b) German. Other information: (a ) 
+son of Abdelkader and Amina Aissaoui. (b) residing in Bonn, Germany, as of February 1999.  
+Said Ali Al-Shihri (alias (a) Sa’id Ali Jabir al-Kathim al-Shihri, (b) Said Ali Al Shahri, (c) Said Ali Jaber Al Khasaam Al Shahri, (d) Said Ali Jaber Al Khassam, (e) 
+Abu-Sayyaf, (f) Abu-Sufyan al-Azidi, (g) Abu-Sayyaf al-Shihri, (h) Abu Sufian Kadhdhaab Matrook (i) Salah, (j) Salah Abu Sufyan, (k) Salah al-Din, (l) Abu 
+
+   
+19 
+ 
+Osama, (m) Abu Sulaiman, (n) Nur al-Din Afghani Azibk, (o) Alahhaddm, (p) Akhdam, (q) Abu Sufian Al Azadi, (r) Abu Asmaa). Date of birth: 12.9.1973. Place of 
+birth: Riyadh, Saudi Arabia. Nationality: Saudi Arabian. Passport No: C102432 (Saudi Arabian passport issued on 22.4.2000; ex pired on 26.2.2005. Issue date in 
+Hijri Calendar 17.1.1421; expiry date in Hijri Calendar 17.1.1426). National identification No: 1008168450 (Saudi Arabia). Other information: Was in custody of t he 
+United States of America between 2001 and 2007. Located in Yemen as at January 2010. Date of designation referred to in Artic le 2a(4)(b): 19.1.2010.  
+Nasir 'Abd-Al-Karim 'Abdullah Al-Wahishi (alias (a) Nasir al-Wahishi, (b) Abu Basir Nasir al-Wahishi, (c) Naser Abdel Karim al-Wahishi, (d) Nasir Abd al-Karim 
+al-Wuhayshi, (e) Abu Basir Nasir Al-Wuhayshi, (f) Nasser Abdul-karim Abdullah al-Wouhichi, (g) Abu Baseer al-Wehaishi, (h) Abu Basir Nasser al-Wuhishi, (i) 
+Abdul Kareem Abdullah Al-Woohaishi, (j) Nasser Abdelkarim Saleh Al Wahichi, (k) Abu Basir, (l) Abu Bashir). Date of birth: (a) 1.10.1976, (b) 8.10.139 6 (Hijri 
+Calendar). Place of birth: Yemen. Nationality: Yemeni. Passport No: 40483 (Yemeni passport number issued on 5.1.1997). Other information: Was in prison in 
+Yemen between 2003 and 2006. Date of designation referred to in Article 2a(4)(b): 19.1.2010.  
+Akram Turki Hishan Al-Mazidih (alias (a) Akram Turki Al-Hishan, (b) Abu Jarrah, (c) Abu Akram). Date of birth: (a) 1974, (b) 1975 (c) 1979. Address: Zabadani, 
+Syrian Arab Republic. Date of designation referred to in Article 2a (4) (b): 11.3.2010.  
+Ghazy Fezza Hishan Al-Mazidih (alias (a) Ghazy Fezzaa Hishan, (b) Mushari Abd Aziz Saleh Shlash, (c) Abu Faysal, (d) Abu Ghazzy). Date of birth: (a) 1974, ( b) 
+1975. Address: Zabadani, Syrian Arab Republic. Date of designation referred to in Article 2a (4) (b): 11.3.2010.  
+Muthanna Harith Al-Dari (alias (a) Dr. Muthanna Al Dari, (b) Muthana Harith Al Dari, (c) Muthanna Harith Sulayman Al-Dari, (d) Muthanna Harith Sulayman Al-
+Dhari, (e) Muthanna Hareth Al-Dhari, (f) Muthana Haris Al-Dhari, (g) Doctor Muthanna Harith Sulayman Al Dari Al-Zawba’, (h) Muthanna Harith Sulayman Al-
+Dari Al-Zobai, (i) Muthanna Harith Sulayman Al-Dari al-Zawba’i, (j) Muthanna Hareth al-Dari, (k) Muthana Haris al-Dari, (l) Doctor Muthanna al-Dari, (m) Dr. 
+Muthanna Harith al-Dari al-Zowbai). Title: Doctor. Address: (a) Amman, Jordan, (b) Khan Dari, Iraq (previous address), (c) Asas Village, Abu Ghurayb, Ir aq 
+(previous address), (d) Egypt (previous address). Date of birth: 16.6.1969. Place of birth: Iraq. Nationality: Iraqi. Date of designation referred to in Article 2a (4) (b): 
+25.3.2010.  
+Mohamed Belkalem (alias (a) Abdelali Abou Dher, (b) El Harrachi). Date of birth: 19.12.1969. Place of birth: Hussein Dey, Algiers, Algeria. Nationali ty: Algerian. 
+Other information: (a) Believed to be in Mali, (b) Father’s name is Ali Belkalem, mother’s name is Fatma Saadoudi; (c ) Member of The Organization of Al-Qaida in 
+the Islamic Maghreb. Date of designation referred to in Article 2a (4) (b): 22.4.2010.  
+Tayeb Nail (alias (a) Djaafar Abou Mohamed, (b) Abou Mouhadjir, (c) Mohamed Ould Ahmed Ould Ali). Date of birth: (a) Approxi mately 1972, (b) 1976 
+(Mohamed Ould Ahmed Ould Ali). Place of birth: Faidh El Batma, Djelfa, Algeria. Nationality: Algerian. Other information: (a)  Believed to be in Mali, (b) Father’s 
+name was Benazouz Nail, mother’s name is Belkheiri Oum El Kheir; (c) Me mber of The Organization of Al-Qaida in the Islamic Maghreb. Date of designation 
+referred to in Article 2a (4) (b): 22.4.2010.  
+Qasim Yahya Mahdi al-Rimi (alias (a) Qasim Al-Rimi, (b) Qasim al-Raymi, (c) Qassim al-Raymi, (d) Qasim al-Rami, (e) Qasim Yahya Mahdi ’Abd al-Rimi, (f) 
+Abu Hurayah al-Sana’ai, (g) Abu ’Ammar). Address: Yemen. Date of birth: 5.6.1978. Place of birth: Sanaa, Yemen. Nationality: Yemeni. Passpor t No: 00344994 
+(Yemeni passport issued on 3 July 1999). Date of designation referred to in A rticle 2a(4)(b): 11.5.2010.  
+Anwar Nasser Abdulla Al-Aulaqi (alias (a) Anwar al-Aulaqi, (b) Anwar al-Awlaki, (c) Anwar al-Awlaqi, (d) Anwar Nasser Aulaqi, (e) Anwar Nasser Abdullah 
+Aulaqi, (f) Anwar Nasser Abdulla Aulaqi). Date of birth: (a) 21.4.1971, (b)  22.4.1971. Place of birth: Las Cruces, New Mexico, United States of America. 
+Nationality: (a) United States of America, (b) Yemeni. Other information: Confirmed to have died on 30 September 2011 in Yeme n. Date of designation referred to 
+in Article 2a (4) (b): 20.7.2010.  
+Mohammad Ilyas Kashmiri (alias (a) Muhammad Ilyas Kashmiri, (b) Elias al-Kashmiri, (c) Ilyas Naib Amir). Title: Mufti. Address: Thathi Village, Samahni, 
+Bhimber District, Pakistan-administered Kashmir. Date of birth: (a) 2.1.1964, (b) 10.2 .1964. Place of birth: Bhimber, Samahani Valley, Pakistan -administered 
+Kashmir. Other information: (a) Former title: Maulana. (b) Reportedly deceased in Pakistan on 11 June 2011. Date of designati on referred to in Article 2a(4)(b): 
+6.8.2010.  
+Muhammad Abdallah Hasan Abu-Al-Khayr (alias (a) Mohammed Abdullah Hassan Abdul-Khair, (b) Muhammad Abdallah Hasan Abu-al-Khayr, (c) Muhammad 
+Bin-‘Abdullah Bin-Hamd’Abu-al-Khayr, (d) Abdallah al-Halabi, (e) ‘Abdallah al-Halabi al-Madani’, (f) Abdallah al-Makki, (g) Abdallah el-Halabi, (h) Abdullah 
+al-Halabi, (i) Abu ‘Abdallah al-Halabi’, (j) Abu Abdallah al-Madani, (k) Muhannad al-Jaddawi). Address: Yemen. Date of birth: (a) 19.6.1975, (b) 18.6.1975. Place 
+of birth: Madinah al-Munawwarah, Saudi Arabia. Nationality: Saudi Arabian. National Identification No: 1006010555. Passport No: A741097 (Saudi Arabian 
+passport issued on 14 November 1995 and expired on 19 September 2000). Other information: Appears on a 2009 list of 85 person s wanted by the government of 
+Saudi Arabia. Date of designation referred to in Article 2a(4)(b): 24.8.2010.  
+Hakimullah Mehsud (alias (a) Hakeemullah Mehsud, (b) Zulfiqar). Date of birth: Approximately 1979. Place of birth: Pakistan. Nationality: Pakistani. O ther 
+information: (a) Reportedly born in South Waziristan, Pakistan; (b) Believed to be residing in Pakistan; (c) Leader of Tehrik -e Taliban Pakistan (TTP), an 
+organization based in the tribal areas along the Afghanistan -Pakistan border. Date of designation referred to in Article 2a(4)(b): 21.10.2 010.  
+Wali Ur Rehman. Date of birth: Approximately 1970. Place of birth: Pakistan. Nationality: Pakistani. Other information: (a) Reportedly born i n South Waziristan, 
+Pakistan; (b) Believed to be residing in Pakistan; (c) Emir of Tehrik -e Taliban Pakistan (TTP) for South Waziristan Agency, Federally Administered Tribal Areas, 
+Pakistan. Date of designation referred to in Article 2a(4)(b): 21.10.2010.  
+Fahd Mohammed Ahmed Al-Quso (alias (a) Fahd al-Quso, (b) Fahd Mohammed Ahmen Al-Quso, (c) Abu Huthaifah, (d) Abu Huthaifah al-Yemeni, (e) Abu 
+Huthaifah al-Adani, (f) Abu al-Bara, (g) Abu Huthayfah al- Adani, (h) Fahd Mohammed Ahmed al-Awlaqi, (i) Huthaifah al-Yemeni (j) Abu Huthaifah al-Abu al-
+Bara, (k) Fahd Mohammed Ahmad al-Kuss). Address: Yemen. Date of birth: 12.11.1974. Place o f birth: Aden, Yemen. Nationality: Yemeni. Other information: 
+Reportedly deceased on 6 May 2012 in Yemen. Date of designation referred to in Article 2a(4)(b): 7.12.2010.  
+Said Jan ‘Abd Al-Salam (alias (a) Sa’id Jan ‘Abd-al-Salam, (b) Dilawar Khan Zain Khan, (c) Qazi ‘Abdallah, (d) Qazi Abdullah, (e) Ibrahim Walid, (f) Qasi Sa’id 
+Jan, (g) Said Jhan, (h) Farhan Khan, (i) Aziz Cairo, (j) Nangiali). Date of birth: (a) 5.2.1981, (b) 1.1.1972. Nationality: A fghan. Passport No: (a) OR801168 (Afghan 
+passport under the name of Said Jan ‘Abd al-Salam issued on 28.2.2006, expires on 27.2.2011), (b) 4117921 (Pakistani passport under the name of Dilawar Khan 
+Zain Khan issued on 9.9.2008, expires on 9.9.2013). National identification No: 281020505755 (Kuwaiti Civil Identi fication number under the name Said Jan ‘Abd 
+al-Salam). Other information: In approximately 2005, ran a ‘basic training’ camp for Al -Qaida in Pakistan. Date of designation referred to in Article 2a(4)(b): 
+9.2.2011.  
+Doku Khamatovich Umarov (alias Умаров Доку Хаматович). Date of birth: 12.5.1964. Place of birth: Kharsenoy Village, Shatoyskiy (Sovetskiy) District, 
+Chechenskaya Respublika, Russian Federation Nationality: (a) Russian, (b) USSR (until 1991). Other information: (a) Resides i n the Russian Federation as at 
+November 2010; (b) International arrest warrant issued in the year 2000. Date of designation referred to in Article 2a(4)(b):  10.3.2011.  
+Ibrahim Hassan Tali Al-Asiri (alias (a) Ibrahim Hassan Tali Asiri, (b) Ibrahim Hasan Talea Aseeri, (c) Ibrahi m Hassan al-Asiri, (d) Ibrahim Hasan Tali Asiri, (e) 
+Ibrahim Hassan Tali Assiri, (f) Ibrahim Hasan Tali’A ’Asiri, (g) Ibrahim Hasan Tali al -’Asiri, (h) Ibrahim al-’Asiri, (i) Ibrahim Hassan Al Asiri, (j) Abu Saleh, (k) 
+Abosslah, (l) Abu-Salaah). Address: Yemen. Date of birth: (a) 19.4.1982, (b) 18.4.1982, (c) 24.6.1402 (Hijri Calendar). Place of birth: Riyadh, Saudi Arabia. 
+Nationality: Saudi Arabian. Passport No: F654645 (Saudi Arabian passport number, issued on 30.4.2005, expired on 7.3.2010, is sue date in Hijri Calendar 
+24/06/1426, expiry date in Hijri Calendar 21/03/1431). National identification No: 1028745097 (Saudi Arabian civil identifica tion number). Other information: (a) 
+Operative and principal bomb maker of Al-Qaida in the Arabian Peninsula; (b) Believed to be hiding in Yemen as at March 2011; (c) Wanted by Saudi Arabia; (d) 
+INTERPOL Orange Notice (file #2009/52/OS/CCC, #81) has been issued for him; (e) Associated with Nasir ’abd -al-Karim ’Abdullah Al-Wahishi, Said Ali al-
+Shihri, Qasim Yahya Mahdi al-Rimi and Anwar Nasser Abdulla Al-Aulaqi. Date of designation referred to in Article 2a(4)(b): 24.3.2011.  
+Othman Ahmed Othman Al-Ghamdi (alias (a) Othman al-Ghamdi, (b) Uthman al-Ghamdi, (c) Uthman al-Ghamidi, (d) Othman bin Ahmed bin Othman Alghamdi, 
+(e) Othman Ahmed Othman Al Omairah, (f) Uthman Ahmad Uthman al -Ghamdi, (g) Othman Ahmed Othman al-Omirah, (h) Al Umairah al-Ghamdi, (i) Othman Bin 
+Ahmed Bin Othman). Address: Yemen. Date of birth: (a) 27.5.1979, (b) 1973 (Othman Ahmed Othman Al Omairah). P lace of birth: (a) Saudi Arabia, (b) Yemen 
+(Othman Ahmed Othman Al Omairah). Nationality: (a) Saudi Arabian, (b) Yemeni (Othman Ahmed Othman Al Omairah). National ident ification No.: 1089516791 
+(Saudi Arabian national identity card). Other information: (a)  Father’s name is Ahmed Othman Al Omirah, (b) Operational commander of Al -Qaida in the Arabian 
+Peninsula (AQAP). Has been involved in raising funds and stockpiling arms for AQAP operations and activities in Yemen, (c) Kn own associate of Qasim Yahya 
+Mahdi al-Rimi and Fahd Mohammed Ahmed al-Quso, (d) INTERPOL Orange Notice (file number 2009/52/OS/CCC, #14). INTERPOL Red Notice (Control 
+Number A-596/3-2009, File Number 2009/3731), (e) Date of designation referred to in Article 2a(4)(b): 16.6.2011.  
+Abdul Rahim Ba’aysir (alias (a) Abdul Rahim Bashir, (b) ’Abd Al-Rahim Ba’asyir, (c) ’Abd Al-Rahim Bashir, (d) Abdurrahim Ba’asyir, (e) Abdurrahim Bashir, (f) 
+Abdul Rachim Ba’asyir, (g) Abdul Rachim Bashir, (h) Abdul Rochim Ba’asyir, (i) Abdul Rochim Bashir, (j) Abdur ochim Ba’asyir, (k) Abdurochim Bashir, (l) 
+Abdurrochim Ba’asyir, (m) Abdurrochim Bashir, (n) Abdurrahman Ba’asyir, (o) Abdurrahman Bashir). Address: Indonesia. Date of birth: (a) 16.11.1977, (b) 
+16.11.1974. Place of birth: (a) Solo, Indonesia; (b) Sukoharjo, Central Java, Indonesia. Nationality: Indonesian. Other information: (a) Senior Jemaah Islamiyah 
+leader; (b) Father’s name is Abu Bakar Ba’asyir. Date of designation referred to in Article 2a(4)(b): 19.7.2011.  
+
+    
+20 
+ 
+Umar Patek (alias (a) Omar Patek, (b) Mike Arsalan, (c) Hisyam Bin Zein, (d) Anis Alawi Jafar, (e) Pa’tek, (f) Pak Taek, (g) Umar Kecil, (h) Al Abu Syekh Al 
+Zacky, (i) Umangis Mike. Address: Indonesia. Date of birth: 20.7.1970. Place of birth: Central Java, Indonesia. Nationality: Indonesian. Other information: Senior 
+member of Jemaah Islamiyah. Date of designation referred to in Article 2a(4)(b): 19.7.2011.  
+Muhammad Jibril Abdul Rahmam (alias (a) Mohammad Jibril Abdurrahman, (b) Muhammad Jibriel Abdul Rahman, (c) Mohammad Jibriel Abdurrahman, (d)  
+Muhamad Ricky Ardhan, (e) Muhammad Ricky Ardhan bin Muhammad Iqbal, (f) Muhammad Ricky Ardhan bin Abu Jibril, (g) Muhammad Yu nus, (h) Heris Syah). 
+Address: (a) Jalan M. Saidi RT 010 RW 001 Pesanggrahan, South Petukangan, South Jakarta, Indonesia; (b) Jala n Nakula of Witana Harja Complex Block C, 
+Pamulang, Banten, Indonesia. Date of birth: (a) 28.5.1984, (b) 3.12.1979, (c) 3.3.1979, (d) 8.8.1980. Place of birth: East Lo mbok, West Nusa Tenggara, Indonesia. 
+Nationality: Indonesian. Passport No: S335026 (false Indonesian passport). National Identification No: (a) 3219222002.2181558 (Indonesian national identity card), 
+(b) 2181558 (Identification number). Other information: (a) Senior member of Jemaah Islamiyah directly involved in obtaining funding for terrorist attacks; (b) 
+Father’s name is Mohamad Iqbal Abdurrahman. Date of designation referred to in Article 2a(4)(b): 12.8.2011.  
+Mati ur-Rehman Ali Muhammad (alias (a) Mati-ur Rehman, (b) Mati ur Rehman, (c) Matiur Rahman, (d) Matiur Rehman, (e) Matti al -Rehman, (f) Abdul Samad, 
+(g) Samad Sial, (h) Abdul Samad Sial, (i) Ustad Talha, (j) Qari Mushtaq, (k) Tariq, (l) Hussain). Date of birth: Approximatel y 1977. Place of birth: Chak number 
+36/DNB, Rajkan, Madina Colony, Bahawalpur District, Punjab Province, Pakista n. Nationality: Pakistani. Date of designation referred to in Article 2a(4)(b): 
+22.8.2011.  
+Hassan Muhammad Abu Bakr Qayed (alias (a) Hasan Muhammad Abu Bakr Qa'id, (b) Al-Husain Muhammad Abu Bakr Qayid, (c) Muhammad Hassan Qayed, (d) 
+Mohammad Hassan Abu Bakar, (e) Hasan Qa'id, (f) Muhammad Hasan al-Libi, (g) Abu Yahya al-Libi, (h) Abu Yahya, (i) Sheikh Yahya, (j) Abu Yahya Yunis al 
+Sahrawi, (k) Abu Yunus Rashid, (l) al-Rashid, (m) Abu al-Widdan, (n) Younes Al-Sahrawi, (o) Younes Al-Sahraoui). Address: Wadi 'Ataba, Libya (previous 
+location in 2004). Date of birth: (a) 1963, (b) 1969. Place of birth: Marzaq, Libyan Arab Jamahiriya. Nationality: Libyan. Pa ssport No: 681819/88 (Libyan passport). 
+National identification No: 5617/87 (Libyan national identificatio n). Other information: (a) Senior Al-Qaida leader who, as of late 2010, was responsible for the 
+supervision of other senior Al-Qaida officials; (b) As of 2010, Al-Qaida commander in Pakistan and provider of financial assistance to Al -Qaida fighters in 
+Afghanistan, (c) Has also been a top Al-Qaida strategist and field commander in Afghanistan, and instructor at Al -Qaida training camp; (d) Mother’s name is Al-
+Zahra Amr Al-Khouri (a.k.a. al Zahra’ ‘Umar). Date of designation referred to in Article 2a(4)(b): 15 .9.2011.  
+Abd Al-Rahman Ould Muhammad Al- Husayn Ould Muhammad Salim (alias (a) Abdarrahmane ould Mohamed el Houcein ould Mohamed Salem, (b) Yunis al -
+Mauritani, (c) Younis al-Mauritani, (d) Sheikh Yunis al-Mauritani, (e) Shaykh Yunis the Mauritanian, (f) Salih the Mauritanian, (g) Mohamed Salem, (h) Youssef 
+Ould Abdel Jelil, (i) El Hadj Ould Abdel Ghader, (j) Abdel Khader, (k) Abou Souleimane, (l) Chingheity). Date of birth: Appro ximately 1981. Place of birth: Saudi 
+Arabia. Nationality: Mauritanian. Other information: (a) Pakistan-based senior Al-Qaida leader also associated with The Organization of Al -Qaida in the Islamic 
+Maghreb; (b) Wanted by Mauritanian authorities. Date of designation referred to in Article 2a(4)(b): 15.9.2011.  
+Ibrahim Awwad Ibrahim Ali Al-Badri Al-Samarrai (alias (a) Dr. Ibrahim ‘Awwad Ibrahim’ Ali al-Badri al-Samarrai’, (b) Ibrahim ‘Awad Ibrahim al-Badri al-
+Samarrai, (c) Ibrahim ‘Awad Ibrahim al-Samarra’i, (d) Dr. Ibrahim Awwad Ibrahim al-Samarra’i, (e) Abu Du’a, (f) Abu Duaa, (g) Dr.  Ibrahim, (h) Abu Bakr al-
+Baghdadi al-Husayni al-Quraishi, (i) Abu Bakr al-Baghdadi. Title: Dr. Address: Iraq. Date of birth: 1971. Place of birth: (a) Samarra, Iraq, (b) Iraq. Nationality: Iraqi. 
+Other information: (a) Leader of Al-Qaida in Iraq; (b) Currently based in Iraq; (c) Prominently known by nom de guerre (Abu Du’a, Abu Duaa’). Date of designation 
+referred to in Article 2a(4)(b): 5.10.2011.  
+Monir Chouka (alias Abu Adam). Date of birth: 30.7.1981. Place of birth: Bonn, Germany. Nationality: (a) Ger man, (b) Moroccan. Passport No: 5208323009 
+(German passport issued in Stadt Bonn, Germany on 2.2.2007, expires on 1.2.2012). National Identification No: 5209530116 (Ger man national identity card issued 
+in Stadt Bonn, Germany on 21.6.2006, expired on 20.6.2 011). Other information: (a) Previous address: Ungartenstraße 6, Bonn, 53229, Germany; (b) Associated 
+with Islamic Movement of Uzbekistan; (c) Brother of Yassin Chouka. Date of designation referred to in Article 2a(4)(b): 25.1. 2012.  
+Yassin Chouka (alias Abu Ibraheem). Date of birth: 11.12.1984. Place of birth: Bonn, Germany. Nationality: (a) German, (b) Moroccan. Passport No: 5204893014 
+(German passport number issued in Stadt Bonn, Germany on 5.10.2000, expired on 5.10.2005). National Identification No: 5 209445304 (German national identity 
+card issued in Stadt Bonn, Germany on 5.9.2005, expired on 4.9.2010). Other information: (a) Previous address: Karl -Barth- Straße 14, Bonn, 53129, Germany; (b) 
+Associated with Islamic Movement of Uzbekistan; (c) Brother of Monir Chouka. Date of designation referred to in Article 2a(4)(b): 25.1.2012.  
+Mevlüt Kar (alias (a) Mevluet Kar, (b) Abu Obaidah, (c) Obeidah Al Turki, (d) Al -Turki, (e) Al Turki Kyosev, (f) Yanal Yusov, (g) Abu Udejf el -Turki, (h) Abu 
+Obejd el-Turki, (i) Abdurrahman Almanci). Date of birth: 25.12.1978. Place of birth: Ludwigshafen, Germany. Nationality: Turkish. Passport No : TR-M842033 
+Turkish passport issued on 2 May 2002 in Mainz, Germany by the Turkish Consulate General, expired on 24 Jul. 2007). Ot her information: (a) Previous address (as 
+at August 2009): Güngören Merkez Mahallesi Toros Sokak 6/5, Istanbul, Turkey; (b) Associated with Islamic Jihad Group. Date o f designation referred to in Article 
+2a(4)(b): 25.1.2012.  
+Fazal Rahim (alias (a) Fazel Rahim, (b) Fazil Rahim, (c) Fazil Rahman). Date of birth: (a) 5.1.1974 (b) 1977 (c) 1975 (d) 24.1.1973. Place of birth: Kabul,  
+Afghanistan. Nationality: Afghan. Passport No.: Afghan passport number R512768. Address: (a) Afghanistan/Pakistan border regi on (previous address), (b) A2, City 
+Computer Plaza, Shar-e-Now, Kabul, Afghanistan (previous address), (c) Microrayan 3rd, Apt. 45, block 21, Kabul, Afghanistan (previous address). Dat e of 
+designation referred to in Article 2a(4)(b): 5.3.2012.  
+Mochammad Achwan (alias (a) Muhammad Achwan, (b) Muhammad Akhwan, (c) Mochtar Achwan, (d) Mochtar Akhwan, (e) Mochtar Akwan). Address: Jalan Ir. 
+H. Juanda 8/10, RT/RW 002/001, Jodipan, Blimbing, Malang, Indonesia. Date of birth: (a) 4.5.1948 (b) 4.5.1946. Place of birth : Tulungagung, Indonesia. 
+Nationality: Indonesian. National Identification No.: 3573010405480001 (Indonesian Identity Card under name Mochammad Achwan) . Date of designation referred 
+to in Article 2a(4)(b): 12.3.2012.  
+Abdul Rosyid Ridho Ba'asyir (alias (a) Abdul Rosyid Ridho Bashir, (b) Rashid Rida Ba'aysir, (c) Rashid Rida Bashir). Address: Podok Pesantren AL Wayain 
+Ngrandu, Sumber Agung Magetan, East Java, Indonesia. Date of birth: 31.1.1974. Place of birth: Sukoharjo, Indonesia. National ity: Indonesian. National 
+Identification No.: 1127083101740003 (Indonesian Identity Card under name Abdul Rosyid Ridho Ba'asyir). Date of designation r eferred to in Article 2a(4)(b): 
+12.3.2012.  
+Mustafa Hajji Muhammad Khan (alias (a) Hassan Ghul, (b) Hassan Gul, (c) Hasan Gul, (d) Khalid Mahmud, (e) Ahmad Shahji, (f) Mustafa Muhammad, (g) Abu 
+Gharib al-Madani, (h) Abu-Shaima, (i) Abu- Shayma). Date of birth: (a) between August 1977 and September 1977, (b) 1976. Place of birth: (a) Al -Madinah, Saudi 
+Arabia, (b) Sangrar, Sindh Province, Pakistan. Nationality: (a) Pakistani, (b) Saudi Arabian. Date of designation referred to in Article 2a(4)(b): 14.3. 2012.  
+Hafiz Abdul Salam Bhuttavi (alias (a) Hafiz Abdul Salam Bhattvi, (b) Hafiz Abdusalam Budvi, (c) Hafiz Abdussalaam Bhutvi, (d ) Abdul Salam Budvi, (e) Abdul 
+Salam Bhattwi, (f) Abdul Salam Bhutvi, (g) Mullah Abdul Salaam Bhattvi, (h) Molvi Abdursalam Bhattvi). Title: (a) Maulavi, (b ) Mullah. Date of birth: 1940. Place 
+of birth: Gujranwala, Punjab Province, Pakistan. Nationality: P akistani. Date of designation referred to in Article 2a(4)(b): 14.3.2012.  
+Zafar Iqbal (alias (a) Zaffer Iqbal, (b) Malik Zafar Iqbal Shehbaz, (c) Malik Zafar Iqbal Shahbaz, (d) Malik Zafar Iqbal, (e) Zafar Iqbal Chaudh ry, (f) Muhammad 
+Zafar Iqbal). Date of birth: 4.10.1953. Place of birth: Masjid al -Qadesia, 4 Lake Road, Lahore, Pakistan. National ity: Pakistani. Passport No.: DG5149481 (passport 
+issued on 22.8.2006, expired on 21.8.2011, passport booklet number A2815665). National identification No.: (a) 35202 - 4135948-7 b) 29553654234. Other 
+information: other title - Professor. Date of designation referred to in Article 2a(4)(b): 14.3.2012.  
+Abdur Rehman (alias (a) Abdul Rehman, (b) Abd Ur-Rehman, (c) Abdur Rahman, (d) Abdul Rehman Sindhi, (e) Abdul Rehman al -Sindhi, (f) Abdur Rahman al-
+Sindhi, (g) Abdur Rehman Sindhi, (h) Abdurahman Sindhi, (i) A bdullah Sindhi, (j) Abdur Rehman Muhammad Yamin. Address: Karachi, Pakistan. Date of birth: 
+3.10.1965. Place of birth: Mirpur Khas, Pakistan. Nationality: Pakistani. Passport No.: CV9157521 (Pakistani passport issued on 8.9.2008, expires on 7.9.2013). 
+National identification No.: 44103-5251752-5. Date of designation referred to in Article 2a(4)(b): 14.3.2012.  
+Son Hadi Bin Muhadjir (alias (a) Son Hadi bin Muhadjr, (b) Son bn Hadi Muhadjir, (c) Son Hadi bin Mujahir). Address: Jalan Raya, Gongdanglegi, RT/RW 1/13 
+Cangkring Malang, Beji, Pasuran 67154, East Java, Indonesia. Date of birth: 12.5.1971. Place of birth: Pasuran, East Java, In donesia. Nationality: Indonesian. 
+Passport No: R057803 (Indonesian passport under name Son bn Hadi Muhadjir). National identif ication No.: 3514131205710004 (Indonesian identity card under 
+name Son Hadi). Date of designation referred to in Article 2a (4) (b): 13.4.2012.  
+Ayyub Bashir (alias (a) Alhaj Qari Ayub Bashar, (b) Qari Muhammad Ayub). Title: (a) Qari, (b) Alhaj. Date of bi rth: (a) 1966, (b) 1964, (c) 1969, (d) 1971. 
+Nationality: (a) Uzbek, (b) Afghan. Address: Mir Ali, North Waziristan Agency, Federal Administered Tribal Areas, Pakistan. D ate of designation referred to in 
+Article 2a (4) (b): 18.10.2012.  
+Aamir Ali Chaudhry (alias (a) Aamir Ali Chaudary, (b) Aamir Ali Choudry, (c) Amir Ali Chaudry, (d) Huzaifa). Date of birth: 3.8.1986. Nationality: Paki stani. 
+Passport No.: BN 4196361 (Pakistani passport number issued on 28.10.2008, expiring 27.10.2013. National identificatio n No: 33202-7126636-9 (Pakistani national 
+identity card number). Date of designation referred to in Article 2a (4) (b): 18.10.2012.  
+Djamel Akkacha (alias (a) Yahia Abou el Hoummam, (b) Yahia Abou el Hammam). Date of birth: 9.5.1978. Place of birth: Rouiba, Algiers, Algeria. Nati onality: 
+Algerian. Address: Mali. Other information: Father’s name is Slimane. Mother’s name is Akrouf Khadidja. Date of designatio n referred to in Article 2a (4) (b): 
+5.2.2013.  
+
+   
+21 
+ 
+Abderrahmane Ould El Amar (alias (a) Ahmed el Tilemsi, (b) Abderrahmane Ould el Amar Ould Sidahmed Loukbeiti, (c) Ahmad Ould Amar). Date of birth: 1977 -
+1982. Place of birth: Tabankort, Mali. Nationality: Malian. Address: (a) Gao, Mali, (b) Tabankort, Mali, (c) In Khalil, Mali, (d) Al Moustarat, Mali. Other 
+information: Father’s name is Leewemere. Date of designation referred to in Article 2a (4) (b): 22.2.2013.  
+Hamada Ould Mohamed El Khairy (alias (a) Hamad el Khairy, (b) Hamada Ould Mohamed Lemine Ould Mohamed el Khairy, (c) Ould Kheirou, (d) Abou 
+QumQum). Date of birth: 1970. Place of birth: Nouakchott, Mauritania. Nationality: (a) Mauritanian, (b) Malian. Passport no.:  A1447120 (Malian passport, expired 
+on 19.10.2011). Address: Gao, Mali. Other information: Mother’s name is Tijal Bint Mohamed Dadda. Date of designation referred t o in Article 2a (4) (b): 
+22.2.2013.  
+Iyad ag Ghali. Date of birth: 1954. Place of birth: Abeibara, Kidal region, Mali. Nationality:  Malian. Date of designation referred to in Article 2a (4) (b): 25.2.2013.  
+ 
+________________ 
+ 
+ 
+ANNEX IA 
+Natural person referred to in Article 2(3a) 
+ 
+Usama Muhammed Awad Bin Laden (alias (a) Usama Bin Muhammed Bin Awad, Osama Bin Laden, (b) Ben Laden Osama, (c) Ben Laden 
+Ossama, (d) Ben Laden Usama, (e) Bin Laden Osama Mohamed Awdh, (f) Bin Laden Usamah Bin Muhammad, (g) Shaykh Usama Bin Ladin, 
+(h) Usamah Bin Muhammad Bin Ladin, (i) Usama bin Laden, (j) Usama bin Ladin, (k) Osama bin Ladin, (l) Osama bin Muhammad bin Awad 
+bin Ladin, (m) Usama bin Muhammad bin Awad bin Ladin, (n) Abu Abdallah Abd Al Hakim, (o) Al Qaqa). Title: (a) Shaykh, (b) Hajj. Date of 
+birth: (a) 30.7.1957 (b) 28.7.1957, (c) 10.3.1957, (d) 1.1.1957, (e) 1956, (f) 1957. Place of birth: (a) Jeddah, Saudi Arabia, (b) Yemen. 
+Nationality: Saudi citizenship withdrawn, Afghan nationality given by the Taliban regime. Other information: Confirmed to have died in 
+Pakistan in May 2011. Date of designation referred to in Article 2a(4)(b): 25.1.2001. 
+ 
+ 
+________________ 
+ 
+ 
+ANNEX II 
+List of competent authorities referred to in Article 5 
+BELGIUM  
+Ministère des finances  
+Trésorerie  
+Avenue des Arts 30  
+B-1040 Bruxelles  
+Fax (32-2) 233 75 18  
+Ministère des affaires économiques  
+Administration des relations économiques  
+Service Licences  
+60, rue Général Léman  
+B-1040 Bruxelles  
+Fax (32-2) 230 83 22  
+Tel. (32-2) 206 58 11  
+ 
+BULGARIA  
+Concerning technical assistance and import-export restrictions:  
+Междуведомствен съвет по въпросите на военнопромишления комплекс и мобилизационната готовност на страната  
+бул. ‘Дондуков’ № 1  
+1594 София  
+тел. (359-2) 987 9145  
+факс (359-2) 988 0379  
+Interdepartmental Council on the Military-Industrial Complex and the Mobilisation Preparedness of the Country  
+1 ‘Dondukov’ Blvd.  
+1594 Sofia  
+Tel.: (359-2) 987 9145  
+Fax: (359-2) 988 0379  
+Concerning freezing of funds:  
+Министерство на финансите  
+ул. ‘Г.С. Раковски’ № 102  
+София 1000  
+Тел: (359-2) 985 91  
+Факс: (359-2) 988 1207  
+Е-mail: feedback@minfin.bg  
+Ministry of Finance  
+102 ‘G.S. Rakovsky’ street  
+Sofia 1000  
+Tel.: (359-2) 985 91  
+Fax: (359-2) 988 1207  
+E-mail: feedback@minfin.bg  
+ 
+CZECH REPUBLIC  
+Ministerstvo financí  
+Finanční analytický útvar  
+P.O. BOX 675  
+Jindřišská 14  
+111 21 Praha 1  
+
+    
+22 
+ 
+Tel.: +420 2 57044501  
+Fax.: +420 2 57044502  
+ 
+DENMARK  
+Erhvervs- og Boligstyrelsen  
+Dahlerups Pakhus  
+Langelinie Alle 17  
+DK-2100 København Ø  
+Tel. (45) 35 46 60 00  
+Fax (45) 35 46 60 01  
+ 
+GERMANY  
+— concerning funds:  
+Deutsche Bundesbank  
+Servicezentrum Finanzsanktionen  
+D-80281 München  
+Tel.: (49-89) 28 89 38 00  
+Fax: (49-89) 35 01 63 38 00  
+— concerning economic resources:  
+— for notifications in accordance with Articles 4(2) and 5:  
+Bundesministerium für Wirtschaft und Arbeit  
+Referat V B 2  
+Scharnhorststraße 34—37  
+D-10115 Berlin  
+Tel.: (49-1888) 6 15-9  
+Fax: (49-1888) 6 15-53 58  
+Email: BUERO-VB2@bmwa.bund.de  
+ 
+— for granting of exemptions in accordance with Article 2a  
+Bundesamt für Wirtschaft und Ausfuhrkontrolle (BAFA)  
+Frankfurter Straße 29—35  
+D-65760 Eschborn  
+Tel.: (49-619) 69 08-0  
+Fax: (49-619) 69 08-8 00  
+ 
+ESTONIA  
+Eesti Välisministeerium  
+Islandi väljak 1  
+15049 Tallinn  
+Tel: +372 6 317 100  
+Fax: +372 6 317 199  
+Freezing of funds:  
+Finantsinspektsioon  
+Sakala 4  
+15030 Tallinn  
+Tel: +372 66 80 500  
+Fax: +372 66 80 501  
+ 
+GREECE  
+Ministry of National Economy  
+General Directorate of Economic Policy  
+5-7 Nikis Street  
+GR-101 80 Athens  
+Tel. (30-10) 333 27 81-2  
+Fax (30-10) 333 28 10, 333 27 93  
+Υπουργείο Εθνικής Οικονομίας  
+Γενική Διεύθυνση Οικονομικής Πολιτικής  
+Νίκης 5-7  
+GR-101 80 Αθήνα  
+Tηλ. (30-10) 333 27 81-2  
+Φάξ.: (00-30-10) 333 28 10/333 27 93  
+ 
+SPAIN  
+Dirección General de Comercio Inversiones  
+Subdirección General de Inversiones Exteriores  
+Ministerio de Economía  
+Paseo de la Castellana, 162  
+E-28046 Madrid  
+Tel. (34) 913 49 39 83  
+Fax (34) 913 49 35 62  
+Dirección General del Tesoro y Política Financiera  
+Subdirección General de Inspección y Control de Movimientos de Capitales  
+Ministerio de Economía  
+Paseo del Prado, 6  
+E-28014 Madrid  
+Tel. (34) 912 09 95 11  
+Fax (34) 912 09 96 56  
+ 
+
+   
+23 
+ 
+FRANCE  
+Ministère de l'économie, des finances et de l'industrie  
+Direction du Trésor  
+Service des affaires européennes et internationales  
+Sous-direction E  
+139, rue du Bercy  
+F-75572 Paris Cedex 12  
+Tel. (33-1) 44 87 17 17  
+Fax (33-1) 53 18 36 15  
+ 
+IRELAND  
+Central Bank of Ireland  
+Financial Markets Department  
+PO Box 559  
+Dame Street  
+Dublin 2  
+Ireland  
+Tel. (353-1) 671 66 66  
+Department of Foreign Affairs  
+Bilateral Economic Relations Division  
+76-78 Harcourt Street  
+Dublin 2  
+Ireland  
+Tel. (353-1) 408 24 92  
+ 
+ITALY  
+Ministero dell'Economia e delle Finanze  
+Comitato di sicurezza finanziaria  
+Via XX Settembre 97  
+I-00187 Roma  
+Email: csf@tesoro.it  
+Tel. (39 06) 4 761 39 21  
+Fax (39 06) 4 761 39 32  
+ 
+CYPRUS  
+Ministry of Foreign Affairs  
+Presidential Palace Avenue  
+1447 Nicosia  
+Υπουργείο Εξωτερικών  
+Λεωφόρος Προεδρικού Μεγάρου  
+1447 Λευκωσία  
+Tel: +357 22 300600  
+Fax: +357 22 661881  
+Unit for Combating Money Laundering  
+1 Apellis Street  
+1403 Nicosia  
+Μονάδα Καταπολέμησης Αδικημάτων Συγκάλυψης (ΜΟΚΑΣ)  
+Οδός Απελλή Αρ.1  
+1403 Λευκωσία  
+Tel: +357 22 889 100  
+Fax: +357 22 665 080  
+E-mail: mokas@cytanet.com.cy  
+ 
+LATVIA  
+Latvijas Republikas Ārlietu Ministrija  
+K.Valdemāra iela 3  
+Rīga LV-1395, Latvija  
+Tel: (+371) 67 016 201  
+Fax: (+371) 67 828 121  
+mfa.cha@mfa.gov.lv  
+Noziedzīgi iegūtu līdzekļu legalizācijas novēršanas dienests  
+Raiņa bulvāris 15  
+Rīga LV-1050, Latvija  
+Tel: (+371) 67 044 430  
+Fax: (+371) 67 324 497  
+kd@kd.gov.lv  
+ 
+LITHUANIA  
+Ministry of Foreign Affairs  
+Security Policy Department  
+J.Tumo-Vaizganto 2  
+LT-01511 Vilnius  
+Tel: (370-5) 236 25 16  
+Fax: (370-5) 231 30 90  
+ 
+LUXEMBOURG  
+Ministère des affaires étrangères, du commerce extérieur, de la coopération, de l'action humanitaire et de la défense  
+Direction des relations économiques internationales  
+
+    
+24 
+ 
+BP 1602  
+L-1016 Luxembourg  
+Tel. (352) 478-1 ou 478-2350  
+Fax (352) 22 20 48  
+Ministère des finances  
+3, rue de la Congrégation  
+L-1352 Luxembourg  
+Tel. (352) 478-2712  
+Fax (352) 47 52 41  
+ 
+HUNGARY  
+Gazdasági és Közlekedési Minisztérium  
+Engedélyezési és Közigazgatási Hivatal  
+1024 Budapest  
+Margit körút 85  
+Tel: (36-1) 336 7300  
+Fax: (36-1) 336 7302  
+ 
+MALTA  
+Bord ta' Sorveljanza dwar is-Sanzjonijiet  
+Direttorat ta' l-Affarijiet Multilaterali  
+Ministeru ta' l-Affarijiet Barranin  
+Palazzo Parisio  
+Triq il-Merkanti  
+Valletta CMR 02  
+Tel: +356 21 24 28 53  
+Fax: +356 21 25 15 20  
+ 
+NETHERLANDS  
+Ministerie van Financiën  
+Directie Financiële Markten/Afdeling Integriteit  
+Postbus 20201  
+2500 EE Den Haag  
+The Netherlands  
+Tel: (31-70) 342 89 97  
+Fax: (31-70) 342 79 84  
+ 
+AUSTRIA  
+Oesterreichische Nationalbank  
+Otto-Wagner-Platz 3  
+A-1090 Wien  
+Tel. (43-1) 404 20-0  
+Fax (43-1) 404 20-73 99  
+Bundesministerium für Inneres — Bundeskriminalamt  
+Josef Holaubek Platz 1  
+A-1090 Wien  
+Tel. (43-1) 313 45-0  
+Fax (43-1) 313 45-85 290  
+ 
+POLAND  
+Ministerstwo Spraw Zagranicznych  
+Departament Prawno - Traktatowy  
+Al. J. Ch. Szucha 23  
+PL-00-580 Warszawa  
+Tel: +48 22 523 93 48  
+Fax: +48 22 523 91 29  
+ 
+PORTUGAL  
+Ministério das Finanças  
+Direcção Geral dos Assuntos Europeus Relações Internacionais  
+Avenida Infante D. Henrique, n. o 1, C 2. o  
+P-1100 Lisboa  
+Tel. (351-1) 882 32 40/47  
+Fax (351-1) 882 32 49  
+Ministério dos Negócios Estrangeiros  
+Direcção Geral dos Assuntos Multilaterias/Direcção dos Serviços das Organizações Políticas Internacionais  
+Largo do Rilvas  
+P-1350-179 Lisboa  
+Tel. (351-21) 394 60 72  
+Fax (351-21) 394 60 73  
+ 
+ 
+ROMANIA  
+Ministerul Afacerilor Externe  
+Aleea Alexandru, nr. 31  
+Sector 1, București  
+Tel.: (40) 21 319 2183  
+Fax: (40) 21 319 2226  
+
+   
+25 
+ 
+e-mail: cabinet@mae.ro  
+Ministerul Finanțelor Publice  
+Strada Apolodor nr. 17,  
+Sector 5, București  
+Tel.: (40) 21 319 9743  
+Fax: (40) 21 312 1630  
+e-mail: cabinet.ministru@mfinante.ro  
+Ministerul Transporturilor, Construcțiilor și Turismului  
+Bulevardul Dinicu Golescu nr. 38  
+Sector 1, Bucuresti  
+Tel.: (40) 21 319 6161  
+Fax: (40) 21 312 0772  
+e-mail: cabmin@mt.ro  
+Ministerul Economiei și Comerțului  
+Calea Victoriei, nr. 152  
+Sector 1, București  
+Tel.: +40 21 231 0262  
+Fax: +402 1 312 0513  
+ 
+SLOVENIA  
+Article 2a  
+Ministrstvo za finance  
+Župančičeva 3  
+1502 Ljubljana  
+Tel.: +386 1 369 5200  
+Fax: + 386 1 369 6659  
+E-mail: gp.mf@gov.si  
+Article 2b  
+Banka Slovenije  
+Slovenska 35  
+1505 Ljubljana  
+Slovenija  
+Tel.: + 386 1 471 90 00  
+Fax: + 386 1 251 55 16  
+E-mail: info@bsi.si:  
+Article 5  
+Ministrstvo za zunanje zadeve  
+Prešernova cesta 25  
+1001 Ljubljana  
+Tel.: + 386 1 478 2000  
+Fax: + 386 1 478 2340  
+E-mail: gp.mzz@gov.si  
+ 
+SLOVAKIA  
+Ministerstvo financií  
+Štefanovičova 5  
+817 82 Bratislava  
+Tel: +421 2 5958 2201  
+Fax: +421 2 5249 3531  
+Ministerstvo hospodárstva  
+Mierová 19  
+827 15 Bratislava  
+Tel: +421 2 4854 1421  
+Fax: +421 2 4342 3949  
+ 
+FINLAND  
+Ulkoasiainministeriö/Utrikesministeriet  
+PL 176  
+FIN-00161 Helsinki  
+Tel. (358-9) 16 05 59 00  
+Fax (358-9) 16 05 57 07  
+ 
+SWEDEN  
+Article 2a  
+Försäkringskassan  
+S-103 51 Stockholm  
+Tel: (46-8) 786 90 00  
+Fax: (46-8) 411 27 89  
+Article 4  
+Rikspolisstyrelsen  
+Box 12256  
+S-102 26 Stockholm  
+Tel: (46-8) 401 90 00  
+Fax (46-8) 401 99 00  
+Article 5  
+Finansinspektionen  
+Box 6750  
+
+    
+26 
+ 
+S-113 85 Stockholm  
+Tel: (46-8) 787 80 00  
+Fax: (46-8) 24 13 35  
+ 
+UNITED KINGDOM  
+— With respect to export restrictions:  
+Department of Trade and Industry  
+Export Control and Non-Proliferation Directorate  
+3-4, Abbey Orchard Street  
+London SW1P 2JJ  
+United Kingdom  
+Tel. (44-207) 215 05 10  
+Fax (44-207) 215 05 11.  
+— With respect to freezing of funds and economic resources:  
+HM Treasury  
+International Financial Services Team  
+1, Horse Guards Road  
+London SW1A 2HQ  
+United Kingdom  
+Tel. (44-207) 270 55 50  
+Fax (44-207) 270 43 65  
+Bank of England  
+Financial Sanctions Unit  
+Threadneedle Street  
+London EC2R 8AH  
+United Kingdom  
+Tel. (44-207) 601 46 07  
+Fax (44 207) 601 43 09  
+ 
+ISLE OF MAN 
+http://www.gov.im/treasury/customs/sanctions.xml 
+ 
+ADDRESS FOR NOTIFICATIONS TO THE EUROPEAN COMMISSION:  
+European Commission  
+Service for Foreign Policy Instruments (FPI)  
+Office EEAS 02/309  
+B-1049 Bruxelles/Brussel (Belgium)  
+E-mail: relex-sanctions@ec.europa.eu
