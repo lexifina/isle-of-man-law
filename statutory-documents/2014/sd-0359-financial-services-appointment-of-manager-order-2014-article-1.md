@@ -3,15 +3,15 @@
 Financial Services (Appointment of Manager) Order 2014 Article 1 
  
  
-c SD No. 2014/0359 Page 1  
+c SD 2014/0359 Page 1  
  
 Statutory Document No. 2014/0359 
 c 
 Financial Services Act 2008 
 FINANCIAL SERVICES (APPOINTMENT OF 
 MANAGER) ORDER 2014 
-Approved by Tynwald: 9 December 2014 
-Coming into Operation:   1 January 2015 
+Approved by Tynwald: 9 December 2014   
+Coming into Operation:  1 January 2015  
 The Financial Supervision Commission makes the following Order under section 22(1) 
 of the Fi nancial Services Act 2008 1 after carrying out the consultations required by 
 section 44(5) of that Act. 
@@ -38,7 +38,7 @@ the appointment by the court under section 22(3) of the Act of a manager to
 Article 5 Financial Services (Appointment of Manager) Order 2014 
  
  
-Page 2 SD No. 2014/0359 c 
+Page 2 SD 2014/0359 c 
  
 manage the affairs of a person, in so far as those affairs relate to the carrying on 
 of a regulated activity, are specified in the Schedule. 
@@ -55,7 +55,7 @@ Commissioner
 Financial Services (Appointment of Manager) Order 2014 SCHEDULE 
  
  
-c SD No. 2014/0359 Page 3  
+c SD 2014/0359 Page 3  
  
 SCHEDULE 
 PRESCRIBED CIRCUMSTANCES 
@@ -99,7 +99,7 @@ b) is satisfied for any other reason,
 SCHEDULE Financial Services (Appointment of Manager) Order 2014 
  
  
-Page 4 SD No. 2014/0359 c 
+Page 4 SD 2014/0359 c 
  
 and such an appointment is necessary to — 
 i) protect or preserve assets, books and records or other property for which the 
@@ -127,7 +127,7 @@ show that the relevant person is in default under those rules.
 Financial Services (Appointment of Manager) Order 2014 Explanatory Note 
  
  
-c SD No. 2014/0359 Page 5  
+c SD 2014/0359 Page 5  
  
 EXPLANATORY NOTE 
 (This note is not part of the Order) 
