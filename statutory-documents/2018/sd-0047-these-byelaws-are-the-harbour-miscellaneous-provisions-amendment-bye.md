@@ -1,4 +1,4 @@
-# These Byelaws are the Harbour (Miscellaneous Provisions) (Amendment) Bye -
+# These Byelaws are the Harbour (Miscellaneous Provisions) (Amendment) Bye
 
 Harbour (Miscellaneous Provisions) (Amendment) Bye-laws 2018 Byelaw 1 
  
