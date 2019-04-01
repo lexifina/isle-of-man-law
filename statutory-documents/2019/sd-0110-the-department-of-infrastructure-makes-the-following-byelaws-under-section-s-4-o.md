@@ -1,4 +1,4 @@
-# The Department of Infrastructure makes the following Byelaws under section s 4 of,
+# The Department of Infrastructure makes the following Byelaws under section s 4 of
 
 Harbour (Miscellaneous Provisions) (Amendment) Bye-laws 2019 Bye-law 1 
  
