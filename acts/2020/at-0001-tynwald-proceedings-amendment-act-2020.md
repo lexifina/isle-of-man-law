@@ -1,4 +1,4 @@
-# TYNWALD PROCEEDINGS (AMENDMENT) ACT 2020
+# Tynwald Proceedings (Amendment) Act 2020
 
 c 
 i 
