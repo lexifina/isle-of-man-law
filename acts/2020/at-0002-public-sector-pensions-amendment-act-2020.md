@@ -1,4 +1,4 @@
-# PUBLIC SECTOR PENSIONS (AMENDMENT) ACT 2020
+# Public Sector Pensions (Amendment) Act 2020
 
 c 
 i 
