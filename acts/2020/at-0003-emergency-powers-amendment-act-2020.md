@@ -1,4 +1,4 @@
-# EMERGENCY POWERS (AMENDMENT) ACT 2020
+# Emergency Powers (Amendment) Act 2020
 
 c 
 i 
