@@ -51,7 +51,7 @@ Received Royal Assent: 14 April 2020
 Announced to Tynwald: 14 April 2020 
 AN ACT to amend the Emergency Powers Act 1936 so as to amend the procedure 
 for emergency regulations, confer jurisdiction on courts of summary jurisdiction 
-generally over offences under the Ac t, to provide for the imposition of fixed 
+generally over offences under the Act, to provide for the imposition of fixed 
 penalties, for the temporary continuation of emergency regulations at the end of 
 a state of emergency and to make provision postponing local elections until 2021; 
 and for connected purposes. 
@@ -62,11 +62,11 @@ Introductory
 1 Short title 
 The short title of this Act is the Emergency Powers (Amendment) Act 2020. 
 2 Commencement 
-(1) This Act comes into operation on such day or days as the Council of 
+(1) This Act comes into operation on such day  or days as the Council of 
 Ministers may by order appoint.1 
 (2) An order under subsection (1) may contain such consequential, incidental, 
 supplementary, transitional and transitory provision, including provision 
-modifying or amending Manx enactments, as the Council of Ministers 
+modifying or amending Manx enactments, as the Co uncil of Ministers 
 considers appropriate. 
 Tynwald procedure – laying only. 
 
@@ -88,10 +88,8 @@ below.
 [Inserted section 4A] 
 Provision about local elections 
 6 Local elections postponed 
-(1) The elections due to be held, in accordance with section  3 of the Local 
-Elections Act 1986 , on 23 April 2020 are postponed until the day in July 
-2021 determined by the Department under section 3(1) of the Local 
-Elections Act 1986.2 
+(1) The elections due to be held, in accordance with section 3 of the Local 
+Elections Act 1986, on 23 April 2020 are postponed until 22 April 2021. 
 (2) Subsections (3) and (4) amend the Local Elections Act 1986 in consequence 
 of the deferment in subsection (1). 
 (3) In section 3— 
@@ -112,8 +110,9 @@ POSTPONEMENT OF LOCAL ELECTIONS: CONSEQUENTIAL PROVISIONS
 [Section 6(5)] 
 1 Continuation of tenure of office 
 (1) Every person who is currently a member of a local authority remains in 
-office until 1 August 2021, unless he or she earlier vacates office.3 
-(2) [Repealed]4 
+office until 1 May 2021, unless he or she earlier vacates office. 
+(2) Subparagraph (1) does not apply to the parish districts of Arbory and 
+Rushen. 
 2 Amendment to the Douglas (Alteration of Wards and Number of 
 Members) Scheme 2018 
 (1) The Douglas (Alteration of Wards and Number of Members) Scheme 2018 
@@ -152,19 +151,19 @@ April 2021 (inclusive).
 This paragraph shall cease to have effect on 1 May 2021.»; 
 (b) for paragraph (4), substitute — 
 « (4) The first Commissioners for the Arbory and Rushen Parish District 
-take up office on the appointed day and hold office for a 1 year 
+take up office on the appointed day and h old office for a 1 year 
 term.»; 
 (c) after paragraph (4), insert — 
 « (5) On and after 1 May 2021, Commissioners for the Arbory and 
 Rushen Parish District who take up office on the 1 May 2021 shall 
-hold office for a 4 year term (and their successors shall take up 
-office in each fourth succeeding year, other t han when filling a 
+hold office for a 4 year term (and their successors shall ta ke up 
+office in each fourth succeeding year, other than when filling a 
 casual vacancy in their number).». 
 (3) For article 9(2) (division of Arbory and Rushen district into wards), 
 substitute — 
 « (2) On and after 1 May 2021, each ward shall elect 3 of the 
 Commissioners. 
-(2A) Each ward shall be represented by 5 C ommissioners from the 
+(2A) Each ward shall be represented by 5 Commissioners from the 
 former authorities that make up that ward on the appointed day 
 for the period up to 30 April 2021 (inclusive). 
 This paragraph shall cease to have effect on 1 May 2021.». 
@@ -177,7 +176,4 @@ c AT 3 of 2020 Page 9
 ENDNOTES 
 Table of Endnote References 
  
-1 ADO – Whole Act in operation 14/04/2020 [SD2020/0249]. 
-2 Subs (1) amended by Elections and Meetings (Local Authorities) Act 2021 s 17. 
-3 Subpara (1) amended by Elections and Meetings (Local Authorities) Act 2021 s 17. 
-4 Subpara (2) repealed by Elections and Meetings (Local Authorities) Act 2021 s 17.
+1 ADO – Whole Act in operation 14/04/2020 [SD2020/0249].
