@@ -1,4 +1,4 @@
-# REGISTRATION OF BUSINESS NAMES (AMENDMENT) ACT 2020
+# Registration of Business Names (Amendment) Act 2020
 
 c 
 i 
