@@ -1,4 +1,4 @@
-# DIVORCE, DISSOLUTION AND SEPARATION (ISLE OF MAN) ACT 2020
+# Divorce, Dissolution and Separation (Isle of Man) Act 2020
 
 c 
 i 
