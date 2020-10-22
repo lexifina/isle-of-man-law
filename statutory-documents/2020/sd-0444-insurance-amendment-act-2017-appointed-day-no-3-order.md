@@ -11,9 +11,9 @@ INSURANCE (AMENDMENT) ACT 2017 (APPOINTED
 DAY) (NO.3) ORDER 2020 
 Index 
 Article Page 
-1 Title .............................................................................................................................. 3 
-2 Interpretation .............................................................................................................. 3 
-3 Commencement of certain provisions of the Act on 31 December 2020 ................ 3 
+1 Title ................................................................................................................................... 3 
+2 Interpretation ................................................................................................................... 3 
+3 Commencement of certain provisions of the Act on 31 December 2020................. 3 
  
 
 
@@ -31,7 +31,7 @@ Insurance (Amendment) Act 2017
 INSURANCE (AMENDMENT) ACT 2017 (APPOINTED 
 DAY) (NO.3) ORDER 2020 
 Made: 22 October 2020 
-Laid before Tynwald: November 2020 
+Laid before Tynwald: 17 November 2020 
 The Isle of Man Financial Services Authority makes the following Order under section 2 
 of the Insurance (Amendment) Act 2017. 
 1 Title 
