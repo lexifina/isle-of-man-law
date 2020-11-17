@@ -1,4 +1,4 @@
-# PROPERTY SERVICE CHARGES (AMENDMENT) ACT 2020
+# Property Service Charges (Amendment) Act 2020
 
 c 
 i 
