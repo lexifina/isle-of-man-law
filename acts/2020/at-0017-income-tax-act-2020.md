@@ -1,4 +1,4 @@
-# INCOME TAX ACT 2020
+# Income Tax Act 2020
 
 c 
 i 
