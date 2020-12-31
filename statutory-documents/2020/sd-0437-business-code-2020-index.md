@@ -29,8 +29,6 @@ Regulation Page
 SCHEDULE 11 
 PERSONS ARRANGING INSURANCE THROUGH PACKAGED BANK 
 ACCOUNTS 11 
-ENDNOTES 13 
-TABLE OF ENDNOTE REFERENCES 13 
  
 
 
@@ -45,11 +43,11 @@ Statutory Document No.  2020/0437
 c 
 Insurance Act 2008 
 INSURANCE INTERMEDIARIES (CONDUCT OF 
-BUSINESS) (GENERAL BUSINESS) CODE 20201 
+BUSINESS) (GENERAL BUSINESS) CODE 2020 
 Laid before Tynwald: 17 November 2020 
 Coming into Operation: 31 December 2020 
 The Isle of Man Financial Services Authority makes the following Guidance Notes under 
-section 51 of the Insurance Act 2008  as binding guidance, after carrying out the 
+section 51 of the Insurance Act 2008 as binding guidance, after carrying out the 
 consultations required by section 51(6) of that Act. 
 1 Title 
 These Regulations are the Insurance Intermediaries (Conduct of Business) 
@@ -102,7 +100,7 @@ intermediary.
 (i) it is acting on behalf of a large non-individual client; 
 (ii) the business is being placed by an insurance intermediary 
 (“placing broker”) that is subject to regulation by the UK 
-Financial Conduct Authority; and 
+Financial Conduct Authority; and  
 (iii) the client is made aware of the re lationship between the 
 producing broker and the placing broker within the 
 producing broker’s terms of business; and 
@@ -132,26 +130,26 @@ financial centre.
 (1) An intermediary must — 
 (a) establish and implement policies and procedures for the fair 
 treatment of its clients as an integral part of its business and culture; 
-and 
+and  
 (b) ensure that its policies and procedures for the fair treatment of its 
 clients are set out in writing and are provided to all relevant staff. 
 (2) The policies and procedures referred to in sub -paragraph (1) must be 
-appropriate to the nature and scale of the bus iness and must include a 
+appropriate to the nature and scale of the business and must include a 
 consideration of how an intermediary — 
 (a) develops and markets products in a way that pays due regard to 
 the interests of its clients; 
-(b) ensures its clients  are provided with clear information before, 
+(b) ensures its clients are provided with clear information before, 
 during and after the point of sale; 
 (c) deals with client complaints and disputes in a fair and transparent 
-manner; 
-(d) monitors the intermediary ’s performance with respect to the fair 
+manner;  
+(d) monitors the intermediary’s performance with respect to the fair 
 treatment of its clients; 
 (e) ensures that its officers and staff are aware of their obligations in 
-relation to the fair treatment of clients including through regular 
+relation to the fair treatment of clients  including through regular 
 training; and 
 (f) ensures that any performance and reward strategies for an 
 intermediary’s officers and staff are aligned with the principles of 
-the fair tre atment of clients and do not result in unfair client 
+the fair tre atment of clients  and do not result in unfair client  
 outcomes. 
 (3) The responsibility for the design, implementation and monitoring of 
 adherence to the policies and procedures referred to in sub-paragraph (1) 
@@ -178,7 +176,7 @@ on either.
 obtain business on the intermediary’s behalf to — 
 (a) conduct business in good faith and with integrity; 
 (b) conduct business in a way which is clear, fair and not misleading, 
-and all information given to the intermediary ’s clients  (whether 
+and all information given to the intermediary’s clients (whether 
 verbal or in writing) must be in line with this requirement; 
 (c) avoid exerting any undue pressure; 
 (d) make clear the purpose or purposes of the contact at the initial 
@@ -192,11 +190,11 @@ or
 the differing characteristics of each policy. 
 8 General sales principles 
 An intermediary must — 
-(a) give advice only on insurance matters about which the 
+(a) give advice only on insurance matters about  which the 
 intermediary is knowledgeable; 
 (b) ensure that the policy offered is suitable for the demands and needs 
 of the client; 
-(c) explain the main provisions of the cover afforded by the policy  so 
+(c) explain the main provisions of the cover afforded by the policy so 
 as to ensure, as far as possible, that the client understands what the 
 client is buying; 
 (d) draw attention to the main restrictions and exclusions applying to 
@@ -227,7 +225,7 @@ insurer without disclosing the amount and purpose of such charge;
 (j) disclose the intermediary’s commission on request; and 
 (k) execute clients’ instructions in a timely fashion. 
 9 Terms of business 
-(1) An intermediary must provide a client with written terms of business. 
+(1) An intermediary must provide a client with written terms of business.  
 (2) The terms of business must — 
 (a) set out the basis on which the intermediary is to provide its 
 services, including whether — 
@@ -244,14 +242,14 @@ remuneration being received by the intermediary as a result of its
 relationship with, or transactions for, the client; 
 (d) state that the intermediary is registered as an insurance 
 intermediary with the Authority; 
-(e) provide information on the intermediary ’s complaints process, 
+(e) provide information on the intermediary’s complaints process, 
 including a contact for complaints and that complaints may 
 subsequently be referred t o the Isle of Man Financial Services 
 Ombudsman Scheme; 
-(f) provide information on the intermediary ’s arrangements in 
+(f) provide information on the intermediary’s arrangements in 
 relation to client money, including how interest received is to be 
 dealt with and the arrangements for crediting interest to the client 
-bank account; and 
+bank account; and  
 (g) if the intermediary will deal with claims, the contact details for 
 notifying a claim or, if the intermediary does not deal with claims, 
 
@@ -265,7 +263,7 @@ Page 8 SD No. 2020/0437 c
 advise the client of that fact and direct the client to the document 
 that sets out the contact details for notifying a claim. 
 10 Policy information – pre-inception 
-(1) Subject to sub-paragraph (3), an intermediary must ensure that a client is 
+(1) Subject to sub-paragraph (3), an intermediary must ensure that a client  is 
 given written confirmation of the details of the insurance that is going to 
 be put in place on the client’s behalf prior to inception of the policy. 
 (2) The details referred to in sub -paragraph (1) must, at a minimum, 
@@ -278,7 +276,7 @@ insured, the insured sum and a summary of the excluded risks;
 (e) any additional fees and charges associated with the policy; 
 (f) main exclusions where claims cannot be made; 
 (g) obligations at the start of the policy; 
-(h) obligations during the term of the policy; 
+(h) obligations during the term of the policy;  
 (i) obligations in the event that a claim is made; 
 (j) the term of the policy including start and end dates of the policy; 
 (k) the means of terminating the policy; and 
@@ -289,13 +287,13 @@ sub-paragraph (1) as soon as reasonably possible after the conclusion of a
 policy, if the policy has been concluded over the  telephone at the client’s 
 request. 
 11 Full policy documentation 
-(1) An intermediary must — 
+(1) An intermediary must —  
 (a) if possible, provide a copy of the full policy documentation to the 
 client pre -inception together with the written confirmation 
-required by paragraph 10; or 
+required by paragraph 10; or  
 (b) if i t is not possible to provide a copy of the full policy 
-documentation to the client pre -inception, provide it as soon as 
-reasonably possible post-inception, 
+documentation to the client pre -inception,  provide it as soon as 
+reasonably possible post-inception,  
 and in any event, a copy of the full policy documentation must be 
 provided to the client within sufficient time to enable the client to exercise 
 any option to cancel or withdraw from the policy. 
@@ -330,14 +328,14 @@ misleading; and
 (b) make clear to those with whom it has communications in the course 
 of its business, or prospective business, its name , including any 
 business names, and the fact that it is regulated by the Authority. 
-15 Claims 
+15 Claims  
 (1) If a client advises an intermediary of an incident which might give rise to 
 a claim, the intermediary must inform the relevant insurer without delay, 
 and in any event within three working days, and thereafter give prompt 
-advice to the client of the  insurer’s requirements concerning the claim, 
+advice to the client  of the  insurer’s requirements concerning the claim, 
 including the provision as soon as possible of information required to 
-establish the nature and extent of the loss. 
-(2) All appropriate and relevant  information received  by the intermediary  
+establish the nature and extent of the loss.  
+(2) All appropriate and relevant information received by the intermediary  
 from the client must be passed to the insurer without delay. 
 
 Regulation 15 
@@ -348,6 +346,13 @@ Business) Code 2020
 Page 10 SD No. 2020/0437 c 
  
 MADE 22 OCTOBER 2020 
+_________________ 
+KAREN BADGEROW 
+Chief Executive of the Isle of Man Financial Services Authority 
+ 
+_________________ 
+LILLIAN BOYLE 
+Member of the Isle of Man Financial Services Authority 
  
 
 Insurance Intermediaries (Conduct of Business) (General 
@@ -421,16 +426,16 @@ intermediary, who carries on, or holds himself or herself out as carrying
 on, insurance intermediation in or from the Island in the course of his or 
 her employment, or under any contract, with the intermediary. 
  
+ 
 
 Insurance Intermediaries (Conduct of Business) (General 
-Business) Code 2020 Endnotes 
+Business) Code 2020 Explanatory Note 
  
  
 c SD No. 2020/0437 Page 13  
  
-ENDNOTES 
-Table of Endnote References 
-1 The format of this legislation has been changed as provided for under section 75 of, 
-and paragraph 2 of Schedule 1 to, the Legislation Act 2015.  The changes have been 
-approved by the Attorney General after consultation with the Clerk of Tynwald as 
-required by section 76 of the Legislation Act 2015.
+EXPLANATORY NOTE 
+(This note is not part of the Guidance Notes) 
+These Guidance Notes  include principles in relation to the fair treatment of clients, 
+general sales principles and requirements in relation to terms of business and provision 
+of policy information.
