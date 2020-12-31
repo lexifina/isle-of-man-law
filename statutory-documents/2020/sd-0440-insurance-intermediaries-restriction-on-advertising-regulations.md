@@ -10,11 +10,11 @@ Statutory Document No.  2020/0440
 c 
 Insurance Act 2008 
 INSURANCE INTERMEDIARIES (RESTRICTION ON 
-ADVERTISING) REGULATIONS 20201 
+ADVERTISING) REGULATIONS 2020 
 Laid before Tynwald: 17 November 2020 
 Coming into Operation: 31 December 2020 
 The Isle of Man Financial Services Authority makes the following Regulations under 
-section 50 of, and Schedule 7 to, the Insurance Act 2008 , after carrying out the 
+section 50 of, and Schedule 7 to,  the Insurance Act 2008 , after carrying out the 
 consultation required by section 50(3) of that Act. 
 1 Title 
 These Regulations are the Insurance Intermediaries (Restriction on Advertising) 
@@ -72,16 +72,23 @@ persons.
 material which communicates only the overseas person’s brand name and 
 does not promote a specific product or service. 
 MADE 22 OCTOBER 2020 
+___________________ 
+KAREN BADGEROW 
+Chief Executive of the Financial Services Authority 
+___________________ 
+LILLIAN BOYLE 
+Member of the Isle of Man Financial Services Authority 
 
 Insurance Intermediaries (Restriction on Advertising) Regulations 
-2020 Endnotes 
+2020 Explanatory Note 
  
  
 c SD No. 2020/0440 Page 3  
  
-ENDNOTES 
-Table of Endnote References 
-1 The format of this legislation has been changed as provided for under section 75 of, 
-and paragraph 2 of Schedule 1 to, the Legislation Act 2015.  The changes have been 
-approved by the Attorney General after consultation with the Clerk of Tynwald as 
-required by section 76 of the Legislation Act 2015.
+EXPLANATORY NOTE 
+(This note is not part of the Regulations) 
+These Regulations prohibit insurance intermediaries located outside of the Isle of Man 
+from advertising for business in a way that targets Isle of Man persons. However, the 
+Regulations do not do not preclude Isle of Man persons from purchasing products from 
+off-Island insurance intermediaries that are not solicited by means targeted to Isle of 
+Man persons.
