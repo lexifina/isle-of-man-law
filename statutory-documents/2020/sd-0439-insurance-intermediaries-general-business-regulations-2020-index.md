@@ -34,8 +34,6 @@ Regulation Page
 22 Revocation ..................................................................................................................... 14 
 SCHEDULE 15 
 PROFESSIONAL INDEMNITY INSURANCE 15 
-ENDNOTES 17 
-TABLE OF ENDNOTE REFERENCES 17 
  
 
 
@@ -49,10 +47,10 @@ Statutory Document No.  2020/0439
 c 
 Insurance Act 2008 
 INSURANCE INTERMEDIARIES (GENERAL 
-BUSINESS) REGULATIONS 20201 
+BUSINESS) REGULATIONS 2020 
 Laid before Tynwald: 17 November 2020 
 Coming into Operation: 31 December 2020 
-The Isle of Man Financial Services Authority makes the followi ng Regulations under 
+The Isle of Man Fi nancial Services Authority makes the following Regulations under 
 sections 27A, 28, 48 and 50 of, and Schedule 7 to, of the Insurance Act 2008, after carrying 
 out all necessary consultations. 
 1 Title 
@@ -63,14 +61,14 @@ These Regulations come into operation on 31 December 20201.
 3 Interpretation 
 In these Regulations — 
 “the Act” means the Insurance Act 2008; 
-“client” means a registered insurance intermediary ’s client and includes a 
+“client” means a registered insurance intermediary’s client and includes a 
 prospective client; 
 “client bank account”  means an account held by a registered insurance 
 intermediary which meets the requirements at regulation 10(2) and — 
 (a) is especially created by the registered insurance intermediary for 
 the purpose of holding client money; and 
 (b) subject to regulation 9(2), is segregated  from any account holding 
-money which is not client money; 
+money which is not client money;  
                                                       
 1 Under section 50(4) of the Insurance Act 2008, Regulations must be laid before Tynwald as 
 soon as practicable after they are made and if Tynwald at the sitting at which the Regulations 
@@ -82,21 +80,21 @@ Regulation 4 Insurance Intermediaries (General Business) Regulations 2020
  
 Page 4 SD No. 2020/0439 c 
  
-“client money” means money that is held or received by a registered insurance 
+ “client money” means money that is held or received by a registered insurance 
 intermediary — 
 (a) from a client to be transferred to an insurer in relation to the 
 payment of a premium; or 
 (b) from an insurer in relation to claims money or refunded premiums 
 for onward payment to a client, 
-but does not inc lude money held at the risk of an insurer, unless the 
+but does not include money held at the risk of an insurer, unless the 
 circumstances at regulation 9(2) apply; 
 “general insurance business” means insurance business which is neither a pure 
 protection contract nor long-term insurance; 
-“long-term insurance”  has the same meaning as in the Regulated Activities 
+“long-term insurance” has the same meaning as in the Regulated Activities 
 Order 20112; 
 “money held at the risk of an insurer” means money that is held or received by 
 a registered insurance intermediary which is subject to a written 
-agreement between a registered insurance intermediary and an insurer 
+agreement between a registered  insurance intermediary and an insurer 
 whereby — 
 (a) the registered insurance intermediary holds the money as agent for 
 the insurer to the extent that such money is treated as being 
@@ -105,9 +103,9 @@ insurance intermediary; and
 (b) claims and premium refunds are only treated as being received by 
 the client when they are paid to that client; 
 “packaged bank account” means an arrangement under which a person provides 
-a bank account for a customer as part of a package which includes access 
-to other goods and services; and 
-“pure protection contract” has the same meaning as in the Regulat ed Activities 
+a bank account for a customer as part of a package w hich includes access 
+to other goods and services; and  
+“pure protection contract” has the same meaning as in the Regulated Activities 
 Order 2011. 
 4 Register of insurance intermediaries 
 (1) The register of current registered insurance intermediaries required to be 
@@ -135,7 +133,7 @@ include the date that the registration was cancelled.
 requirement to register under Part 6 of the Act — 
 (a) a person acting as an intermediary only in respect of long -term 
 insurance; 
-(b) a person arranging insurance (other than compulsory vehicle 
+(b) a person arranging insurance (othe r than compulsory vehicle 
 insurance under the Road Traffic Act 1985) that covers the risk of — 
 (i) the breakdown of goods (including vehicles) or the loss of 
 or damage to goods or services provided by that person and 
@@ -144,7 +142,7 @@ other associated risks;
 (iii) damage to or loss of baggage and other risks linked to the 
 travel booked using the services of that person, 
 where the principal business of that person is not that of an 
-insurance intermediary; 
+insurance intermediary;  
 (c) a person acting as an insurance intermediary which — 
 (i) is authorised under the Financial Services and Markets Act 
 2000 (of Parliament) to act as an insurance intermediary; 
@@ -154,12 +152,12 @@ insurance intermediary;
 (a) the insurance intermediary gives written notice to the Authority 
 that it is utilising the exemption; 
 (b) the notice referred to in sub -paragraph (a) contains the following 
-information and such other particulars as may be determined by 
+information and such other particulars as  may be determined by 
 the Authority — 
 (i) the insurance intermediary’s name and any business names 
 it uses; 
 (ii) the insurance intermediary’s address; 
-(iii) details of the insurance intermediary ’s UK Financial 
+(iii) details of the insurance intermediary’s  UK Financial 
 Conduct Authority authorisation; and 
 (iv) the expected level and type of business to be undertaken by 
 the insurance intermediary in the Island; and 
@@ -171,18 +169,18 @@ Page 6 SD No. 2020/0439 c
  
 (c) the insurance intermediary makes an annual return to the 
 Authority within 14 days of the anniversary of the notice referred 
-to in sub -paragraph (a) containing such particulars as may be 
+to in sub -paragraph (a) containing such particular s as may be 
 determined by the Authority. 
 6 Exemption from certain requirements 
 (1) A person to whom this paragraph applies is exempt from — 
 (a) regulations 18, 19, 20 and 21; and 
 (b) sections 27A(3), 27B, 29(1) and 30 of the Act. 
-(2) Paragraph (1) applies to a person acting as an insurance intermediary 
+(2) Paragraph (1) applies to a person acting  as an insurance intermediary 
 which — 
 (a) is licen sed under section 7 of the Financial Services Act 2008 to 
-carry on  regulated activities falling withi n Class 2(3) and 2(7) of 
+carry on  regulated activities falling within Class 2(3) and 2 (7) of 
 Schedule 1 to the Regulated Activities Order 2011; 
-(b) does not act as an insurance intermediary for general insurance 
+(b) does not act as an insurance inte rmediary for general insurance 
 business; and 
 (c) complies with the provisions applicable to that person under the 
 Financial Services Act 2008 and Financial Services Rule Book 20163. 
@@ -222,7 +220,7 @@ practicable of any modifications or exclusions to its professional
 indemnity insurance. 
 (7) The Authority may require an insurance intermediary that intends to 
 cancel its registration or sell or otherwise transfer its business or its 
-ownership to a third party to hold “run -off” professional indemnity 
+ownership to  a third party to hold “run -off” professional indemnity 
 insurance cover in respect of claims arising for past acts or omissions. 
 8 Cancellation of registration 
 (1) A registered insurance intermediary must notify the Authority in writing 
@@ -243,7 +241,7 @@ and
 days after the notice is received by the Authority, unless the Authority 
 determines otherwise. 
 (4) Where a registration is cancelled, the insurance intermediary must 
-preserve its reco rds for at least six years beginning with the date of 
+preserve its records for at least six years beginning with the date of 
 cancellation and must notify the Authority, within the notice at paragraph 
 (1), of the method of storage and location of such records. 
 (5) For the purpose of paragraph (4), “records” is defined as books, accounts 
@@ -257,10 +255,10 @@ Regulation 9 Insurance Intermediaries (General Business) Regulations 2020
 Page 8 SD No. 2020/0439 c 
  
 9 Money held at the risk of an insurer 
-(1) A registered insurance intermediary that holds money  at the risk of an 
+(1) A registered insurance intermediary that holds money at the risk of an 
 insurer must — 
 (a) hold that money in an account which is clearly distinguishable 
-from the intermediary ’s own bank accounts and from any client 
+from the intermediary’s own bank accounts and from any client 
 bank account, unless the money is to be treated as client money in 
 accordance with paragraph (2); 
 (b) keep proper and accurate records of such money received, paid or 
@@ -272,12 +270,12 @@ in place.
 (2) Despite paragraph (1) and regulations 10(1)(a) and 10(2)(c), money held at 
 the risk of an insurer may be treated as client money in accordance with 
 regulations 10 to 17 if the insurer has agreed in writing that the registered 
-insurance intermediary may treat such mon ies as client money and the 
-insurer has consented to its interests in trust under regulation 14  being 
+insurance intermediary may treat such monies as client money and the 
+insurer has consented to its interests in trust under regulation 14 being 
 subordinated to the interests of the intermediary’s other clients. 
 10 Client money 
 (1) A registered insurance intermediary that holds client money must — 
-(a) hold th at money in a client bank account which is clearly 
+(a) hold that money in a client bank account which is clearly 
 distinguishable from — 
 (i) the intermediary’s own bank accounts; and 
 (ii) money held at the risk of an insurer, unless the money held 
@@ -309,11 +307,11 @@ the Authority in writing;
 the registered insurance intermediary; 
 (c) not have any right of set-off or counterclaim against it in respect of 
 any debt owed by the registered insurance intermediary; and 
-(d) include in its title the words “client account”  or suitable 
+(d) include in its title the words “client account” or suitable 
 abbreviation. 
 (3) The registered insurance intermediary must obtain from the bank at which 
 the client bank account is held an acknowledgement in writing that — 
-(a) it understands that all money st anding to the credit of all client 
+(a) it understands that all money standing to the credit of all client 
 bank accounts maintained by the intermediary is held by the 
 intermediary as trustee and that the bank is not entitled to combine 
 the account with any other account or to exercise any right of set -
@@ -325,13 +323,13 @@ or to an account of the same type;
 (i) is in the form requested by the intermediary; and 
 (ii) sufficiently distinguishes the account from any other 
 account containing money belonging to the intermediary, 
-and the intermediary must supply, or arrange for the bank to supply, the 
+and the intermediary must supply, or arrange for the b ank to supply, the 
 Authority with a copy of the acknowledgment. 
 11 Operation of client bank account 
 (1) Subject to regulation 9(2) and paragraph (2), a registered  insurance 
 intermediary must not pay money which is not client money, or permit 
 such money to be paid, into a client bank account unless it is required — 
-(a) to open or maintain the account; or 
+(a) to  open or maintain the account; or 
 (b) to restore an amount withdrawn in error from the account. 
 (2) If money paid to the registered insurance intermediary contains both 
 client money and money which is not client money, the registered 
@@ -360,7 +358,7 @@ towards payment of its own fees or commission unless —
 (a) the withdrawal is in accordance with its terms of business with its 
 client; or 
 (b) the amount is agreed by the client. 
-(6) The operation of all client bank accounts must be subject to dual 
+(6) The operation of all cl ient bank accounts must be subject to dual 
 signatures. 
 12 Reconciliation of client account 
 (1) A registered insurance intermediary must reconcile the balances of each 
@@ -394,7 +392,7 @@ records for each client with the total balances held in client bank accounts.
 13 Interest on client money 
 A registered insurance intermediary must pay interest on money held in a client 
 bank account in accordance with the terms set out in its terms of business with its 
-client. If no interest is to be paid, or if negative interest applie s and is to be 
+client. If no interest is to be paid, or if negative interest applies and is to be 
 deducted, this must be clearly set out in the terms of business. 
 14 Client money held on trust 
 Client money held by a registered insurance intermediary is held on trust — 
@@ -406,7 +404,7 @@ valid claims by clients to client money;
 (c) after all valid claims in (b) have been met, pari passu in meeting 
 any shortfall in valid claims by insurers where that money is held 
 at the risk of an insurer in compliance with regulation 9(2); and 
-(d) after all valid claims under sub -paragraphs (a), (b) and (c) have 
+(d) after all valid claims under sub -paragraphs (a), (b ) and (c) have 
 been met, for the registered insurance intermediary itself. 
 15 Pooling 
 (1) For the purpose of regulation 14(a), in determining the entitlement of 
@@ -431,7 +429,7 @@ Page 12 SD No. 2020/0439 c
  
 (c) the Authority has directed that it shall be treated as in default for 
 the purpose of these Regulations. 
-(4) Where a profit or loss is made in the  conversion of foreign currency the 
+(4) Where a profit or loss is made in the conv ersion of foreign currency the 
 profit or loss shall be attributed to the pool, rather than to the clients 
 affected. 
 (5) Where monies are received from any compensation scheme in relation to 
@@ -445,14 +443,14 @@ applied to the benefit of all clients affected by the default.
 (a) a registered insurance intermediary; or 
 (b) a bank at which a client bank account of the registered insurance 
 intermediary is held, 
-no money may be withdrawn from any client bank acco unt of the 
+no money may be withdrawn from any client bank account of the 
 registered insurance intermediary without the consent of the Authority. 
 (2) Paragraph (1) does not apply to any step taken by the registered insurance 
-intermediary in good faith which it reasonably believes will preserve or 
+intermediary in good faith which it reasonably be lieves will preserve or 
 enhance the fund of client money available despite the default. 
 17 Displacement of general law 
 The duties of a registered insurance intermediary under these Regulations in 
-relation to client money shall take the place of the corresponding duties which 
+relation to client money shall take the place of the correspond ing duties which 
 would be owed by it as a trustee under the general law, but without prejudice to 
 the remedies available to clients. 
 18 Change in controlling interests 
@@ -476,7 +474,7 @@ c SD No. 2020/0439 Page 13
 after the registered insurance intermediary becomes aware of the 
 transfer; and 
 (b) in all other cases, 28 days before the transfer is registered. 
-(4) For the purposes of this regulation, controlling interest should be 
+(4)  For the purposes of this regulation, controlling interest should be 
 interpreted by reference to the definition of “controller” in the Act. 
 19 Financial resources 
 (1) A registered insurance intermediary that is not licensed under section 7 of 
@@ -487,23 +485,23 @@ insurance deductible or excess, whichever is higher.
 (2) The formula to be used to calculate capital resources is total assets minus 
 the total liabilities of the registered insurance intermediary. 
 20 Annual accounts 
-(1) The annual accounts provided to the Authority under section 27A of the 
+(1) The annual accounts provided t o the Authority under section 27A of the 
 Act must be in accordance with — 
 (a) the Accounting Standards Board (United Kingdom Accounting 
-Standards) (UK GAAP); or 
+Standards) (UK  GAAP); or 
 (b) the International Accounting Standards Board (International 
 Financial Reporting Standards) (IFRS). 
-(2) Where the registered insurance intermediary i s a subsidiary of another 
+(2) Where the registered insurance intermediary is a subsidiary of another 
 company, the annual accounts must be prepared on an unconsolidated 
 basis. 
-(3) The annual accounts must be accompanied by an auditor ’s management 
+(3) The annual accounts must be accompanied by an auditor’s management 
 letter or a letter confirming that no management letter has been or will be 
 issued. 
 21 Annual regulatory return 
 (1) A registered insurance intermediary must make a return (an “annual 
 regulatory return”) to the Authority at the same time as its annual 
 accounts are submitted. 
-(2) The annual regulatory return must contain such information as may be 
+(2) The annual regulatory return mu st contain such information as may be 
 determined by the Authority. 
 
 Regulation 22 Insurance Intermediaries (General Business) Regulations 2020 
@@ -516,7 +514,15 @@ submits annual accounts on or after 31 December 2020 in respect of a
 financial year ending on 30 September 2020 or later. 
 22 Revocation 
 The Insurance Intermediaries (General Business) Regulations 1999 are revoked. 
+ 
 MADE 22 OCTOBER 2020 
+___________________ 
+KAREN BADGEROW 
+Chief Executive of the Financial Services Authority 
+___________________ 
+LILLIAN BOYLE 
+Member of the Isle of Man Financial Services Authority 
+ 
 
 Insurance Intermediaries (General Business) Regulations 2020 SCHEDULE 
  
@@ -525,31 +531,32 @@ c SD No. 2020/0439 Page 15
  
 SCHEDULE 
 PROFESSIONAL INDEMNITY INSURANCE 
-[Regulation 7] 
+ [Regulation 7] 
+ 
 (1) The policy must indemnify the insured against — 
 (a) losses arising from claims made against the insured — 
 (i) for breach of duty in connection with the business by reason 
 of any negligent act, error or omission; 
-(ii) in respect of libel or slander, committ ed in the conduct of 
+(ii) in respect of libel or slander, committed in the conduct of 
 the business by the insured, any employee or former 
 employee of the insured, and where the business is or was 
 carried on in partnership, any partner or former partner of 
 the insured; and 
-(iii) by reason of any dishonest or fraudulent a ct or omission 
-committed or made in the conduct of the business by any 
+(iii) by reason of any dishonest or fraudulent act or omission 
+committed or made in t he conduct of the business by any 
 employee (other than a director of a body corporate) or 
 former employee (other than a director of a body corporate) 
 of the insured; 
-(b) awards of the Ombudsman made against the insured; 
-(c) claims in connection with the business in respect of legal liability 
+(b) awards of the Ombudsman made against the insured;  
+(c) claims in connection with the b usiness in respect of legal liability 
 incurred by reason of loss of documents for which the insured is 
 responsible and costs and expenses incurred in replacing or 
 restoring such documents; and 
-(d) legal defence costs. 
+(d) legal defence costs.  
 (2) The policy must at inception and at each renewal date provide — 
 (a) subject to sub -paragraph (b), a minimum limit of indemnity in 
 respect of each and every loss and aggregate per year of £1,000,000 
-in respect of the covers required under paragraph (1)(a) to (c); and 
+in respect of the covers required under paragraph (1)(a) to (c); and  
 (b) legal defence costs in addition to the limits of indemnity referred to 
 in sub-paragraph (a) as appropriate to the nature and size of the 
 business undertaken by the insured. 
@@ -558,29 +565,32 @@ than an amount that is capable of being met by the insured.
 (4) In this Schedule — 
 “award” means any financial award and the cost of taking any steps that 
 the insured is required by the Ombudsman to take in relation to a 
-complainant; 
-“business” means the business of the insured; 
-“insured” means the registered insurance intermediary; 
+complainant;  
+“business” means the business of the insured;  
 
 SCHEDULE Insurance Intermediaries (General Business) Regulations 2020 
  
  
 Page 16 SD No. 2020/0439 c 
  
+“insured” means the registered insurance intermediary;  
 “Ombudsman” means the Isle of Man Financial Services Ombudsman 
 Scheme and any other equivalent ombudsman service whose 
 awards, if made against the insured, the insured would be obliged 
-to pay; and 
+to pay; and  
 “policy” means the contract of professional indemnity insurance. 
+ 
 
-Insurance Intermediaries (General Business) Regulations 2020 Endnotes 
+Insurance Intermediaries (General Business) Regulations 2020 Explanatory Note 
  
  
 c SD No. 2020/0439 Page 17  
  
-ENDNOTES 
-Table of Endnote References 
-1 The format of this legislation has been changed as provided for under section 75 of, 
-and paragraph 2 of Schedule 1 to, the Legislation Act 2015.  The changes have been 
-approved by the Attorney General after consultation with the Clerk of Tynwald as 
-required by section 76 of the Legislation Act 2015.
+EXPLANATORY NOTE 
+(This note is not part of the Regulations) 
+These Regulations include a range of requirements applicable to general insurance 
+intermediaries including in the areas of client money, financial resources and reporting 
+to the Authority. They also set out exemptions from the requirement to register and 
+exemptions from certain requirements.  
+The Regulations revoke and replace the Insurance Intermediaries (General Business) 
+Regulations 1999.
