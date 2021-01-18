@@ -1,0 +1,61 @@
+# Ramsey (Various Roads) (Reserved Parking Places) (Amendment) (No 4) Order 2020
+
+Ramsey (Various Roads) (Reserved Parking Places) (Amendment) 
+(No 4) Order 2020  Article 1 
+ 
+ 
+c SD No.2020/0575 Page 1  
+ 
+Statutory Document No. 2020/0575 
+c 
+Road Traffic Regulation Act 1985 
+RAMSEY (VARIOUS ROADS) (RESERVED PARKING 
+PLACES) (AMENDMENT) (NO 4) ORDER 2020  
+Made: 6 January 2021 
+Coming into Operation: 18 January 2021 
+The Department of Infrastructure having complied with the requirements of paragraph 
+1 of Schedule 2 1 to the Road Traffic Regulation Act 1985, makes the following Order 
+under section 14 of that Act. 
+1 Title 
+This Order is the Ramsey (Various Roads) (Reserved Parking Places) 
+(Amendment) (No 4) Order 2020 . 
+2 Commencement 
+This Order comes into operation on 18 January 2021. 
+3 Interpretation 
+In this Order, “principal Order”  means Town of Ramsey (Various Roads) 
+(Reserved Parking Places) Order 19952. 
+4 Amendment 
+The principal Order is amended in Schedule 1 by inserting after item 4(d) 
+relating to Coburg Road the following entry— 
+«4. Coburg Road 
+(e) South-east side 
+(i) from a point 54 metres from its junction with Bowring 
+Road in a north-easterly direction for a distance of 6 metres , 
+fronting the property known as Park Hill». 
+                                                      
+1 As required by section 14D of the Act 
+2 SD 39/95 (as amended) 
+
+Article 4 
+Ramsey (Various Roads) (Reserved Parking Places) (Amendment) 
+(No 4) Order 2020  
+ 
+ 
+Page 2 SD No.2020/0575 c 
+ 
+Signed by authority of the Minister for Infrastructure 
+MADE 6 JANUARY 2021 
+J F ROBINSON 
+Director of Highway Services 
+ 
+
+Ramsey (Various Roads) (Reserved Parking Places) (Amendment) 
+(No 4) Order 2020  Explanatory Note 
+ 
+ 
+c SD No.2020/0575 Page 3  
+ 
+EXPLANATORY NOTE 
+(This note is not part of the Order) 
+This Order creates a reserved parking place on the south-east side of Coburg Road, 
+Ramsey, fronting the property known as Park Hill.
