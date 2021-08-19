@@ -11,12 +11,12 @@ c
 Insurance (Amendment) Act 2017 
 INSURANCE (AMENDMENT) ACT 2017 (APPOINTED 
 DAY) (NO. 4) ORDER 2021 
-Laid before Tynwald: October 2021 
+Laid before Tynwald: 19 October 2021 
   
 The Isle of Man Financial Services Authority makes the following Order under section 2 
 of the Insurance (Amendment) Act 2017. 
 1 Title 
-This Order is the Insurance (Amendment) Act 2017 (Appointed Day) (No. 4 ) 
+This Order is the Insurance (Amendment) Act 2017 (Appointed Day) (No . 4) 
 Order 2021. 
 2 Interpretation  
 In this Order “the Act” means the Insurance (Amendment) Act 2017. 
