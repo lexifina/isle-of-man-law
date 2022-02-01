@@ -1,4 +1,4 @@
-# These Byelaws are the Harbour (Amendment) Bye-laws 2021.
+# These Byelaws are the Harbour (Amendment) Bye-laws 2021
 
 Harbour (Amendment) Bye-laws 2021 Bye-law 1 
  
