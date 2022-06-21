@@ -1,4 +1,4 @@
-# MANX CARE (AMENDMENT) ACT 2022
+# Manx Care (Amendment) Act 2022
 
 c 
 i 
