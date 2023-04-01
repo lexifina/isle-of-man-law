@@ -43,9 +43,9 @@ c
 Interpretation Act 2015 
 REGISTERED SCHEMES ADMINISTRATORS (FEES) 
 ORDER 2023 
-Laid before Tynwald:  
+Laid before Tynwald: 21 March 2023 
 Coming into Operation: 1 April 2023 
-The Isle of Man Financial Services Authority makes the following Order under section 
+The Isle of Man Financial Services Aut hority makes the following Order under section 
 81(1) of the Interpretation Act 2015  with the concurrence of the Treasury under section 
 83 of that Act. 
 1 Title 
@@ -86,7 +86,7 @@ material change of control for the purposes of this Order and
 notifies the registered schemes administrator of that fact (“ Type 
 D”); 
 “N/A” means not applicable; 
-“number of membe rs” means the total number of members of all retirement 
+“number of members” means the total number of members of all retirement 
 benefits schemes administered by an in-house schemes administrator; 
 “professional schemes administrator” means a person who in the course of its 
 business acts, or holds itself out as acting, as a schemes administrator of a 
@@ -96,19 +96,19 @@ under section 36 of the Act;
 “relevant application fee ” means the application fee that a registered schemes 
 administrator would pay under article 4(1) if it were to reapply for its 
 existing registration; 
-“schemes administrator” has the same meaning as in the Retirement Benefi ts 
+“schemes administrator” has the same meaning as in the Retirement Bene fits 
 Schemes (Management and Miscellaneous Provisions) Regulations 20012; 
 “turnover” means the registered schemes administrator’s annual turnover; 
 “Volume Fees ” form part of the calculation of a registered schemes 
-administrator’s annual fee, are specified in  Schedules 3, 4 and 5, and are 
+administrator’s annual fee, are specified in Schedules 3, 4 and 5, and are 
 calculated by reference to Volume Measures; and 
 “Volume Measures ” form part of the calculation of Volume Fees and are 
 specified in Schedules 3, 4 and 5. 
 4 Application fees 
-(1) An applicant for registration under section 36 of the A ct must pay to the 
+(1) An applicant for registration under section 36 of the Act must pay to the 
 Authority the relevant application fee specified in Schedule 1. 
 (2) An existing registered schemes administrator must pay to the Authority 
-the relevant application fees for any of the application types specified in 
+the relevant application fees for any of the ap plication types specified in 
 Schedule 2. 
                                                       
 2 SD 647/01 
@@ -121,7 +121,7 @@ c SD No. 2022/0358 Page 5
 (3) Application fees are payable by the applicant on submission of an 
 application. 
 (4) Subject to (5), application fees are not refundable. 
-(5) The Authority may determine tha t an application fee , or any element of 
+(5) The Authority may determine that an application fee , or any element of 
 it, is not payable under (1) or (2), for example where a matter is deemed 
 by the Authority to be inconsequential or if a matter may incur multiple 
 application fees where the Authority deems it  appropriate for fewer 
@@ -136,10 +136,10 @@ accordance with the “applicable Schedule”, which is —
 (2) Subject to (6), annual fees cover the year from the annual review date to 
 the next annual review date. 
 (3) Annual fees are not refundable. 
-(4) Subject to (6), annual fees are calculated as the sum of the relevant Base 
+(4) Subject to (6), annual fees are calculat ed as the sum of the relevant Base 
 Fees and Volume Fees for the registered schemes administrator type  
 specified in the applicable Schedule  and, for the purpose of this 
-calculation, a Base Fee or  Volume Fee of ‘£0’ counts as a relevant fee but 
+calculation, a Base Fee or Volume Fee of ‘£0’ counts as a relevant fee but 
 a Base Fee or Volume Fee of ‘N/A’ does not count as a relevant fee. 
 (5) The Volume Measures referred to in Schedules 3, 4 and 5  are calculated 
 as follows — 
@@ -151,7 +151,7 @@ review date;
 the registered schemes administrator to the Authority on 
 or before 30 April before the annual review date; and 
 (ii) in respect of any financial statements in (i) , where those 
-statements cover a period other than 12 mont hs, they will 
+statements cover a period other than 12 months, they will 
 be apportioned to a 12 -month period using the following 
 formula — 
 (T ÷ M) × 12 
@@ -165,15 +165,15 @@ Page 6 SD No. 2022/0358 c
  
 “M” is the number of months that the statements cover, 
 counting a part of a month as a complete month; and 
-(c) Volume M easures relating to financial data submitted to the 
+(c) Volume Measures relating to financial data submitted to the 
 Authority in a currency other than Pound Sterling will be 
 converted into the Pound Sterling equivalent as at the date the 
 return or statement was made up to. 
-(6) In the first year of registration, the proport ion of the annual fee relating 
+(6) In the first year of registration, the proportion of the annual fee relating 
 to the period from the date of first registration until the next annual 
 review date will be calculated in accordance with (7) and is payable on 
 the date of first registration. 
-(7) Where (6) applies, the annual fee shall be calculated in accordance with 
+(7) Where (6) applies, the annual fee shall be calculated in accordan ce with 
 the following formula and rounded up to the nearest £50 — 
 (F ÷ 12) × N 
 where — 
