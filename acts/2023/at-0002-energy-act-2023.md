@@ -1,4 +1,4 @@
-# ENERGY ACT 2023
+# Energy Act 2023
 
 c 
 i 
