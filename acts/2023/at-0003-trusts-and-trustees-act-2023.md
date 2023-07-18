@@ -1,4 +1,4 @@
-# TRUSTS AND TRUSTEES ACT 2023
+# Trusts and Trustees Act 2023
 
 c 
 i 
