@@ -1,4 +1,4 @@
-# INCOME TAX ACT 2023
+# Income Tax Act 2023
 
 c 
 i 
