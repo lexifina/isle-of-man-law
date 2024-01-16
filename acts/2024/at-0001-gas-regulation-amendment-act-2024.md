@@ -1,4 +1,4 @@
-# GAS REGULATION (AMENDMENT) ACT 2024
+# Gas Regulation (Amendment) Act 2024
 
 c 
 i 
