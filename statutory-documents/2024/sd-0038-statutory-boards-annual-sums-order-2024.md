@@ -1,4 +1,4 @@
-# Statutory Boards (Annual Sums) Order 2024
+# STATUTORY BOARDS (ANNUAL SUMS) ORDER 2024
 
 Statutory Boards (Annual Sums) Order 2024 Article 1 
  
@@ -8,8 +8,8 @@ c SD No. 2024/0038 Page 1
 Document No.  2024/0038 
 c 
 Payment of Members' Expenses Act 1989 
-STATUTORY BOARDS (ANNUAL SUMS) ORDER 2024 
-Approved by Tynwald: 20 February 2024   
+STATUTORY BOARDS (ANNUAL SUMS) ORDER 20241 
+Approved by Tynwald:               20 February 2024  
 Coming into operation in accordance with article 2  
 The Treasury , after consulting 1 the Tynwald Management Committee 2, makes the 
 following Order under section 2(1) and (2) of the Payment of Members ’ Expenses Act 
@@ -45,7 +45,7 @@ Article 4 Statutory Boards (Annual Sums) Order 2024
  
 Page 2 SD No. 2024/0038 c 
  
-(2) In relation to each Statutory Board specified in column 1 of t able 2 in 
+(2) In relation to each Statutory B oard specified in column 1 of table 2 in 
 Schedule 1 the amount specified in column 2 opposite is prescribed as the 
 annual sum which the Treasury shall pay to the Chairman of that Statutory 
 Board who is not a member of Tynwald. 
@@ -62,9 +62,8 @@ the amount specified in column 2 opposite is prescribed as the annual sum
 which the Treasury shall pay to the Chairman of that Statutory Board. 
 5 Revocation 
 The Statutory Boards (Annual Sums) Order 2015 is revoked5 . 
-MADE 22 JANUARY 2024 
-DR ALEX ALLINSON 
-Minister for the Treasury 
+MADE   22 JANUARY 2024 
+ 
                                                       
 5 SD 2015/0268. 
 
@@ -135,17 +134,14 @@ of April after 2023
 £28,090.00 
  
 
-Statutory Boards (Annual Sums) Order 2024 Explanatory Note 
+Statutory Boards (Annual Sums) Order 2024 Endnotes 
  
  
 c SD No. 2024/0038 Page 5  
  
-EXPLANATORY NOTE 
-(This note is not part of the Order) 
-This Order prescribes the annual sums which the Treasury shall pay to members of 
-Statutory Boards who are not memb ers of Tynwald under the Payment of Members ’ 
-Expenses Act 1989. 
-Different sums are prescribed for the chairmen of some Statutory Boards than for the 
-other members of those Statutory Boards and different sums are prescribed for different 
-Statutory Boards in some cases. 
-This Order also revokes the Statutory Boards (Annual Sums) Order 2015 (SD 2015/0268).
+ENDNOTES 
+Table of Endnote References 
+1 The format of this legislation has been changed as provided for under section 75 of, 
+and paragraph 2 of Schedule 1 to, the Legislation Act 2015.  The changes have been 
+approved by the Attorney General after consultation with the Clerk of Tynwald as 
+required by section 76 of the Legislation Act 2015.
