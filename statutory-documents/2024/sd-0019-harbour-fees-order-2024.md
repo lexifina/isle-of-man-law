@@ -1,4 +1,4 @@
-# Harbour (Fees) Order 2024
+# HARBOUR (FEES) ORDER 2024
 
 Harbour (Fees) Order 2024 Article 1 
  
@@ -8,19 +8,19 @@ c SD No.2024/0019 Page 1
 Statutory Document No. 2024/0019 
 c 
 Interpretation Act 2015 
-HARBOUR (FEES) ORDER 2024 
+HARBOUR (FEES) ORDER 20241 
 Laid before Tynwald: 19 March 2024 
 Coming into Operation in accordance with Article 2  
-The D epartment of Infrastructure , with the concurrence of Treasury, 1 makes the 
+The Department of Infrastructure , with the concurrence of Treasury, 1 makes the 
 following Order2 under section 81 of the Interpretation Act 2015. 
 1 Title 
 This Order is the Harbour (Fees) Order 2024. 
 2 Commencement 
 This Order comes into operation on the day after it is laid before Tynwald. 
 3 Harbour fees 
-(1) In respect of each function or service specified in column 2 of the 
-Schedule, the fee spe cified in column 3 is payable by any person 
-benefiting from the function or using the service, as the case may be. 
+(1) In respect of each function or service specified in column 2 of the Schedule, 
+the fee specified in column 3 is payable by any person benefiting from the 
+function or using the service, as the case may be. 
 (2) Paragraph (1) is subject to article 4. 
 4 Exemption 
 (1) Article 3 does not apply to officers of the Customs and Excise Division of 
@@ -42,9 +42,8 @@ Article 5 Harbour (Fees) Order 2024
 Page 2 SD No.2024/0019 c 
  
  
-MADE 1 FEBRUARY 2024 
-TIM CROOKALL 
-Minister for Infrastructure 
+MADE  1 FEBRUARY 2024 
+ 
  
 
 Harbour (Fees) Order 2024 SCHEDULE 
@@ -83,8 +82,8 @@ Setting up or decommissioning for each hour
 Bailing of vessel 
 Checking pumps/vessel lines 
 Rope handling 
-Oil pollution response services (per hour, subject to a minimum 4 hour 
-charge) 
+Oil pollution response services (per hour, subject to a minimum 4 
+hour charge) 
 Waste disposal (per skip) 
 Washing machine 
 Tumble dryer 
@@ -124,17 +123,18 @@ tonnage, subject to —
 (b) a maximum cap of £2,264.09 
  
 0.57 
-The amounts specified in the table are exclusive of VAT. VAT is chargeable in respect 
-of services. 
+The amounts specified in the table are exclusive of VAT. VAT is chargeable in respect of 
+services. 
  
 
-Explanatory Note Harbour (Fees) Order 2024 
+Endnotes Harbour (Fees) Order 2024 
  
  
 Page 4 SD No.2024/0019 c 
  
-EXPLANATORY NOTE 
-(This note is not part of the Order) 
-This Order provides for fees in respe ct of miscellaneous services related to Harbours 
-that are provided by the Department of Infrastructure. 
-This Order also revokes the Harbour (Fees) Order 2023 (SD 2023/0050).
+ENDNOTES 
+Table of Endnote References 
+1 The format of this legislation has been changed as provided for under section 75 of, 
+and paragraph 2 of Schedule 1 to, the Legislation Act 2015.  The changes have been 
+approved by the Attorney General after consultation with the Clerk of Tynwald as 
+required by section 76 of the Legislation Act 2015.
