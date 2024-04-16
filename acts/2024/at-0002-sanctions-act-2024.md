@@ -1,4 +1,4 @@
-# SANCTIONS ACT 2024
+# Sanctions Act 2024
 
 c 
 i 
