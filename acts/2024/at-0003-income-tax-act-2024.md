@@ -1,4 +1,4 @@
-# INCOME TAX ACT 2024
+# Income Tax Act 2024
 
 c 
 i 
