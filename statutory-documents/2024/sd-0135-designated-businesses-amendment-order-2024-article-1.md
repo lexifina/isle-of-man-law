@@ -10,8 +10,7 @@ c
 Designated Businesses (Registration and Oversight) Act 2015 
 DESIGNATED BUSINESSES (AMENDMENT) ORDER 
 2024 
-Laid before Tynwald: 15 October 2024 
-Approved by Tynwald: 17 October 2024 
+Laid before Tynwald: 17 October 2024 
 Coming into Operation: in accordance with article 2 
 The Isle of Man Financial Services Authority makes the following Order under sections 
 4(4) and 35(1) of the Designated Businesses (Registration and Oversight) Act 2015, after 
