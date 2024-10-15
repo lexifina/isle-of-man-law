@@ -1,4 +1,4 @@
-# FINES AND PENALTIES ACT 2024
+# Fines and Penalties Act 2024
 
 c 
 i e 
