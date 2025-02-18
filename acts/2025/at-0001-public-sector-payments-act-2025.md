@@ -1,4 +1,4 @@
-# PUBLIC SECTOR PAYMENTS ACT 2025
+# Public Sector Payments Act 2025
 
 c 
 i 
