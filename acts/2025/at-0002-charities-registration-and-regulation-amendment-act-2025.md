@@ -1,4 +1,4 @@
-# CHARITIES REGISTRATION AND REGULATION (AMENDMENT) ACT 2025
+# Charities Registration and Regulation (Amendment) Act 2025
 
 c 
 i 
