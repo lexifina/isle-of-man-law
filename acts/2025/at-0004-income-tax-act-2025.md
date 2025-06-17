@@ -1,4 +1,4 @@
-# INCOME TAX ACT 2025
+# Income Tax Act 2025
 
 c 
 i 
