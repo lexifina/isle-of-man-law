@@ -10,7 +10,8 @@ Each commit carries the day its change took effect in an `In-force:` trailer. Th
 the source of truth: git cannot store dates before 1970, and reading the trailer avoids time-zone edge cases. The text
 in force on a day is the last commit on or before it that touches the act. Laws published but not yet in force live on
 the future branch, which is read for days after the newest commit on main. Merge commits are ignored. Standard library
-only.
+only. Folders moved by a restructure commit are listed in data/renames.json (old prefix to new prefix):
+their history before the move is read at the old path, and an old path may be given as the act.
 """
 import datetime as dt
 import re
@@ -42,9 +43,71 @@ def branches() -> tuple[str, str | None]:
     return 'main', None
 
 
+# Folders moved by restructure commits are listed in data/renames.json (old prefix -> new prefix). Their history before
+# the move is read at the old path, the tree of an earlier commit is read where the folder then sat, and an old path
+# may be given as the act.
+_REN = None
+_REV: dict[str, list[str]] = {}
+
+
+def _maps() -> tuple[dict[str, str], dict[str, list[str]]]:
+    global _REN
+    if _REN is None:
+        import json
+        try:
+            _REN = json.loads(git('show', 'main:data/renames.json'))
+        except (subprocess.CalledProcessError, ValueError):
+            _REN = {}
+        for o, n in _REN.items():
+            _REV.setdefault(n, []).append(o)
+    return _REN, _REV
+
+
+def _heads(path: str):
+    parts = path.split('/')
+    for i in range(len(parts), 0, -1):
+        yield '/'.join(parts[:i]), '/'.join(parts[i:])
+
+
+def new_of(path: str) -> str:
+    """The path as it is on main: an old path under a moved folder is returned at its new place."""
+    ren = _maps()[0]
+    for head, rest in _heads(path):
+        if head in ren:
+            return ren[head] + ('/' + rest if rest else '')
+    return path
+
+
+def olds(path: str) -> list[str]:
+    """The paths a (new) path had before the folders moved."""
+    rev = _maps()[1]
+    return [o + ('/' + rest if rest else '') for head, rest in _heads(path) for o in rev.get(head, [])]
+
+
+def _specs(path: str) -> list[str]:
+    return [path, *olds(path)]
+
+
+def _acts() -> list[str]:
+    """Act folders on main: the top-level folders, and the folders of the depth the moved ones now sit at."""
+    ren = _maps()[0]
+    depth: dict[str, int] = {}
+    for n in ren.values():
+        parts = n.split('/')
+        depth[parts[0]] = max(depth.get(parts[0], 0), len(parts))
+    acts = set()
+    for p in git('-c', 'core.quotePath=false', 'ls-tree', '-r', '--name-only', 'main').split('\n'):
+        parts = p.split('/')
+        if len(parts) < 2 or parts[0] in ('data', 'tools'):
+            continue
+        d = depth.get(parts[0], 1)
+        acts.add('/'.join(parts[:d]) if len(parts) > d else parts[0])
+    return sorted(acts)
+
+
 def history(branch: str, path: str, repo=None) -> list[tuple[str, str, str]]:
     """(commit, in-force day, author) for every commit touching path, newest first."""
-    args = ('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an', branch, '--', path)
+    args = ('log', '--no-merges', '--format=%H%x09%(trailers:key=In-force,valueonly,separator=)%x09%an', branch, '--', *_specs(path))
     out = git(*args) if repo is None else _g(repo, *args)
     rows = []
     for line in out.splitlines():
@@ -75,7 +138,14 @@ def _under(p: str, base: str) -> bool:
 
 
 def _ls(repo, commit: str, path: str) -> dict[str, str]:
-    """{path: blob id} of every file at or under `path` in `commit`."""
+    """{path: blob id} of every file at or under `path` in `commit`, read where the folder sat then."""
+    out = _ls_raw(repo, commit, path)
+    for old in ([] if out else olds(path)):
+        out.update({path + p[len(old):]: b for p, b in _ls_raw(repo, commit, old).items()})
+    return out
+
+
+def _ls_raw(repo, commit: str, path: str) -> dict[str, str]:
     out = {}
     for rec in _g(repo, '-c', 'core.quotePath=false', 'ls-tree', '-r', '-z', commit, '--', path).split('\0'):
         meta, _, p = rec.partition('\t')
@@ -129,6 +199,8 @@ def corrections(ref: str, repo=None) -> list[dict]:
                     if _under(path, paths[a]) and path.endswith('.md') and path != f'{paths[a]}/README.md':
                         m = meta.split()
                         files.setdefault(a, {})[path] = None if m[4] == 'D' else m[3]
+        paths = {a: new_of(p) for a, p in paths.items()}
+        files = {a: {new_of(p): o for p, o in fs.items()} for a, fs in files.items()}
         fixes.append({'commit': h, 'day': day.strip(), 'ranges': ranges, 'paths': paths, 'files': files})
     return fixes
 
@@ -220,13 +292,13 @@ def resolve(commit: str, act: str, unit: str, files: list[str] | None = None) ->
         want = re.compile(rf'{re.escape(act)}/[a-z-]*0*{int(m.group(1))}{re.escape(m.group(2))}\.md$', re.I)  # 78A finds sec-078a
         hits = [f for f in files if want.match(f)]
         # A bare number means the article: "19" is art-019, not a transitional provision numbered 19.
-        arts = [f for f in hits if f.split('/', 1)[1].startswith(('art-', 'art'))]
+        arts = [f for f in hits if f[len(act) + 1:].startswith(('art-', 'art'))]
         if len(arts) == 1:
             return arts[0]
         if len(hits) == 1:
             return hits[0]
         if hits:
-            sys.exit(f'{unit} is ambiguous in {act}: {", ".join(h.split("/", 1)[1][:-3] for h in hits)}. Give the file name.')
+            sys.exit(f'{unit} is ambiguous in {act}: {", ".join(h[len(act) + 1:][:-3] for h in hits)}. Give the file name.')
     return None
 
 
@@ -247,13 +319,12 @@ def main():
     if any(rd.fixes for rd in readers.values()):
         return corrected(day, args, show_law, readers[main_ref], readers.get(future))
     if len(args) == 1:
-        acts = sorted({p.split('/')[0] for p in git('ls-tree', '-r', '--name-only', 'main').split('\n')
-                       if '/' in p and p.split('/')[0] not in ('data', 'tools')})
+        acts = _acts()
         for act in acts:
             hit = commit_on(day, act)
             print(f'{act}\t' + (f'{hit[1]}\t{hit[0][:10]}\t{hit[2]}' if hit else 'not in force yet'))
         return
-    act = args[1]
+    act = new_of(args[1].rstrip('/'))
     hit = commit_on(day, act)
     if not hit:
         sys.exit(f'{act} is not in the record on {day}: it took effect later, or the name is wrong (see `python tools/on.py {day}`).')
@@ -285,8 +356,7 @@ def corrected(day: str, args: list[str], show_law: bool, rd_main: Reader, rd_fut
         return f'\tcorrected by {used[-1]["commit"][:10]}' if used else ''
 
     if len(args) == 1:
-        acts = sorted({p.split('/')[0] for p in git('ls-tree', '-r', '--name-only', 'main').split('\n')
-                       if '/' in p and p.split('/')[0] not in ('data', 'tools')})
+        acts = _acts()
         for act in acts:
             rd = reader(act)
             files, hit, used = rd.files(act, day)
@@ -305,7 +375,7 @@ def corrected(day: str, args: list[str], show_law: bool, rd_main: Reader, rd_fut
             else:
                 print(f'{act}\t{used[-1]["ranges"][reader(act).name(act)][0]}\t{used[-1]["commit"][:10]}\tcorrection')
         return
-    act = args[1].rstrip('/')
+    act = new_of(args[1].rstrip('/'))
     rd = reader(act)
     files, hit, used = rd.files(act, day)
     if not files:
