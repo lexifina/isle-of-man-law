@@ -382,13 +382,13 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
+The source readers and builders were developed under Lexifina's direction with AI coding assistants.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code with Claude Sonnet 5.5 wrote Lexifina's code and chose the sources; it did not write or alter any legal text. The code is deterministic and runs no model.
+- An AI model wrote Lexifina's code and chose the sources; it did not write or alter any legal text. The code is deterministic and runs no model.
 
 - 2026-11-28: `acts/` and `statutory-documents/` come from Wayback copies of legislation.gov.im (`scripts/isle-of-man-law/wb_cdx.py`, `wb_pool.py`, `iom_wb_build.py`): the CDX API lists the PDF captures, one request every 1.5 s, text layer only. Each commit's `Source-copy` trailer names the capture. The history was rebuilt once to insert these commits by date (previous main kept on the branch `pre-rebuild-2026-11-28`).
